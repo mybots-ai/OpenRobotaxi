@@ -1,0 +1,54 @@
+{
+ "schema": "mybots.rig/1",
+ "name": "or68_first_drive",
+ "description": "OpenRobotaxi OR68: front centre camera and an Ouster OS1 on the roof lidar mount. Opens at start.",
+ "created_utc": "2026-12-12T00:00:00Z",
+ "modified_utc": "2026-12-12T00:00:00Z",
+ "created_with": {
+  "app": "hand-written example",
+  "version": "0.1.1"
+ },
+ "vehicle": {
+  "repo": "MyBots-Isaac",
+  "tag": "v0.2.0",
+  "commit": "2e86d74fe80cb607c62bba54b695268ddac5a1a5"
+ },
+ "sensors": [
+  {
+   "id": "front_cam",
+   "mount": "f03_cam_slot",
+   "type": "camera",
+   "profile": {
+    "source": "isaac_rtx",
+    "name": "rsd455",
+    "isaac": "6.1.0"
+   },
+   "params": {
+    "resolution": [
+     960,
+     540
+    ],
+    "rate_hz": 10
+   },
+   "enabled": true,
+   "output": {
+    "topic": "/sensing/camera/front_cam"
+   }
+  },
+  {
+   "id": "roof_lidar",
+   "mount": "r01_lidar_slot",
+   "type": "lidar",
+   "profile": {
+    "source": "isaac_rtx",
+    "name": "OS1_REV7_128ch10hz1024res",
+    "isaac": "6.1.0"
+   },
+   "params": {},
+   "enabled": true,
+   "output": {
+    "topic": "/sensing/lidar/roof"
+   }
+  }
+ ]
+}

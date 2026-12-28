@@ -1,0 +1,416 @@
+{
+ "schema": "mybots.supported_lidars/1",
+ "isaac_sim": "6.1.0",
+ "generated_from": {
+  "file": "data/profile_verification_v010.json",
+  "sha256": "2c4a7b32954401326fc06e8f6ee724ddae7fec4c8424d5aae714a9f27adf7b0b"
+ },
+ "rule": "a lidar profile is supported only when gate G2 verifies it in a release (docs/SUPPORTED_SENSORS.md)",
+ "count": 101,
+ "lidars": {
+  "Example_Rotary": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "Example_Rotary_2D": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "Example_Solid_State": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "LMS5xxExtendedRange_Profile00_25Hz_0p1667deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "LMS5xxExtendedRange_Profile01_25Hz_0p25deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "LMS5xxExtendedRange_Profile02_35Hz_0p25deg": {
+   "output_class": "chunked",
+   "rate_hz": 35
+  },
+  "LMS5xxExtendedRange_Profile03_35Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 35
+  },
+  "LMS5xxExtendedRange_Profile04_50Hz_0p3333deg": {
+   "output_class": "chunked",
+   "rate_hz": 50
+  },
+  "LMS5xxExtendedRange_Profile05_50Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 50
+  },
+  "LMS5xxExtendedRange_Profile06_75Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 75
+  },
+  "LMS5xxExtendedRange_Profile07_75Hz_1p0deg": {
+   "output_class": "chunked",
+   "rate_hz": 75
+  },
+  "LMS5xxExtendedRange_Profile08_100Hz_0p667deg": {
+   "output_class": "chunked",
+   "rate_hz": 100
+  },
+  "LMS5xxExtendedRange_Profile09_100Hz_1p0deg": {
+   "output_class": "chunked",
+   "rate_hz": 100
+  },
+  "LMS5xxLiteHR_Profile01_25Hz_0p25deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "LMS5xxLiteHR_Profile03_35Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 35
+  },
+  "LMS5xxLiteHR_Profile05_50Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 50
+  },
+  "LMS5xxLiteHR_Profile06_75Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 75
+  },
+  "LMS5xxLiteHR_Profile07_75Hz_1p0deg": {
+   "output_class": "chunked",
+   "rate_hz": 75
+  },
+  "LMS5xxLiteSR_Profile01_25Hz_0p25deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "LMS5xxLiteSR_Profile03_35Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 35
+  },
+  "LMS5xxLiteSR_Profile05_50Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 50
+  },
+  "LMS5xxLiteSR_Profile06_75Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 75
+  },
+  "LMS5xxLiteSR_Profile07_75Hz_1p0deg": {
+   "output_class": "chunked",
+   "rate_hz": 75
+  },
+  "LMS5xxProHR_Profile00_25Hz_0p1667deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "LMS5xxProHR_Profile01_25Hz_0p25deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "LMS5xxProHR_Profile02_35Hz_0p25deg": {
+   "output_class": "chunked",
+   "rate_hz": 35
+  },
+  "LMS5xxProHR_Profile03_35Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 35
+  },
+  "LMS5xxProHR_Profile04_50Hz_0p3333deg": {
+   "output_class": "chunked",
+   "rate_hz": 50
+  },
+  "LMS5xxProHR_Profile05_50Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 50
+  },
+  "LMS5xxProHR_Profile06_75Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 75
+  },
+  "LMS5xxProHR_Profile07_75Hz_1p0deg": {
+   "output_class": "chunked",
+   "rate_hz": 75
+  },
+  "LMS5xxProHR_Profile08_100Hz_0p667deg": {
+   "output_class": "chunked",
+   "rate_hz": 100
+  },
+  "LMS5xxProHR_Profile09_100Hz_1p0deg": {
+   "output_class": "chunked",
+   "rate_hz": 100
+  },
+  "LMS5xxProSR_Profile00_25Hz_0p1667deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "LMS5xxProSR_Profile01_25Hz_0p25deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "LMS5xxProSR_Profile02_35Hz_0p25deg": {
+   "output_class": "chunked",
+   "rate_hz": 35
+  },
+  "LMS5xxProSR_Profile03_35Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 35
+  },
+  "LMS5xxProSR_Profile04_50Hz_0p3333deg": {
+   "output_class": "chunked",
+   "rate_hz": 50
+  },
+  "LMS5xxProSR_Profile05_50Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 50
+  },
+  "LMS5xxProSR_Profile06_75Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 75
+  },
+  "LMS5xxProSR_Profile07_75Hz_1p0deg": {
+   "output_class": "chunked",
+   "rate_hz": 75
+  },
+  "LMS5xxProSR_Profile08_100Hz_0p667deg": {
+   "output_class": "chunked",
+   "rate_hz": 100
+  },
+  "LMS5xxProSR_Profile09_100Hz_1p0deg": {
+   "output_class": "chunked",
+   "rate_hz": 100
+  },
+  "MLXS": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS0_REV6_128ch10hz1024res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS0_REV6_128ch10hz2048res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS0_REV6_128ch10hz512res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS0_REV6_128ch20hz1024res": {
+   "output_class": "whole-scan",
+   "rate_hz": 20
+  },
+  "OS0_REV6_128ch20hz512res": {
+   "output_class": "whole-scan",
+   "rate_hz": 20
+  },
+  "OS0_REV7_128ch10hz1024res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS0_REV7_128ch10hz2048res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS0_REV7_128ch10hz512res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS0_REV7_128ch20hz1024res": {
+   "output_class": "whole-scan",
+   "rate_hz": 20
+  },
+  "OS0_REV7_128ch20hz512res": {
+   "output_class": "whole-scan",
+   "rate_hz": 20
+  },
+  "OS1_REV6_128ch10hz1024res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS1_REV6_128ch10hz2048res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS1_REV6_128ch10hz512res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS1_REV6_128ch20hz1024res": {
+   "output_class": "whole-scan",
+   "rate_hz": 20
+  },
+  "OS1_REV6_128ch20hz512res": {
+   "output_class": "whole-scan",
+   "rate_hz": 20
+  },
+  "OS1_REV6_32ch10hz1024res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS1_REV6_32ch10hz2048res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS1_REV6_32ch10hz512res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS1_REV6_32ch20hz1024res": {
+   "output_class": "whole-scan",
+   "rate_hz": 20
+  },
+  "OS1_REV6_32ch20hz512res": {
+   "output_class": "whole-scan",
+   "rate_hz": 20
+  },
+  "OS1_REV7_128ch10hz1024res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS1_REV7_128ch10hz2048res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS1_REV7_128ch10hz512res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS1_REV7_128ch20hz1024res": {
+   "output_class": "whole-scan",
+   "rate_hz": 20
+  },
+  "OS1_REV7_128ch20hz512res": {
+   "output_class": "whole-scan",
+   "rate_hz": 20
+  },
+  "OS2_REV6_128ch10hz1024res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS2_REV6_128ch10hz2048res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS2_REV6_128ch10hz512res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS2_REV6_128ch20hz1024res": {
+   "output_class": "whole-scan",
+   "rate_hz": 20
+  },
+  "OS2_REV6_128ch20hz512res": {
+   "output_class": "whole-scan",
+   "rate_hz": 20
+  },
+  "OS2_REV7_128ch10hz1024res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS2_REV7_128ch10hz2048res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS2_REV7_128ch10hz512res": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "OS2_REV7_128ch20hz1024res": {
+   "output_class": "whole-scan",
+   "rate_hz": 20
+  },
+  "OS2_REV7_128ch20hz512res": {
+   "output_class": "whole-scan",
+   "rate_hz": 20
+  },
+  "Profile01_12p5Hz_0p04deg": {
+   "output_class": "chunked",
+   "rate_hz": 12
+  },
+  "Profile02_12p5Hz_0p06deg": {
+   "output_class": "chunked",
+   "rate_hz": 12
+  },
+  "Profile04_12p5Hz_0p1deg": {
+   "output_class": "chunked",
+   "rate_hz": 12
+  },
+  "Profile05_12p5Hz_0p12deg": {
+   "output_class": "chunked",
+   "rate_hz": 12
+  },
+  "Profile06_9p0m_20p0Hz": {
+   "output_class": "chunked",
+   "rate_hz": 20
+  },
+  "Profile11_12p5Hz_0p02deg": {
+   "output_class": "chunked",
+   "rate_hz": 12
+  },
+  "Profile31_12p5Hz_0p24deg": {
+   "output_class": "chunked",
+   "rate_hz": 12
+  },
+  "Profile32_12p5Hz_0p12deg": {
+   "output_class": "chunked",
+   "rate_hz": 12
+  },
+  "Profile33_12p5Hz_0p08deg": {
+   "output_class": "chunked",
+   "rate_hz": 12
+  },
+  "Profile35_12p5Hz_0p04deg": {
+   "output_class": "chunked",
+   "rate_hz": 12
+  },
+  "Profile61_25Hz_0p08deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "Profile62_25Hz_0p12deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "Profile64_25Hz_0p2deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "Profile65_25Hz_0p24deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "Profile71_25Hz_0p04deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "Profile91_25Hz_0p48deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "Profile92_25Hz_0p24deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "Profile93_25Hz_0p16deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "Profile95_25Hz_0p08deg": {
+   "output_class": "chunked",
+   "rate_hz": 25
+  },
+  "RPLIDAR_S2E": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "XT32_SD10": {
+   "output_class": "whole-scan",
+   "rate_hz": 10
+  },
+  "multiScan165S_Profile01_20Hz_0p5deg": {
+   "output_class": "chunked",
+   "rate_hz": 20
+  }
+ }
+}

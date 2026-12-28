@@ -1,0 +1,124 @@
+{
+ "schema": "mybots.lidar_view_notes/1",
+ "basis": "calculated, geometry only",
+ "what": "Notes the app shows in the sensor picker and in Sensor settings for a lidar on a mount of a vehicle. Information only: a note never blocks choosing, saving, driving or recording, and nothing in the simulated sensor depends on it. No entry = no note.",
+ "decision": "user, 2026-12-22: the note is shown for the Ouster OS0 on r01_lidar_slot only. There is no threshold: the OS1 (1.8 to 2.0 %) has no note.",
+ "source": {
+  "report": "docs/or68/LIDAR_VIEW_CHECK.md",
+  "table": "docs/or68/lidar_view_check/lidar_view_check.json",
+  "table_sha256": "3f128556c50b125f7eeafbb7f1048425b1e83a37d2f30dcf23692e2c2f3beeb1",
+  "generated_by": "tools/v020/analysis/lidar_view_check.py --notes (development repository; the tool is not part of a delivery)"
+ },
+ "notes": [
+  {
+   "vehicle": "OpenRobotaxi OR68",
+   "vehicle_tag": "v0.2.0",
+   "mount": "r01_lidar_slot",
+   "profile": {
+    "source": "isaac_rtx",
+    "name": "OS0_REV6_128ch10hz1024res"
+   },
+   "blocked_percent": 30.856,
+   "text": "On this vehicle, about 31 % of this lidar's beams hit the car's own roof (calculated)"
+  },
+  {
+   "vehicle": "OpenRobotaxi OR68",
+   "vehicle_tag": "v0.2.0",
+   "mount": "r01_lidar_slot",
+   "profile": {
+    "source": "isaac_rtx",
+    "name": "OS0_REV6_128ch10hz2048res"
+   },
+   "blocked_percent": 30.859,
+   "text": "On this vehicle, about 31 % of this lidar's beams hit the car's own roof (calculated)"
+  },
+  {
+   "vehicle": "OpenRobotaxi OR68",
+   "vehicle_tag": "v0.2.0",
+   "mount": "r01_lidar_slot",
+   "profile": {
+    "source": "isaac_rtx",
+    "name": "OS0_REV6_128ch10hz512res"
+   },
+   "blocked_percent": 30.853,
+   "text": "On this vehicle, about 31 % of this lidar's beams hit the car's own roof (calculated)"
+  },
+  {
+   "vehicle": "OpenRobotaxi OR68",
+   "vehicle_tag": "v0.2.0",
+   "mount": "r01_lidar_slot",
+   "profile": {
+    "source": "isaac_rtx",
+    "name": "OS0_REV6_128ch20hz1024res"
+   },
+   "blocked_percent": 30.856,
+   "text": "On this vehicle, about 31 % of this lidar's beams hit the car's own roof (calculated)"
+  },
+  {
+   "vehicle": "OpenRobotaxi OR68",
+   "vehicle_tag": "v0.2.0",
+   "mount": "r01_lidar_slot",
+   "profile": {
+    "source": "isaac_rtx",
+    "name": "OS0_REV6_128ch20hz512res"
+   },
+   "blocked_percent": 30.853,
+   "text": "On this vehicle, about 31 % of this lidar's beams hit the car's own roof (calculated)"
+  },
+  {
+   "vehicle": "OpenRobotaxi OR68",
+   "vehicle_tag": "v0.2.0",
+   "mount": "r01_lidar_slot",
+   "profile": {
+    "source": "isaac_rtx",
+    "name": "OS0_REV7_128ch10hz1024res"
+   },
+   "blocked_percent": 30.856,
+   "text": "On this vehicle, about 31 % of this lidar's beams hit the car's own roof (calculated)"
+  },
+  {
+   "vehicle": "OpenRobotaxi OR68",
+   "vehicle_tag": "v0.2.0",
+   "mount": "r01_lidar_slot",
+   "profile": {
+    "source": "isaac_rtx",
+    "name": "OS0_REV7_128ch10hz2048res"
+   },
+   "blocked_percent": 30.859,
+   "text": "On this vehicle, about 31 % of this lidar's beams hit the car's own roof (calculated)"
+  },
+  {
+   "vehicle": "OpenRobotaxi OR68",
+   "vehicle_tag": "v0.2.0",
+   "mount": "r01_lidar_slot",
+   "profile": {
+    "source": "isaac_rtx",
+    "name": "OS0_REV7_128ch10hz512res"
+   },
+   "blocked_percent": 30.853,
+   "text": "On this vehicle, about 31 % of this lidar's beams hit the car's own roof (calculated)"
+  },
+  {
+   "vehicle": "OpenRobotaxi OR68",
+   "vehicle_tag": "v0.2.0",
+   "mount": "r01_lidar_slot",
+   "profile": {
+    "source": "isaac_rtx",
+    "name": "OS0_REV7_128ch20hz1024res"
+   },
+   "blocked_percent": 30.856,
+   "text": "On this vehicle, about 31 % of this lidar's beams hit the car's own roof (calculated)"
+  },
+  {
+   "vehicle": "OpenRobotaxi OR68",
+   "vehicle_tag": "v0.2.0",
+   "mount": "r01_lidar_slot",
+   "profile": {
+    "source": "isaac_rtx",
+    "name": "OS0_REV7_128ch20hz512res"
+   },
+   "blocked_percent": 30.853,
+   "text": "On this vehicle, about 31 % of this lidar's beams hit the car's own roof (calculated)"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+OpenRobotaxi
+Copyright 2026 mybots, Inc.
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The Apache License gives no permission to use the names MyBots and OpenRobotaxi or their logos, except to say where this work comes from.
+
+This product runs on NVIDIA Isaac Sim, which is not included and is licensed separately
+by NVIDIA. No NVIDIA files are distributed with this product.
+Third-party components are listed in THIRD_PARTY_NOTICES.md.

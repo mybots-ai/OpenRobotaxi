@@ -1,0 +1,19 @@
+[package]
+title = "OpenRobotaxi"
+version = "0.2.0"
+description = "Sensor rigs, drives and recordings for the OpenRobotaxi vehicle."
+category = "OpenRobotaxi"
+
+[dependencies]
+"omni.ui" = {}
+"omni.ui.scene" = {}
+"omni.usd" = {}
+"omni.kit.viewport.utility" = {}
+"omni.kit.viewport.window" = {}
+"omni.timeline" = {}
+"omni.kit.clipboard" = {}
+"omni.kit.actions.core" = {}                 # keyboard shortcuts (S/ui/hotkeys.py)
+"omni.kit.hotkeys.core" = {}
+
+[[python.module]]
+name = "mybots.studio"

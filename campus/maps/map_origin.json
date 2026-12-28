@@ -1,0 +1,6 @@
+{
+ "latitude": 37.0,
+ "longitude": -95.0,
+ "altitude": 0.0,
+ "note": "PLACEHOLDER origin for lat/lon tags. Set your real site origin and re-run the export. local_x/local_y (metres, = Isaac world X/Y) are authoritative."
+}

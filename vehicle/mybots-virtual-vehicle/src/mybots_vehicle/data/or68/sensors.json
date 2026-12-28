@@ -1,0 +1,510 @@
+{
+ "schema": "mybots.sensors/1",
+ "vehicle": "OR68",
+ "sensors": [
+  {
+   "id": "F01_RAD",
+   "source_id": "F01_RAD",
+   "type": "radar",
+   "source_position_m": [
+    1.100000023841858,
+    -0.9610000252723694,
+    0.8730000257492065
+   ],
+   "source_boresight": [
+    0.0,
+    -1.0,
+    -1.3435884227419592e-07
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "F01_CAM",
+   "source_id": "F01_CAM",
+   "type": "camera",
+   "source_position_m": [
+    1.100000023841858,
+    -0.9592000246047974,
+    0.9484999775886536
+   ],
+   "source_boresight": [
+    0.0,
+    -0.9848074913024902,
+    -0.1736496239900589
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "F01_US",
+   "source_id": "F01_US",
+   "type": "ultrasonic",
+   "source_position_m": [
+    1.1910524368286133,
+    -0.9695651531219482,
+    0.9652319550514221
+   ],
+   "source_boresight": [
+    0.018744058907032013,
+    -0.9963856339454651,
+    0.08285234868526459
+   ],
+   "status": "nominal_design_not_calibrated",
+   "min_range_m": 0.2,
+   "max_range_m": 4.0,
+   "rate_hz": 10
+  },
+  {
+   "id": "F02_RAD",
+   "source_id": "F02_RAD",
+   "type": "radar",
+   "source_position_m": [
+    1.100000023841858,
+    0.9610000252723694,
+    0.8730000257492065
+   ],
+   "source_boresight": [
+    0.0,
+    1.0,
+    -1.3435884227419592e-07
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "F02_CAM",
+   "source_id": "F02_CAM",
+   "type": "camera",
+   "source_position_m": [
+    1.100000023841858,
+    0.9592000246047974,
+    0.9484999775886536
+   ],
+   "source_boresight": [
+    0.0,
+    0.9848074913024902,
+    -0.1736496239900589
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "F02_US",
+   "source_id": "F02_US",
+   "type": "ultrasonic",
+   "source_position_m": [
+    1.008871078491211,
+    0.9679047465324402,
+    0.9652585387229919
+   ],
+   "source_boresight": [
+    -0.04604801908135414,
+    0.994661271572113,
+    0.09234932065010071
+   ],
+   "status": "nominal_design_not_calibrated",
+   "min_range_m": 0.2,
+   "max_range_m": 4.0,
+   "rate_hz": 10
+  },
+  {
+   "id": "F03_RAD",
+   "source_id": "F03_RAD",
+   "type": "radar",
+   "source_position_m": [
+    2.484800100326538,
+    0.0,
+    0.7179999947547913
+   ],
+   "source_boresight": [
+    1.0,
+    0.0,
+    -2.220446049250313e-16
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "F03_CAM",
+   "source_id": "F03_CAM",
+   "type": "camera",
+   "source_position_m": [
+    2.4830000400543213,
+    -0.0,
+    0.7935000061988831
+   ],
+   "source_boresight": [
+    0.9848076105117798,
+    -5.418290527359204e-08,
+    -0.17364954948425293
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "F03_US",
+   "source_id": "F03_US",
+   "type": "ultrasonic",
+   "source_position_m": [
+    2.4962399005889893,
+    0.09099999815225601,
+    0.8100000023841858
+   ],
+   "source_boresight": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "status": "nominal_design_not_calibrated",
+   "min_range_m": 0.2,
+   "max_range_m": 4.0,
+   "rate_hz": 10
+  },
+  {
+   "id": "S01_LH_RAD",
+   "source_id": "S01_RAD",
+   "type": "radar",
+   "source_position_m": [
+    -0.25029999017715454,
+    0.949999988079071,
+    0.953000009059906
+   ],
+   "source_boresight": [
+    -0.17364956438541412,
+    0.9848074913024902,
+    1.6271672009793292e-08
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "S01_LH_CAM",
+   "source_id": "S01_CAM",
+   "type": "camera",
+   "source_position_m": [
+    -0.25,
+    0.9483000040054321,
+    1.028499960899353
+   ],
+   "source_boresight": [
+    -0.17100870609283447,
+    0.9698465466499329,
+    -0.1736481487751007
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "S01_LH_US",
+   "source_id": "S01_US",
+   "type": "ultrasonic",
+   "source_position_m": [
+    -0.3412266969680786,
+    0.9416589140892029,
+    1.045369267463684
+   ],
+   "source_boresight": [
+    -0.16271859407424927,
+    0.9778239727020264,
+    0.13184364140033722
+   ],
+   "status": "nominal_design_not_calibrated",
+   "min_range_m": 0.2,
+   "max_range_m": 4.0,
+   "rate_hz": 10
+  },
+  {
+   "id": "S02_RH_RAD",
+   "source_id": "S02_RAD",
+   "type": "radar",
+   "source_position_m": [
+    -0.25029999017715454,
+    -0.949999988079071,
+    0.953000009059906
+   ],
+   "source_boresight": [
+    -0.17364956438541412,
+    -0.9848074913024902,
+    1.6271672009793292e-08
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "S02_RH_CAM",
+   "source_id": "S02_CAM",
+   "type": "camera",
+   "source_position_m": [
+    -0.25,
+    -0.9483000040054321,
+    1.028499960899353
+   ],
+   "source_boresight": [
+    -0.17100875079631805,
+    -0.969846785068512,
+    -0.17364852130413055
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "S02_RH_US",
+   "source_id": "S02_US",
+   "type": "ultrasonic",
+   "source_position_m": [
+    -0.16075852513313293,
+    -0.9674639105796814,
+    1.0454498529434204
+   ],
+   "source_boresight": [
+    -0.08840446174144745,
+    -0.9830470085144043,
+    0.1606339067220688
+   ],
+   "status": "nominal_design_not_calibrated",
+   "min_range_m": 0.2,
+   "max_range_m": 4.0,
+   "rate_hz": 10
+  },
+  {
+   "id": "B01_RAD",
+   "source_id": "B01_RAD",
+   "type": "radar",
+   "source_position_m": [
+    -2.4274001121520996,
+    -0.8805999755859375,
+    0.9129999876022339
+   ],
+   "source_boresight": [
+    -0.5735798478126526,
+    -0.8191496729850769,
+    -1.7408746444402823e-08
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "B01_CAM",
+   "source_id": "B01_CAM",
+   "type": "camera",
+   "source_position_m": [
+    -2.4263999462127686,
+    -0.8791999816894531,
+    0.9884999990463257
+   ],
+   "source_boresight": [
+    -0.5648626685142517,
+    -0.8067076802253723,
+    -0.17364554107189178
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "B01_US",
+   "source_id": "B01_US",
+   "type": "ultrasonic",
+   "source_position_m": [
+    -2.3593759536743164,
+    -0.9422860145568848,
+    1.0049999952316284
+   ],
+   "source_boresight": [
+    -0.5735835433006287,
+    -0.8191471099853516,
+    -4.831328510590538e-07
+   ],
+   "status": "nominal_design_not_calibrated",
+   "min_range_m": 0.2,
+   "max_range_m": 4.0,
+   "rate_hz": 10
+  },
+  {
+   "id": "B02_RAD",
+   "source_id": "B02_RAD",
+   "type": "radar",
+   "source_position_m": [
+    -2.4274001121520996,
+    0.8805999755859375,
+    0.9129999876022339
+   ],
+   "source_boresight": [
+    -0.5735798478126526,
+    0.8191496729850769,
+    -1.7408746444402823e-08
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "B02_CAM",
+   "source_id": "B02_CAM",
+   "type": "camera",
+   "source_position_m": [
+    -2.4263999462127686,
+    0.8791999816894531,
+    0.9884999990463257
+   ],
+   "source_boresight": [
+    -0.5648626685142517,
+    0.8067076802253723,
+    -0.17364554107189178
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "B02_US",
+   "source_id": "B02_US",
+   "type": "ultrasonic",
+   "source_position_m": [
+    -2.5084612369537354,
+    0.8378944993019104,
+    1.0049999952316284
+   ],
+   "source_boresight": [
+    -0.5735539197921753,
+    0.8191677927970886,
+    1.2820385563827585e-05
+   ],
+   "status": "nominal_design_not_calibrated",
+   "min_range_m": 0.2,
+   "max_range_m": 4.0,
+   "rate_hz": 10
+  },
+  {
+   "id": "B03_RAD",
+   "source_id": "B03_RAD",
+   "type": "radar",
+   "source_position_m": [
+    -2.606100082397461,
+    0.0,
+    0.5180000066757202
+   ],
+   "source_boresight": [
+    -1.0,
+    0.0,
+    -2.220446049250313e-16
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "B03_CAM",
+   "source_id": "B03_CAM",
+   "type": "camera",
+   "source_position_m": [
+    -2.604300022125244,
+    -0.0,
+    0.593500018119812
+   ],
+   "source_boresight": [
+    -0.9848076105117798,
+    -5.418290527359204e-08,
+    -0.17364954948425293
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "B03_US",
+   "source_id": "B03_US",
+   "type": "ultrasonic",
+   "source_position_m": [
+    -2.617539882659912,
+    -0.09099999815225601,
+    0.6100000143051147
+   ],
+   "source_boresight": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "status": "nominal_design_not_calibrated",
+   "min_range_m": 0.2,
+   "max_range_m": 4.0,
+   "rate_hz": 10
+  },
+  {
+   "id": "R01_LIDAR",
+   "source_id": "R01_LIDAR",
+   "type": "lidar",
+   "source_position_m": [
+    -0.10000000149011612,
+    0.0,
+    2.059999942779541
+   ],
+   "source_boresight": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "R01_CAM1",
+   "source_id": "R01_CAM1",
+   "type": "camera",
+   "source_position_m": [
+    0.6815000176429749,
+    -0.08500000089406967,
+    1.6555999517440796
+   ],
+   "source_boresight": [
+    1.0,
+    0.0,
+    -2.220446049250313e-16
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "R01_CAM2",
+   "source_id": "R01_CAM2",
+   "type": "camera",
+   "source_position_m": [
+    0.6815000176429749,
+    0.0,
+    1.6555999517440796
+   ],
+   "source_boresight": [
+    1.0,
+    0.0,
+    -2.220446049250313e-16
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "R01_CAM3",
+   "source_id": "R01_CAM3",
+   "type": "camera",
+   "source_position_m": [
+    0.6844000220298767,
+    0.08500000089406967,
+    1.6555999517440796
+   ],
+   "source_boresight": [
+    0.9455186128616333,
+    3.431240358509058e-08,
+    0.32556813955307007
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "R01_RAD_LH",
+   "source_id": "R01_RAD_LH",
+   "type": "radar",
+   "source_position_m": [
+    0.6284000277519226,
+    0.30570000410079956,
+    1.6607999801635742
+   ],
+   "source_boresight": [
+    0.8660265803337097,
+    0.4999980330467224,
+    -3.554943717176684e-08
+   ],
+   "status": "nominal_design_not_calibrated"
+  },
+  {
+   "id": "R01_RAD_RH",
+   "source_id": "R01_RAD_RH",
+   "type": "radar",
+   "source_position_m": [
+    0.6284000277519226,
+    -0.30570000410079956,
+    1.6607999801635742
+   ],
+   "source_boresight": [
+    0.8660265803337097,
+    -0.4999980330467224,
+    -3.554943717176684e-08
+   ],
+   "status": "nominal_design_not_calibrated"
+  }
+ ]
+}

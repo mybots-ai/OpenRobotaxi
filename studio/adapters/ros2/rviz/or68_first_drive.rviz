@@ -1,0 +1,168 @@
+# RViz2 (ROS 2 Jazzy) view for a mybots-ros2 bag or live run of the example rig
+# (rigs/examples/or68_first_drive.rig.json: camera prefix /sensing/camera/front_cam, lidar prefix /sensing/lidar/roof).
+#
+#   rviz2 -d adapters/ros2/rviz/or68_first_drive.rviz --ros-args -p use_sim_time:=true
+#
+# For another rig, change the four sensor topics below to <prefix>/image_raw, <prefix>/points, <prefix>/points_deskewed.
+# NOT loaded in RViz2 yet (RViz2 is not on the test machine). Checked only that this view parses and that its displays
+# match the topics and message types of a bag exported by mybots-ros2; that bag's lidar had another topic prefix, so
+# only the lidar topic names differ from the checked view.
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Help Height: 0
+    Property Tree Widget:
+      Expanded:
+        - /Global Options1
+      Splitter Ratio: 0.5
+    Tree Height: 600
+  - Class: rviz_common/Views
+    Name: Views
+    Expanded:
+      - /Current View1
+    Splitter Ratio: 0.5
+  - Class: rviz_common/Time
+    Name: Time
+    Experimental: false
+    SyncMode: 0
+    SyncSource: Raw points
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid (map, 1 m)
+      Enabled: true
+      Reference Frame: map
+      Plane: XY
+      Plane Cell Count: 60
+      Cell Size: 1
+      Color: 160; 160; 164
+      Alpha: 0.5
+      Value: true
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Enabled: true
+      Frame Timeout: 1000
+      Marker Scale: 1.5
+      Show Arrows: true
+      Show Axes: true
+      Show Names: true
+      Update Interval: 0
+      Value: true
+    - Class: rviz_default_plugins/Odometry
+      Name: Ground-truth odometry
+      Enabled: true
+      Topic:
+        Value: /ground_truth/odom
+        Depth: 50
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Filter size: 10
+      Keep: 200
+      Position Tolerance: 0.2
+      Angle Tolerance: 0.1
+      Shape:
+        Value: Arrow
+        Color: 46; 204; 113
+        Alpha: 1
+        Shaft Length: 0.8
+        Shaft Radius: 0.05
+        Head Length: 0.3
+        Head Radius: 0.12
+      Covariance:
+        Value: false
+      Value: true
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Raw points
+      Enabled: true
+      Topic:
+        Value: /sensing/lidar/roof/points
+        Depth: 5
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Filter size: 10
+      Style: Points
+      Size (Pixels): 2
+      Color Transformer: Intensity
+      Channel Name: intensity
+      Autocompute Intensity Bounds: true
+      Use rainbow: true
+      Decay Time: 0
+      Position Transformer: XYZ
+      Selectable: true
+      Alpha: 1
+      Value: true
+    - Class: rviz_default_plugins/PointCloud2
+      Name: De-skewed points (export or live with --deskew)
+      Enabled: true
+      Topic:
+        Value: /sensing/lidar/roof/points_deskewed
+        Depth: 5
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Filter size: 10
+      Style: Points
+      Size (Pixels): 2
+      Color Transformer: FlatColor
+      Color: 255; 170; 0
+      Decay Time: 0
+      Position Transformer: XYZ
+      Selectable: true
+      Alpha: 1
+      Value: true
+    - Class: rviz_default_plugins/Image
+      Name: Camera image
+      Enabled: true
+      Topic:
+        Value: /sensing/camera/front_cam/image_raw
+        Depth: 5
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+      Normalize Range: true
+      Value: true
+  Enabled: true
+  Global Options:
+    Background Color: 32; 32; 36
+    Fixed Frame: map
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+      Line color: 128; 128; 0
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/ThirdPersonFollower
+      Name: Current View
+      Target Frame: base_link
+      Distance: 25
+      Pitch: 0.6
+      Yaw: 3.14
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0
+      Near Clip Distance: 0.01
+      Value: ThirdPersonFollower (rviz_default_plugins)
+    Saved: ~
+Window Geometry:
+  Displays:
+    collapsed: false
+  Camera image:
+    collapsed: false
+  Height: 1000
+  Width: 1600
+  Time:
+    collapsed: false
+  Views:
+    collapsed: false

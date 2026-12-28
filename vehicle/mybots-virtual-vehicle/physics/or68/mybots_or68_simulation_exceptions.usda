@@ -1,0 +1,19 @@
+#usda 1.0
+(
+    "Documented exceptions for simulation runs (data/or68/simulation_exceptions.json). Generated - do not edit."
+)
+
+over "MyBots"
+{
+    over "base_link"
+    {
+        over "chassis_link"
+        {
+            over "roof_lidar_window"
+            {
+                token visibility = "invisible"
+            }
+        }
+    }
+}
+

@@ -1,0 +1,917 @@
+{
+ "road_lanes": {
+  "ND_W:fwd:0": 265,
+  "ND_W:bwd:0": 398,
+  "ND_A:fwd:0": 439,
+  "ND_A:bwd:0": 460,
+  "ND_B:fwd:0": 507,
+  "ND_B:bwd:0": 531,
+  "ND_E:fwd:0": 788,
+  "ND_E:bwd:0": 917,
+  "EAST:fwd:0": 1530,
+  "EAST:bwd:0": 1837,
+  "SB_E:fwd:0": 1914,
+  "SB_E:fwd:1": 1954,
+  "SB_E:bwd:0": 1993,
+  "SB_E:bwd:1": 2033,
+  "SB_W:fwd:0": 2232,
+  "SB_W:fwd:1": 2332,
+  "SB_W:bwd:0": 2432,
+  "SB_W:bwd:1": 2532,
+  "SW:fwd:0": 2783,
+  "SW:bwd:0": 2909,
+  "WA_M:fwd:0": 3022,
+  "WA_M:bwd:0": 3079,
+  "CA_1:fwd:0": 3190,
+  "CA_1:bwd:0": 3246,
+  "CA_2:fwd:0": 3299,
+  "CA_2:bwd:0": 3326,
+  "CA_3:fwd:0": 3375,
+  "CA_3:bwd:0": 3400,
+  "CA_4:fwd:0": 3447,
+  "CA_4:bwd:0": 3471,
+  "CA_5:fwd:0": 3514,
+  "CA_5:bwd:0": 3536,
+  "MS_1:fwd:0": 3601,
+  "MS_1:bwd:0": 3634,
+  "MS_2A:fwd:0": 3649,
+  "MS_2A:bwd:0": 3657,
+  "MS_2B:fwd:0": 3764,
+  "MS_2B:bwd:0": 3818,
+  "MS_2B:bwd:1": 3873,
+  "MS_2C:fwd:0": 3882,
+  "MS_2C:bwd:0": 3887,
+  "MS_3:fwd:0": 3992,
+  "MS_3:bwd:0": 4045,
+  "WS:fwd:0": 4144,
+  "WS:bwd:0": 4194,
+  "DE:fwd:0": 4263,
+  "DE:bwd:0": 4298,
+  "LR_W:fwd:0": 4381,
+  "LR_W:bwd:0": 4423,
+  "LR_E:fwd:0": 4522,
+  "LR_E:bwd:0": 4572,
+  "NS:fwd:0": 4795,
+  "NS:bwd:0": 4907,
+  "GAR:fwd:0": 4924,
+  "GAR:bwd:0": 4933,
+  "HALL:fwd:0": 5012,
+  "DEP:fwd:0": 5021,
+  "DEP:bwd:0": 5026,
+  "GAR_J1:fwd:0": 11480,
+  "GAR_J1:bwd:0": 11562
+ },
+ "connectors": [
+  {
+   "id": 5059,
+   "junction": "JN0",
+   "turn": "straight",
+   "from_lane": 439,
+   "to_lane": 507
+  },
+  {
+   "id": 5136,
+   "junction": "JN0",
+   "turn": "left",
+   "from_lane": 439,
+   "to_lane": 4933
+  },
+  {
+   "id": 5199,
+   "junction": "JN0",
+   "turn": "right",
+   "from_lane": 439,
+   "to_lane": 5012
+  },
+  {
+   "id": 5216,
+   "junction": "JN0",
+   "turn": "straight",
+   "from_lane": 531,
+   "to_lane": 460
+  },
+  {
+   "id": 5271,
+   "junction": "JN0",
+   "turn": "right",
+   "from_lane": 531,
+   "to_lane": 4933
+  },
+  {
+   "id": 5346,
+   "junction": "JN0",
+   "turn": "left",
+   "from_lane": 531,
+   "to_lane": 5012
+  },
+  {
+   "id": 5401,
+   "junction": "JN0",
+   "turn": "right",
+   "from_lane": 4924,
+   "to_lane": 460
+  },
+  {
+   "id": 5478,
+   "junction": "JN0",
+   "turn": "left",
+   "from_lane": 4924,
+   "to_lane": 507
+  },
+  {
+   "id": 5511,
+   "junction": "JN0",
+   "turn": "straight",
+   "from_lane": 4924,
+   "to_lane": 5012
+  },
+  {
+   "id": 5544,
+   "junction": "J15",
+   "turn": "straight",
+   "from_lane": 398,
+   "to_lane": 439
+  },
+  {
+   "id": 5625,
+   "junction": "J15",
+   "turn": "left",
+   "from_lane": 398,
+   "to_lane": 5026
+  },
+  {
+   "id": 5642,
+   "junction": "J15",
+   "turn": "straight",
+   "from_lane": 460,
+   "to_lane": 265
+  },
+  {
+   "id": 5697,
+   "junction": "J15",
+   "turn": "right",
+   "from_lane": 460,
+   "to_lane": 5026
+  },
+  {
+   "id": 5751,
+   "junction": "J15",
+   "turn": "right",
+   "from_lane": 5021,
+   "to_lane": 265
+  },
+  {
+   "id": 5829,
+   "junction": "J15",
+   "turn": "left",
+   "from_lane": 5021,
+   "to_lane": 439
+  },
+  {
+   "id": 5862,
+   "junction": "J14",
+   "turn": "straight",
+   "from_lane": 507,
+   "to_lane": 788
+  },
+  {
+   "id": 5945,
+   "junction": "J14",
+   "turn": "right",
+   "from_lane": 507,
+   "to_lane": 3601
+  },
+  {
+   "id": 5962,
+   "junction": "J14",
+   "turn": "straight",
+   "from_lane": 917,
+   "to_lane": 531
+  },
+  {
+   "id": 6069,
+   "junction": "J14",
+   "turn": "left",
+   "from_lane": 917,
+   "to_lane": 3601
+  },
+  {
+   "id": 6178,
+   "junction": "J14",
+   "turn": "left",
+   "from_lane": 3634,
+   "to_lane": 531
+  },
+  {
+   "id": 6257,
+   "junction": "J14",
+   "turn": "right",
+   "from_lane": 3634,
+   "to_lane": 788
+  },
+  {
+   "id": 6290,
+   "junction": "J7",
+   "turn": "straight",
+   "from_lane": 265,
+   "to_lane": 3079
+  },
+  {
+   "id": 6409,
+   "junction": "J7",
+   "turn": "left",
+   "from_lane": 265,
+   "to_lane": 3190
+  },
+  {
+   "id": 6426,
+   "junction": "J7",
+   "turn": "straight",
+   "from_lane": 3022,
+   "to_lane": 398
+  },
+  {
+   "id": 6517,
+   "junction": "J7",
+   "turn": "right",
+   "from_lane": 3022,
+   "to_lane": 3190
+  },
+  {
+   "id": 6608,
+   "junction": "J7",
+   "turn": "right",
+   "from_lane": 3246,
+   "to_lane": 398
+  },
+  {
+   "id": 6726,
+   "junction": "J7",
+   "turn": "left",
+   "from_lane": 3246,
+   "to_lane": 3079
+  },
+  {
+   "id": 6759,
+   "junction": "J4",
+   "turn": "straight",
+   "from_lane": 3190,
+   "to_lane": 3299
+  },
+  {
+   "id": 6826,
+   "junction": "J4",
+   "turn": "right",
+   "from_lane": 3190,
+   "to_lane": 4144
+  },
+  {
+   "id": 6843,
+   "junction": "J4",
+   "turn": "straight",
+   "from_lane": 3326,
+   "to_lane": 3246
+  },
+  {
+   "id": 6934,
+   "junction": "J4",
+   "turn": "left",
+   "from_lane": 3326,
+   "to_lane": 4144
+  },
+  {
+   "id": 7027,
+   "junction": "J4",
+   "turn": "left",
+   "from_lane": 4194,
+   "to_lane": 3246
+  },
+  {
+   "id": 7090,
+   "junction": "J4",
+   "turn": "right",
+   "from_lane": 4194,
+   "to_lane": 3299
+  },
+  {
+   "id": 7123,
+   "junction": "J9",
+   "turn": "straight",
+   "from_lane": 3299,
+   "to_lane": 3375
+  },
+  {
+   "id": 7143,
+   "junction": "J9",
+   "turn": "straight",
+   "from_lane": 3400,
+   "to_lane": 3326
+  },
+  {
+   "id": 7200,
+   "junction": "J9",
+   "turn": "right",
+   "from_lane": 5012,
+   "to_lane": 3326
+  },
+  {
+   "id": 7275,
+   "junction": "J9",
+   "turn": "left",
+   "from_lane": 5012,
+   "to_lane": 3375
+  },
+  {
+   "id": 7308,
+   "junction": "J1",
+   "turn": "straight",
+   "from_lane": 3375,
+   "to_lane": 3447
+  },
+  {
+   "id": 7415,
+   "junction": "J1",
+   "turn": "left",
+   "from_lane": 3375,
+   "to_lane": 3634
+  },
+  {
+   "id": 7494,
+   "junction": "J1",
+   "turn": "right",
+   "from_lane": 3375,
+   "to_lane": 3649
+  },
+  {
+   "id": 7511,
+   "junction": "J1",
+   "turn": "straight",
+   "from_lane": 3471,
+   "to_lane": 3400
+  },
+  {
+   "id": 7590,
+   "junction": "J1",
+   "turn": "right",
+   "from_lane": 3471,
+   "to_lane": 3634
+  },
+  {
+   "id": 7697,
+   "junction": "J1",
+   "turn": "left",
+   "from_lane": 3471,
+   "to_lane": 3649
+  },
+  {
+   "id": 7776,
+   "junction": "J1",
+   "turn": "right",
+   "from_lane": 3601,
+   "to_lane": 3400
+  },
+  {
+   "id": 7883,
+   "junction": "J1",
+   "turn": "left",
+   "from_lane": 3601,
+   "to_lane": 3447
+  },
+  {
+   "id": 7915,
+   "junction": "J1",
+   "turn": "straight",
+   "from_lane": 3601,
+   "to_lane": 3649
+  },
+  {
+   "id": 8022,
+   "junction": "J1",
+   "turn": "left",
+   "from_lane": 3657,
+   "to_lane": 3400
+  },
+  {
+   "id": 8101,
+   "junction": "J1",
+   "turn": "right",
+   "from_lane": 3657,
+   "to_lane": 3447
+  },
+  {
+   "id": 8118,
+   "junction": "J1",
+   "turn": "straight",
+   "from_lane": 3657,
+   "to_lane": 3634
+  },
+  {
+   "id": 8151,
+   "junction": "J10",
+   "turn": "straight",
+   "from_lane": 3447,
+   "to_lane": 3514
+  },
+  {
+   "id": 8216,
+   "junction": "J10",
+   "turn": "right",
+   "from_lane": 3447,
+   "to_lane": 4907
+  },
+  {
+   "id": 8233,
+   "junction": "J10",
+   "turn": "straight",
+   "from_lane": 3536,
+   "to_lane": 3471
+  },
+  {
+   "id": 8324,
+   "junction": "J10",
+   "turn": "left",
+   "from_lane": 3536,
+   "to_lane": 4907
+  },
+  {
+   "id": 8412,
+   "junction": "J10",
+   "turn": "left",
+   "from_lane": 4795,
+   "to_lane": 3471
+  },
+  {
+   "id": 8474,
+   "junction": "J10",
+   "turn": "right",
+   "from_lane": 4795,
+   "to_lane": 3514
+  },
+  {
+   "id": 8507,
+   "junction": "J8",
+   "turn": "straight",
+   "from_lane": 788,
+   "to_lane": 1530
+  },
+  {
+   "id": 8598,
+   "junction": "J8",
+   "turn": "right",
+   "from_lane": 788,
+   "to_lane": 3536
+  },
+  {
+   "id": 8615,
+   "junction": "J8",
+   "turn": "straight",
+   "from_lane": 1837,
+   "to_lane": 917
+  },
+  {
+   "id": 8734,
+   "junction": "J8",
+   "turn": "left",
+   "from_lane": 1837,
+   "to_lane": 3536
+  },
+  {
+   "id": 8852,
+   "junction": "J8",
+   "turn": "left",
+   "from_lane": 3514,
+   "to_lane": 917
+  },
+  {
+   "id": 8943,
+   "junction": "J8",
+   "turn": "right",
+   "from_lane": 3514,
+   "to_lane": 1530
+  },
+  {
+   "id": 8976,
+   "junction": "J11",
+   "turn": "straight",
+   "from_lane": 2783,
+   "to_lane": 3022
+  },
+  {
+   "id": 9067,
+   "junction": "J11",
+   "turn": "right",
+   "from_lane": 2783,
+   "to_lane": 4381
+  },
+  {
+   "id": 9084,
+   "junction": "J11",
+   "turn": "straight",
+   "from_lane": 3079,
+   "to_lane": 2909
+  },
+  {
+   "id": 9203,
+   "junction": "J11",
+   "turn": "left",
+   "from_lane": 3079,
+   "to_lane": 4381
+  },
+  {
+   "id": 9321,
+   "junction": "J11",
+   "turn": "left",
+   "from_lane": 4423,
+   "to_lane": 2909
+  },
+  {
+   "id": 9412,
+   "junction": "J11",
+   "turn": "right",
+   "from_lane": 4423,
+   "to_lane": 3022
+  },
+  {
+   "id": 9965,
+   "junction": "J2",
+   "turn": "straight",
+   "from_lane": 3882,
+   "to_lane": 3992
+  },
+  {
+   "id": 10032,
+   "junction": "J2",
+   "turn": "right",
+   "from_lane": 3882,
+   "to_lane": 4572
+  },
+  {
+   "id": 10127,
+   "junction": "J2",
+   "turn": "left",
+   "from_lane": 3882,
+   "to_lane": 4795
+  },
+  {
+   "id": 10144,
+   "junction": "J2",
+   "turn": "straight",
+   "from_lane": 4045,
+   "to_lane": 3887
+  },
+  {
+   "id": 10235,
+   "junction": "J2",
+   "turn": "left",
+   "from_lane": 4045,
+   "to_lane": 4572
+  },
+  {
+   "id": 10304,
+   "junction": "J2",
+   "turn": "right",
+   "from_lane": 4045,
+   "to_lane": 4795
+  },
+  {
+   "id": 10397,
+   "junction": "J2",
+   "turn": "left",
+   "from_lane": 4522,
+   "to_lane": 3887
+  },
+  {
+   "id": 10460,
+   "junction": "J2",
+   "turn": "right",
+   "from_lane": 4522,
+   "to_lane": 3992
+  },
+  {
+   "id": 10492,
+   "junction": "J2",
+   "turn": "straight",
+   "from_lane": 4522,
+   "to_lane": 4795
+  },
+  {
+   "id": 10560,
+   "junction": "J2",
+   "turn": "right",
+   "from_lane": 4907,
+   "to_lane": 3887
+  },
+  {
+   "id": 10652,
+   "junction": "J2",
+   "turn": "left",
+   "from_lane": 4907,
+   "to_lane": 3992
+  },
+  {
+   "id": 10672,
+   "junction": "J2",
+   "turn": "straight",
+   "from_lane": 4907,
+   "to_lane": 4572
+  },
+  {
+   "id": 10809,
+   "junction": "J5",
+   "turn": "left",
+   "from_lane": 3992,
+   "to_lane": 1993
+  },
+  {
+   "id": 10900,
+   "junction": "J5",
+   "turn": "right",
+   "from_lane": 3992,
+   "to_lane": 2332
+  },
+  {
+   "id": 10933,
+   "junction": "J5",
+   "turn": "straight",
+   "from_lane": 1914,
+   "to_lane": 2232
+  },
+  {
+   "id": 11024,
+   "junction": "J5",
+   "turn": "right",
+   "from_lane": 1954,
+   "to_lane": 4045
+  },
+  {
+   "id": 11041,
+   "junction": "J5",
+   "turn": "straight",
+   "from_lane": 1954,
+   "to_lane": 2332
+  },
+  {
+   "id": 11168,
+   "junction": "J5",
+   "turn": "left",
+   "from_lane": 2432,
+   "to_lane": 4045
+  },
+  {
+   "id": 11185,
+   "junction": "J5",
+   "turn": "straight",
+   "from_lane": 2432,
+   "to_lane": 1993
+  },
+  {
+   "id": 11202,
+   "junction": "J5",
+   "turn": "straight",
+   "from_lane": 2532,
+   "to_lane": 2033
+  },
+  {
+   "id": 11555,
+   "junction": "JN0",
+   "turn": "left",
+   "from_lane": 11480,
+   "to_lane": 507
+  },
+  {
+   "id": 11635,
+   "junction": "JN0",
+   "turn": "left",
+   "from_lane": 439,
+   "to_lane": 11562
+  }
+ ],
+ "ring": [
+  {
+   "id": 9441,
+   "kind": "ring"
+  },
+  {
+   "id": 9478,
+   "kind": "ring"
+  },
+  {
+   "id": 9505,
+   "kind": "ring"
+  },
+  {
+   "id": 9542,
+   "kind": "ring"
+  },
+  {
+   "id": 9569,
+   "kind": "ring"
+  },
+  {
+   "id": 9606,
+   "kind": "ring"
+  },
+  {
+   "id": 9633,
+   "kind": "ring"
+  },
+  {
+   "id": 9668,
+   "kind": "ring"
+  },
+  {
+   "id": 9701,
+   "kind": "entry"
+  },
+  {
+   "id": 9734,
+   "kind": "exit"
+  },
+  {
+   "id": 9767,
+   "kind": "entry"
+  },
+  {
+   "id": 9800,
+   "kind": "exit"
+  },
+  {
+   "id": 9833,
+   "kind": "entry"
+  },
+  {
+   "id": 9866,
+   "kind": "exit"
+  },
+  {
+   "id": 9899,
+   "kind": "entry"
+  },
+  {
+   "id": 9932,
+   "kind": "exit"
+  }
+ ],
+ "crosswalks": [
+  {
+   "id": 11209,
+   "junction": "J1",
+   "road": "CA_3"
+  },
+  {
+   "id": 11216,
+   "junction": "J1",
+   "road": "CA_4"
+  },
+  {
+   "id": 11223,
+   "junction": "J1",
+   "road": "MS_1"
+  },
+  {
+   "id": 11230,
+   "junction": "J1",
+   "road": "MS_2A"
+  },
+  {
+   "id": 11237,
+   "junction": "J2",
+   "road": "MS_2C"
+  },
+  {
+   "id": 11244,
+   "junction": "J2",
+   "road": "MS_3"
+  },
+  {
+   "id": 11251,
+   "junction": "J2",
+   "road": "LR_E"
+  },
+  {
+   "id": 11258,
+   "junction": "J2",
+   "road": "NS"
+  }
+ ],
+ "regulatory": {
+  "JN0": [
+   11265
+  ],
+  "J15": [
+   11272
+  ],
+  "J14": [
+   11279
+  ],
+  "J7": [
+   11286
+  ],
+  "J4": [
+   11293
+  ],
+  "J9": [
+   11300
+  ],
+  "J1": [
+   11316,
+   11320,
+   11324,
+   11328
+  ],
+  "J10": [
+   11335
+  ],
+  "J8": [
+   11342
+  ],
+  "J11": [
+   11349
+  ],
+  "J3": [
+   11374
+  ],
+  "J2": [
+   11399
+  ],
+  "J5": [
+   11404
+  ]
+ },
+ "signals": {
+  "J1_CA_3": {
+   "regulatory_element": 11316,
+   "light_way": 11315,
+   "approach_lanelets": [
+    3375
+   ],
+   "connector_lanelets": [
+    7308,
+    7415,
+    7494
+   ],
+   "phase": "EW"
+  },
+  "J1_CA_4": {
+   "regulatory_element": 11320,
+   "light_way": 11319,
+   "approach_lanelets": [
+    3471
+   ],
+   "connector_lanelets": [
+    7511,
+    7590,
+    7697
+   ],
+   "phase": "EW"
+  },
+  "J1_MS_1": {
+   "regulatory_element": 11324,
+   "light_way": 11323,
+   "approach_lanelets": [
+    3601
+   ],
+   "connector_lanelets": [
+    7776,
+    7883,
+    7915
+   ],
+   "phase": "NS"
+  },
+  "J1_MS_2A": {
+   "regulatory_element": 11328,
+   "light_way": 11327,
+   "approach_lanelets": [
+    3657
+   ],
+   "connector_lanelets": [
+    8022,
+    8101,
+    8118
+   ],
+   "phase": "NS"
+  }
+ },
+ "parking": {
+  "lot": 11409,
+  "spaces": [
+   11412,
+   11415,
+   11418,
+   11421
+  ]
+ },
+ "counts": {
+  "nodes": 11096,
+  "ways": 350,
+  "relations": 189,
+  "lanelets": 173,
+  "regulatory_elements": 16
+ },
+ "origin": {
+  "latitude": 37.0,
+  "longitude": -95.0,
+  "altitude": 0.0,
+  "note": "PLACEHOLDER origin for lat/lon tags. Set your real site origin and re-run the export. local_x/local_y (metres, = Isaac world X/Y) are authoritative."
+ }
+}

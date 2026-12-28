@@ -1,0 +1,6346 @@
+{
+ "schema": "mybots.profile_verification/1",
+ "isaac_sim": "6.1.0",
+ "created": "2026-12-03",
+ "source": "v0.1.0 gate G2; 2D frame check R3-2D (2026-11-25); R5-G2 any-rate re-verification 2026-11-30; R5-G2 any-rate re-verification 2026-12-01; R5-G2 any-rate re-verification 2026-12-03; R5-G2 any-rate re-verification 2026-12-03; v0.2.0 gate run gates_e095c1b G2 (2026-12-16): VLS_128, multiScan136_Profile01_20Hz_0p125deg, multiScan166_Profile01_20Hz_0p125deg not verified (user decision 2026-12-16); v0.2.0 camera lens decision (2026-12-16): Camera_SG2_OX03CC_5200_GMSL2_H60YA, SG2-AR0233C-5200-G2A-H100F1A, SG5-IMX490C-5300-GMSL2-H110SA not verified (orthographic fisheye removed, user decision 2026-12-16)",
+ "profiles": {
+  "generic_rotary": {
+   "type": "lidar",
+   "source": "custom",
+   "rate_hz": null,
+   "verified": false,
+   "reasons": [
+    "could not be created: ValueError: Lidar config 'generic_rotary' not found. Available configs: Example_Rotary, Example_Rotary_2D, Example_Solid_State, LMS4000, LMS5xx, LRS4000, ML30S, MLXS, MRS1000, OS0, OS1, OS2, RPLIDAR_S2E, Simple_Example_Solid_State, VLS_128, XT32_SD10, microScan3, multiScan100, nanoScan3, picoScan100. See SUPPORTED_LIDAR_CONFIGS for the full asset paths and per-config variant sets.",
+    "no scan rate in the profile table"
+   ],
+   "smoke": {
+    "created": false,
+    "cache": "n/a (no asset file)",
+    "points": null,
+    "frame": null
+   },
+   "timing": null,
+   "no_data": "cannot be created in Isaac 6.1"
+  },
+  "Camera_SG2_OX03CC_5200_GMSL2_H60YA": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": false,
+   "reasons": [
+    "not verified: removed from the product (user decision 2026-12-16) - orthographic fisheye: the NVIDIA USD authors only the removed cameraProjectionType fisheyeOrthographic (omni.replicator.core CHANGELOG.md:683) and no NVIDIA lens schema in Isaac 6.1 matches an orthographic projection (Isaac 6.1 RTX renders it as a pinhole)"
+   ],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 1800,
+    "median_px": 1.102,
+    "max_px": 1.681,
+    "candidates": 1
+   },
+   "frames": 90,
+   "owner_rule": true
+  },
+  "Inspector83x": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 15.0,
+   "gate_rate_hz": 15.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 675,
+    "median_px": 1.183,
+    "max_px": 1.744,
+    "candidates": 1
+   },
+   "frames": 45
+  },
+  "InspectorP61x": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 40.0,
+   "gate_rate_hz": 40.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 1170,
+    "median_px": 1.162,
+    "max_px": 1.682,
+    "candidates": 1
+   },
+   "frames": 90,
+   "g2": "R5-G2 (true rate, R5-contract)"
+  },
+  "SG2-AR0233C-5200-G2A-H100F1A": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": false,
+   "reasons": [
+    "not verified: removed from the product (user decision 2026-12-16) - orthographic fisheye: the NVIDIA USD authors only the removed cameraProjectionType fisheyeOrthographic (omni.replicator.core CHANGELOG.md:683) and no NVIDIA lens schema in Isaac 6.1 matches an orthographic projection (Isaac 6.1 RTX renders it as a pinhole)"
+   ],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 5130,
+    "median_px": 1.131,
+    "max_px": 1.896,
+    "candidates": 1
+   },
+   "frames": 90,
+   "owner_rule": true
+  },
+  "SG3S-ISX031C-GMSL2F-H190XA": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": false,
+   "reasons": [
+    "not verified: converted to NVIDIA OmniLensDistortionOpenCvFisheyeAPI k1..k4 = 0 (user decision 2026-12-16); awaiting GPU re-check g2_cameras_v020 + lens_check_or68; the earlier G2 PASS judged the old pinhole rendering on an earlier test vehicle (lead decision 2026-12-16: out of the product until then)"
+   ],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 13550,
+    "median_px": 1.067,
+    "max_px": 1.808,
+    "candidates": 1
+   },
+   "frames": 90,
+   "owner_rule": true
+  },
+  "SG5-IMX490C-5300-GMSL2-H110SA": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": false,
+   "reasons": [
+    "not verified: removed from the product (user decision 2026-12-16) - orthographic fisheye: the NVIDIA USD authors only the removed cameraProjectionType fisheyeOrthographic (omni.replicator.core CHANGELOG.md:683) and no NVIDIA lens schema in Isaac 6.1 matches an orthographic projection (Isaac 6.1 RTX renders it as a pinhole)"
+   ],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 7122,
+    "median_px": 1.097,
+    "max_px": 1.778,
+    "candidates": 1
+   },
+   "frames": 90,
+   "owner_rule": true
+  },
+  "SG8S-AR0820C-5300-G2A-H120YA": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "opencvFisheye",
+    "candidate": "opencvFisheye (as recorded)",
+    "observations": 8275,
+    "median_px": 1.124,
+    "max_px": 2.508,
+    "candidates": 1
+   },
+   "frames": 90,
+   "g2": "g2_cameras_v020 (OR68, NVIDIA OpenCvFisheye) + lens_check_or68",
+   "owner_approved_return": {
+    "approved": "user 2026-12-16, answer 2 after lens_check_or68 (D20): 'APPROVED back into the product under D20 (R1 26/26, R2 pass)'",
+    "r1": {
+     "job": "g2_cameras_v020",
+     "when": "2026-12-16 12:46-13:21 UTC",
+     "commit": "d8cacef",
+     "file": "cameras.json of job g2_cameras_v020 (maintainers' record, not shipped; sha256 below)",
+     "sha256": "8268a27140faecf1d13e985cd95554ccd6aafb8d67c3b9112299ba9bfe1eeb91",
+     "result": "PASS (26 of 26)",
+     "note": "recorded disturbance (job log, 2026-12-16T12:55:14Z): during this job, from 12:46:25 until about 12:54, a second process on the same machine ran 46 unit tests (seconds) and read USD files. That breaks the owner rule of 2026-12-16 item 3 (only light desk work during a judged run); the job's timing check (A1-1) results must be read with this note. All timing checks were true for all 26 profiles. That the disturbance does not change the result is the effect of the owner's approval (user answer 2 accepted R1 26/26), not a measured fact."
+    },
+    "r2": {
+     "job": "lens_check_or68",
+     "when": "2026-12-16 19:01-19:16 UTC",
+     "commit": "5690482",
+     "file": "lens_check_or68.json of job lens_check_or68 (maintainers' record, not shipped; sha256 below)",
+     "sha256": "40855a446e4f36ea6d29a07816e83fb323b201cb0117e3953539f1f87eee445c",
+     "result": "PASS: opencvFisheye (as recorded), obs 2224, frames 26, median 1.175 px, max 2.817 px"
+    }
+   }
+  },
+  "SG8S-AR0820C-5300-G2A-H30YA": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 540,
+    "median_px": 1.197,
+    "max_px": 1.736,
+    "candidates": 1
+   },
+   "frames": 90
+  },
+  "SG8S-AR0820C-5300-G2A-H60SA": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": false,
+   "reasons": [
+    "not verified: lens_check_or68 FAIL (R2-b) - opencvFisheye (as recorded) max 4.524 px > 4.0 px (median 1.228 px, 499 obs, 26 frames; 2026-12-16); stays out, recorded FAIL, in the release notes (user 2026-12-16)"
+   ],
+   "tags": {
+    "model": "opencvFisheye",
+    "candidate": "opencvFisheye (as recorded)",
+    "observations": 1889,
+    "median_px": 1.133,
+    "max_px": 4.783,
+    "candidates": 1
+   },
+   "frames": 90,
+   "owner_rule": true
+  },
+  "Visionary-T_Mini": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "opencvPinhole",
+    "candidate": "opencvPinhole (as recorded)",
+    "observations": 5563,
+    "median_px": 1.053,
+    "max_px": 1.769,
+    "candidates": 1
+   },
+   "frames": 90
+  },
+  "ZED_X": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 60.0,
+   "gate_rate_hz": 60.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 8886,
+    "median_px": 1.057,
+    "max_px": 1.601,
+    "candidates": 1
+   },
+   "frames": 90,
+   "g2": "R5-G2 (true rate, R5-contract)"
+  },
+  "hawk_v1.1_nominal": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 60.0,
+   "gate_rate_hz": 60.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "fisheyePolynomial",
+    "candidate": "fisheyePolynomial (as recorded)",
+    "observations": 11852,
+    "median_px": 1.122,
+    "max_px": 3.125,
+    "candidates": 1
+   },
+   "frames": 90,
+   "g2": "R5-G2 (true rate, R5-contract)"
+  },
+  "oak4_d": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 4950,
+    "median_px": 1.132,
+    "max_px": 1.745,
+    "candidates": 1
+   },
+   "frames": 90
+  },
+  "oak4_d_wide": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 7829,
+    "median_px": 1.088,
+    "max_px": 1.759,
+    "candidates": 1
+   },
+   "frames": 90
+  },
+  "oak_d_pro_poe": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 4950,
+    "median_px": 1.135,
+    "max_px": 1.752,
+    "candidates": 1
+   },
+   "frames": 90
+  },
+  "oak_d_pro_w_poe": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 7829,
+    "median_px": 1.085,
+    "max_px": 1.685,
+    "candidates": 1
+   },
+   "frames": 90
+  },
+  "oak_d_tof": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 5490,
+    "median_px": 1.159,
+    "max_px": 1.843,
+    "candidates": 1
+   },
+   "frames": 90
+  },
+  "orbbec_femtomega_v1.0": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 15.0,
+   "gate_rate_hz": 15.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 2745,
+    "median_px": 1.144,
+    "max_px": 1.714,
+    "candidates": 1
+   },
+   "frames": 45
+  },
+  "orbbec_gemini2_v1.0": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 6127,
+    "median_px": 1.097,
+    "max_px": 1.711,
+    "candidates": 1
+   },
+   "frames": 90
+  },
+  "orbbec_gemini_335": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 6135,
+    "median_px": 1.095,
+    "max_px": 1.717,
+    "candidates": 1
+   },
+   "frames": 90
+  },
+  "orbbec_gemini_335L": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 7231,
+    "median_px": 1.028,
+    "max_px": 1.713,
+    "candidates": 1
+   },
+   "frames": 90
+  },
+  "owl": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 120.0,
+   "gate_rate_hz": 120.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "fisheyePolynomial",
+    "candidate": "fisheyePolynomial (as recorded)",
+    "observations": 39565,
+    "median_px": 1.044,
+    "max_px": 1.891,
+    "candidates": 1
+   },
+   "frames": 90,
+   "g2": "R5-G2 (true rate, R5-contract)"
+  },
+  "rsd455": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 90.0,
+   "gate_rate_hz": 90.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 7020,
+    "median_px": 1.033,
+    "max_px": 1.684,
+    "candidates": 1
+   },
+   "frames": 90,
+   "g2": "R5-G2 (true rate, R5-contract)"
+  },
+  "rsd457": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 90.0,
+   "gate_rate_hz": 90.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 7020,
+    "median_px": 1.037,
+    "max_px": 1.593,
+    "candidates": 1
+   },
+   "frames": 90,
+   "g2": "R5-G2 (true rate, R5-contract)"
+  },
+  "rsd555": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 60.0,
+   "gate_rate_hz": 60.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "pinhole",
+    "candidate": "pinhole K",
+    "observations": 4500,
+    "median_px": 1.119,
+    "max_px": 1.748,
+    "candidates": 1
+   },
+   "frames": 90,
+   "g2": "R5-G2 (true rate, R5-contract)"
+  },
+  "safeVisionary2": {
+   "type": "camera",
+   "source": "isaac_rtx",
+   "rate_hz": 30.0,
+   "gate_rate_hz": 30.0,
+   "verified": true,
+   "reasons": [],
+   "tags": {
+    "model": "opencvPinhole",
+    "candidate": "opencvPinhole (as recorded)",
+    "observations": 5573,
+    "median_px": 1.055,
+    "max_px": 1.599,
+    "candidates": 1
+   },
+   "frames": 90
+  },
+  "Example_Rotary": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 218787,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.0
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 224704,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Example_Rotary_2D": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 214683,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 236798,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Example_Solid_State": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 40176,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      0.0
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 50000,
+   "firings_per_scan": 50000,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS4111R_Profile01_3p0m_0p0833deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 600,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: skips 600 / bad gaps 0; frame: walls within tolerance on no axis only"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 103,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 137,
+   "firings_per_scan": 840,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "LMS4121R_Profile01_3p0m_0p0833deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 600,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 103,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS4124R_Profile01_5p5m_0p0833deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 600,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: skips 600 / bad gaps 0; frame: walls within tolerance on no axis only"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 105,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 155,
+   "firings_per_scan": 840,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "LMS5xxExtendedRange_Profile00_25Hz_0p1667deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 283,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 1115,
+   "firings_per_scan": 1140,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxExtendedRange_Profile01_25Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 188,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 641,
+   "firings_per_scan": 760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxExtendedRange_Profile02_35Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 35,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 276,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 2.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 742,
+   "firings_per_scan": 760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxExtendedRange_Profile03_35Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 35,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 139,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 2.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 339,
+   "firings_per_scan": 380,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxExtendedRange_Profile04_50Hz_0p3333deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 397,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 6.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 456,
+   "firings_per_scan": 570,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxExtendedRange_Profile05_50Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 264,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 6.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 371,
+   "firings_per_scan": 380,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxExtendedRange_Profile06_75Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 75,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 280,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 4.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 320,
+   "firings_per_scan": 380,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxExtendedRange_Profile07_75Hz_1p0deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 75,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 140,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 4.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 168,
+   "firings_per_scan": 190,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxExtendedRange_Profile08_100Hz_0p667deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 100,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 265,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 241,
+   "firings_per_scan": 285,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxExtendedRange_Profile09_100Hz_1p0deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 100,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 140,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 169,
+   "firings_per_scan": 190,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxExtendedRange_Profile10_50Hz_0p1667deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 892,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      -0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxExtendedRange_Profile11_75Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 37,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: scan intervals [81081081, 135135135, 216216216, 216216217] != period 27027027; skips 0 / bad gaps 20; 21 of 21 scans incomplete (RTX frame gap)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 557,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 2.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 742,
+   "firings_per_scan": 760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "LMS5xxExtendedRange_Profile12_100Hz_0p1667deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 842,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxExtendedRange_Profile13_100Hz_0p3333deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 447,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 6.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxExtendedRange_Profile14_100Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 302,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 6.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxExtendedRange_Profile15_25Hz_0p083deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 12,
+   "verified": false,
+   "reasons": [
+    "not verified: RTX over-delivers (~29,000 points/scan for 2,289 beams)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 1742,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 5.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)",
+   "owner_rule": true
+  },
+  "LMS5xxExtendedRange_Profile16_25Hz_0p042deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 6,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 3329,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 71,
+    "expected": 18.0,
+    "skipped": 0,
+    "bad_gaps": 70
+   },
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 10.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxLiteHR_Profile01_25Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 188,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 743,
+   "firings_per_scan": 760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxLiteHR_Profile03_35Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 35,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 138,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 2.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 370,
+   "firings_per_scan": 380,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxLiteHR_Profile05_50Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 264,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 6.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 321,
+   "firings_per_scan": 380,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxLiteHR_Profile06_75Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 75,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 280,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 4.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 319,
+   "firings_per_scan": 380,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxLiteHR_Profile07_75Hz_1p0deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 75,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 140,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 4.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 159,
+   "firings_per_scan": 190,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxLiteSR_Profile01_25Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 188,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 603,
+   "firings_per_scan": 760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxLiteSR_Profile03_35Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 35,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 138,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 2.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 320,
+   "firings_per_scan": 380,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxLiteSR_Profile05_50Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 264,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 6.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 371,
+   "firings_per_scan": 380,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxLiteSR_Profile06_75Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 75,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 280,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 4.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 319,
+   "firings_per_scan": 380,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxLiteSR_Profile07_75Hz_1p0deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 75,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 140,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 4.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 159,
+   "firings_per_scan": 190,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxProHR_Profile00_25Hz_0p1667deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 283,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 1115,
+   "firings_per_scan": 1140,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxProHR_Profile01_25Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 188,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 603,
+   "firings_per_scan": 760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxProHR_Profile02_35Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 35,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 276,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 2.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 742,
+   "firings_per_scan": 760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxProHR_Profile03_35Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 35,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 138,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 2.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 320,
+   "firings_per_scan": 380,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxProHR_Profile04_50Hz_0p3333deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 397,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      -0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 6.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 454,
+   "firings_per_scan": 570,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxProHR_Profile05_50Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 264,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 6.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 371,
+   "firings_per_scan": 380,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxProHR_Profile06_75Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 75,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 280,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 4.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 319,
+   "firings_per_scan": 380,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxProHR_Profile07_75Hz_1p0deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 75,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 140,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 4.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 159,
+   "firings_per_scan": 190,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxProHR_Profile08_100Hz_0p667deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 100,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 265,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 239,
+   "firings_per_scan": 285,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxProHR_Profile09_100Hz_1p0deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 100,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 140,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 160,
+   "firings_per_scan": 190,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxProHR_Profile10_50Hz_0p1667deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 839,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxProHR_Profile11_75Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 37,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: scan intervals [81081081, 135135135, 216216216, 216216217] != period 27027027; skips 0 / bad gaps 20; 21 of 21 scans incomplete (RTX frame gap)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 557,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 2.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 600,
+   "firings_per_scan": 760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "LMS5xxProHR_Profile12_100Hz_0p1667deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 845,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxProHR_Profile13_100Hz_0p3333deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 447,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 6.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxProHR_Profile14_100Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 299,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 6.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxProHR_Profile15_25Hz_0p083deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 12,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 1684,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 5.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxProHR_Profile16_25Hz_0p042deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 6,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 3329,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 71,
+    "expected": 18.0,
+    "skipped": 0,
+    "bad_gaps": 70
+   },
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 10.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxProSR_Profile00_25Hz_0p1667deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 283,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 1115,
+   "firings_per_scan": 1140,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxProSR_Profile01_25Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 188,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 603,
+   "firings_per_scan": 760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxProSR_Profile02_35Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 35,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 433,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 2.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 742,
+   "firings_per_scan": 760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxProSR_Profile03_35Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 35,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 138,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 2.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 320,
+   "firings_per_scan": 380,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxProSR_Profile04_50Hz_0p3333deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 397,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 6.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 454,
+   "firings_per_scan": 570,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxProSR_Profile05_50Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 264,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 6.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 371,
+   "firings_per_scan": 380,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "LMS5xxProSR_Profile06_75Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 75,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 280,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 4.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 319,
+   "firings_per_scan": 380,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxProSR_Profile07_75Hz_1p0deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 75,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 140,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 4.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 159,
+   "firings_per_scan": 190,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxProSR_Profile08_100Hz_0p667deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 100,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 209,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 239,
+   "firings_per_scan": 285,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxProSR_Profile09_100Hz_1p0deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 100,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 177,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 160,
+   "firings_per_scan": 190,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "corner -135 deg"
+  },
+  "LMS5xxProSR_Profile10_50Hz_0p1667deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 839,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxProSR_Profile11_75Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 37,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: scan intervals [81081081, 135135135, 216216216, 216216217] != period 27027027; skips 0 / bad gaps 20; 21 of 21 scans incomplete (RTX frame gap)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 506,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 2.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 742,
+   "firings_per_scan": 760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "LMS5xxProSR_Profile12_100Hz_0p1667deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 898,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxProSR_Profile13_100Hz_0p3333deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 447,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 6.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxProSR_Profile14_100Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 299,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 6.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxProSR_Profile15_25Hz_0p083deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 12,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 1684,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 5.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "LMS5xxProSR_Profile16_25Hz_0p042deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 6,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 3442,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 71,
+    "expected": 18.0,
+    "skipped": 0,
+    "bad_gaps": 70
+   },
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 10.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "ML30S": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 0,
+    "frame": {
+     "ok": false,
+     "reason": "no points"
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 28,
+    "expected": 30.0,
+    "skipped": 1,
+    "bad_gaps": 0
+   },
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)",
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "MLXS": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 62258,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.02
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 99331,
+   "firings_per_scan": 108000,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS0_REV6_128ch10hz1024res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 52980,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 55177,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS0_REV6_128ch10hz2048res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 105894,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 134336,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS0_REV6_128ch10hz512res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 26483,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 27572,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS0_REV6_128ch20hz1024res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 52977,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 55067,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS0_REV6_128ch20hz512res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 26494,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 33618,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS0_REV7_128ch10hz1024res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 52799,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 60118,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS0_REV7_128ch10hz2048res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 105549,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 109751,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS0_REV7_128ch10hz512res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 26391,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 32913,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS0_REV7_128ch20hz1024res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 52823,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 55057,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS0_REV7_128ch20hz512res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 26409,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 30040,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS1_REV6_128ch10hz1024res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 64000,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 66666,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS1_REV6_128ch10hz2048res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 127859,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 134659,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS1_REV6_128ch10hz512res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 31974,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 30554,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS1_REV6_128ch20hz1024res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 64023,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 61306,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS1_REV6_128ch20hz512res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 31986,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 38413,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS1_REV6_32ch10hz1024res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 15866,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 19246,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS1_REV6_32ch10hz2048res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 31710,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 33055,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS1_REV6_32ch10hz512res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 7921,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      -0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 8404,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS1_REV6_32ch20hz1024res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 15875,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 16531,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS1_REV6_32ch20hz512res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 7929,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 8399,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS1_REV7_128ch10hz1024res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 63715,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 61071,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS1_REV7_128ch10hz2048res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 127375,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 151641,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS1_REV7_128ch10hz512res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 31832,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 33220,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS1_REV7_128ch20hz1024res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 63738,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 61020,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS1_REV7_128ch20hz512res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 31833,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.036
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 37870,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS2_REV6_128ch10hz1024res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 97493,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.078
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 109368,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS2_REV6_128ch10hz2048res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 194764,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.078
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 216129,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS2_REV6_128ch10hz512res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 48767,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.078
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 44880,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS2_REV6_128ch20hz1024res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 97506,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.078
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 101784,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS2_REV6_128ch20hz512res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 48795,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.078
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 54712,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS2_REV7_128ch10hz1024res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 113748,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.078
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 118096,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS2_REV7_128ch10hz2048res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 227438,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.078
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 231489,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS2_REV7_128ch10hz512res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 56870,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.078
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 58052,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS2_REV7_128ch20hz1024res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 113776,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.078
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 116099,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "OS2_REV7_128ch20hz512res": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 56900,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.078
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 52550,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile01_12p5Hz_0p04deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 12,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 1494,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 5.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 5951,
+   "firings_per_scan": 9000,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile01_12p5Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 12,
+   "verified": false,
+   "reasons": [
+    "not verified: RTX delivers partial scans (MRS1000)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 143,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "output_class": "chunked",
+   "chunks_per_scan_native": 4.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 716,
+   "firings_per_scan": 1100,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "owner_rule": true
+  },
+  "Profile01_4p0m_33p3Hz": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 33,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: scan intervals [30303030, 30303031, 90909091] != period 30303030; skips 0 / bad gaps 18; frame: walls within tolerance on ['y'] axis only"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 118,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 2.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 282,
+   "firings_per_scan": 537,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "Profile02_12p5Hz_0p06deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 12,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 1000,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 4.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 3528,
+   "firings_per_scan": 6000,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile02_4p0m_25p0Hz": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 410,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 9.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "Profile02_6p25Hz_0p125deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 6,
+   "verified": false,
+   "reasons": [
+    "not verified: RTX delivers partial scans (MRS1000)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 0,
+    "frame": {
+     "ok": false,
+     "reason": "no points"
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 0,
+    "expected": 18.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "no_data": "produces no points (v0.1.0 gate G2: no points within 20 s)",
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 1423,
+   "firings_per_scan": 2200,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "owner_rule": true
+  },
+  "Profile03_3p125Hz_0p0625deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 3,
+   "verified": false,
+   "reasons": [
+    "not verified: RTX delivers partial scans (MRS1000)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 0,
+    "frame": {
+     "ok": false,
+     "reason": "no points"
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 0,
+    "expected": 9.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 2221,
+   "firings_per_scan": 4400,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "Profile03_5p5m_33p3Hz": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 33,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: scan intervals [30303030, 30303031, 90909091] != period 30303030; skips 0 / bad gaps 18"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 172,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 2.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 355,
+   "firings_per_scan": 537,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "Profile04_12p5Hz_0p1deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 12,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 478,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 5.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 2379,
+   "firings_per_scan": 3600,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile04_5p5m_25p0Hz": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 410,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 9.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "Profile05_12p5Hz_0p12deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 12,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 428,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 4.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 1766,
+   "firings_per_scan": 3000,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile05_9p0m_25p0Hz": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: no recorded scans"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 1284,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 9.0,
+   "chunks_per_scan": null,
+   "points_median": null,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null,
+   "no_data": "no recorded scans under the any-rate timing (R5-G2)"
+  },
+  "Profile06_9p0m_20p0Hz": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 294,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 2.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 1817,
+   "firings_per_scan": 2751,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile11_12p5Hz_0p02deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 12,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 2988,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 5.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 11740,
+   "firings_per_scan": 18000,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile31_12p5Hz_0p24deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 12,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 248,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 4.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 879,
+   "firings_per_scan": 1500,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile32_12p5Hz_0p12deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 12,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 500,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 5.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 2054,
+   "firings_per_scan": 3000,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile33_12p5Hz_0p08deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 12,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 595,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 4.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 2646,
+   "firings_per_scan": 4500,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile35_12p5Hz_0p04deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 12,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 1284,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 5.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 6632,
+   "firings_per_scan": 9000,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile61_25Hz_0p08deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 1065,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 2976,
+   "firings_per_scan": 4500,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile62_25Hz_0p12deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 706,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 9.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 1698,
+   "firings_per_scan": 3000,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile64_25Hz_0p2deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 426,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 1191,
+   "firings_per_scan": 1800,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile65_25Hz_0p24deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 352,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 9.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 882,
+   "firings_per_scan": 1500,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile71_25Hz_0p04deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 2114,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 6013,
+   "firings_per_scan": 9000,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile91_25Hz_0p48deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 174,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 9.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 441,
+   "firings_per_scan": 750,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile92_25Hz_0p24deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 354,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 1021,
+   "firings_per_scan": 1500,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile93_25Hz_0p16deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 537,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 9.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 1324,
+   "firings_per_scan": 2250,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Profile95_25Hz_0p08deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 1058,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 12.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 3090,
+   "firings_per_scan": 4500,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "RPLIDAR_S2E": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 1181,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 1261,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "Simple_Example_Solid_State": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 30,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: frame: nothing in view to verify the frame"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 3,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 88,
+    "expected": 90.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 5,
+   "firings_per_scan": 12,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "VLS_128": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: frame: nothing in view to verify the frame",
+    "user decision 2026-12-16: not verified for v0.2.0 - from the roof there is nothing in view to verify the frame; not covered by W2; re-test in the calibration room (v0.3.0), whose targets give a frame to verify against"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 0,
+    "frame": {
+     "ok": false,
+     "reason": "no points"
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 13824,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing), v0.2.0 gate run gates_e095c1b",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "XT32_SD10": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 10,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 20439,
+    "frame": {
+     "ground_ok": true,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [
+      -0.0
+     ],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": {
+    "ok": true,
+    "scans": 29,
+    "expected": 30.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "output_class": "whole-scan",
+   "chunks_per_scan_native": 1.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 21814,
+   "firings_per_scan": null,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "multiScan136_Profile01_20Hz_0p125deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: frame: nothing in view to verify the frame",
+    "user decision 2026-12-16: not verified for v0.2.0 - from the roof there is nothing in view to verify the frame; not covered by W2; re-test in the calibration room (v0.3.0), whose targets give a frame to verify against"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 2299,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      -0.0
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 4059,
+   "firings_per_scan": 10800,
+   "g2": "R5-G2 (any-rate timing), v0.2.0 gate run gates_e095c1b",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "multiScan165S_Profile01_20Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": true,
+   "reasons": [],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 2001,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 5700,
+   "firings_per_scan": 11520,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane"
+  },
+  "multiScan165_Profile01_20Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: frame: nothing in view to verify the frame"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 2001,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 3955,
+   "firings_per_scan": 11520,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "multiScan166_Profile01_20Hz_0p125deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: frame: nothing in view to verify the frame",
+    "user decision 2026-12-16: not verified for v0.2.0 - from the roof there is nothing in view to verify the frame; not covered by W2; re-test in the calibration room (v0.3.0), whose targets give a frame to verify against"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 2298,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      -0.0
+     ]
+    }
+   },
+   "timing": null,
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 4570,
+   "firings_per_scan": 10800,
+   "g2": "R5-G2 (any-rate timing), v0.2.0 gate run gates_e095c1b",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "nanoScan3": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 33,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: scan intervals [30303030, 30303031, 90909091] != period 30303030; skips 0 / bad gaps 18"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 0,
+    "frame": {
+     "ok": false,
+     "reason": "no points"
+    }
+   },
+   "timing": null,
+   "no_data": "produces no points (v0.1.0 gate G2: no points within 20 s)",
+   "frame_2d": {
+    "verified": false,
+    "placement": null
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 862,
+   "firings_per_scan": 1651,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "picoScan120_Profile03_20Hz_0p1deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 895,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 1377,
+   "firings_per_scan": 2760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Core_Profile02_15Hz_0p33deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 15,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: skips 15 / bad gaps 0"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 208,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 0,
+    "expected": 45.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "no_data": "records no scans in a run (v0.1.0 gate G2: 0 scans recorded)",
+   "frame_2d": {
+    "verified": false,
+    "placement": "p1"
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 566,
+   "firings_per_scan": 836,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "picoScan150Core_Profile05_25Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 256,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 9.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 743,
+   "firings_per_scan": 1104,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Core_Profile11_15Hz_1p0deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 15,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: skips 15 / bad gaps 0; frame: walls within tolerance on ['y'] axis only"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 69,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 0,
+    "expected": 45.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "no_data": "records no scans in a run (v0.1.0 gate G2: 0 scans recorded)",
+   "frame_2d": {
+    "verified": false,
+    "placement": "p1"
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 136,
+   "firings_per_scan": 276,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "picoScan150Prime_Profile01_15Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 15,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: skips 15 / bad gaps 0"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 137,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 0,
+    "expected": 45.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "no_data": "records no scans in a run (v0.1.0 gate G2: 0 scans recorded)",
+   "frame_2d": {
+    "verified": false,
+    "placement": "p1"
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 371,
+   "firings_per_scan": 552,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "picoScan150Prime_Profile02_15Hz_0p33deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 15,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: skips 15 / bad gaps 0"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 58,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 0,
+    "expected": 45.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "no_data": "records no scans in a run (v0.1.0 gate G2: 0 scans recorded)",
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 424,
+   "firings_per_scan": 836,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "picoScan150Prime_Profile03_20Hz_0p1deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 891,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 1854,
+   "firings_per_scan": 2760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Prime_Profile04_20Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 242,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 559,
+   "firings_per_scan": 1104,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Prime_Profile05_25Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 255,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 9.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 562,
+   "firings_per_scan": 1104,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Prime_Profile06_30Hz_0p1deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 30,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 1020,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 0,
+    "expected": 90.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 1364,
+   "firings_per_scan": 2760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Prime_Profile07_40Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 40,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 337,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 563,
+   "firings_per_scan": 1104,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Prime_Profile08_50Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 502,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      -0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 5.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 558,
+   "firings_per_scan": 1104,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Prime_Profile09_15Hz_0p05deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 15,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: skips 15 / bad gaps 0"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 610,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.002
+     ]
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 0,
+    "expected": 45.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "no_data": "records no scans in a run (v0.1.0 gate G2: 0 scans recorded)",
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 3711,
+   "firings_per_scan": 5520,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "picoScan150Prime_Profile10_40Hz_0p125deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 40,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 1430,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 1483,
+   "firings_per_scan": 2208,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Prime_Profile11_15Hz_1p0deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 15,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: skips 15 / bad gaps 0; frame: walls within tolerance on ['y'] axis only"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 68,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 0,
+    "expected": 45.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "no_data": "records no scans in a run (v0.1.0 gate G2: 0 scans recorded)",
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 138,
+   "firings_per_scan": 276,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "picoScan150Pro_Profile01_15Hz_0p5deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 15,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: skips 15 / bad gaps 0"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 37,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 0,
+    "expected": 45.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "no_data": "records no scans in a run (v0.1.0 gate G2: 0 scans recorded)",
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 371,
+   "firings_per_scan": 552,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "picoScan150Pro_Profile02_15Hz_0p33deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 15,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: skips 15 / bad gaps 0"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 208,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 0,
+    "expected": 45.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "no_data": "records no scans in a run (v0.1.0 gate G2: 0 scans recorded)",
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 425,
+   "firings_per_scan": 836,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "picoScan150Pro_Profile03_20Hz_0p1deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 599,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 1857,
+   "firings_per_scan": 2760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Pro_Profile04_20Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 20,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 242,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 11.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 564,
+   "firings_per_scan": 1104,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Pro_Profile05_25Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 25,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 253,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 9.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 733,
+   "firings_per_scan": 1104,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Pro_Profile06_30Hz_0p1deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 30,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 1032,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.001
+     ]
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 0,
+    "expected": 90.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 1854,
+   "firings_per_scan": 2760,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Pro_Profile07_40Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 40,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 722,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      -0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 563,
+   "firings_per_scan": 1104,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Pro_Profile08_50Hz_0p25deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 50,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 506,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      -0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "corner"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 5.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 742,
+   "firings_per_scan": 1104,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Pro_Profile09_15Hz_0p05deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 15,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: skips 15 / bad gaps 0"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 1191,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.002
+     ]
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 0,
+    "expected": 45.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "no_data": "records no scans in a run (v0.1.0 gate G2: 0 scans recorded)",
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 3709,
+   "firings_per_scan": 5520,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "picoScan150Pro_Profile10_40Hz_0p125deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 40,
+   "verified": false,
+   "reasons": [
+    "not verified: preview hang (RTX) - picoScan120_Profile03 hung the app's RTX capture in the v0.1.1 gate run (watchdog exit 75)"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 1430,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": true,
+     "ok": true,
+     "reason": null,
+     "ground_median_z": [],
+     "wall_err": [
+      0.0
+     ]
+    }
+   },
+   "timing": null,
+   "frame_2d": {
+    "verified": true,
+    "placement": "p1"
+   },
+   "output_class": "chunked",
+   "chunks_per_scan_native": 3.0,
+   "chunks_per_scan": 1.0,
+   "points_median": 1483,
+   "firings_per_scan": 2208,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": "garage_exit_lane",
+   "owner_rule": true
+  },
+  "picoScan150Pro_Profile11_15Hz_1p0deg": {
+   "type": "lidar",
+   "source": "isaac_rtx",
+   "rate_hz": 15,
+   "verified": false,
+   "reasons": [
+    "garage_exit_lane: skips 15 / bad gaps 0; frame: walls within tolerance on ['y'] axis only"
+   ],
+   "smoke": {
+    "created": true,
+    "cache": "cache",
+    "points": 36,
+    "frame": {
+     "ground_ok": false,
+     "wall_ok": false,
+     "ok": false,
+     "reason": "nothing in view to verify the frame",
+     "ground_median_z": [],
+     "wall_err": []
+    }
+   },
+   "timing": {
+    "ok": false,
+    "scans": 0,
+    "expected": 45.0,
+    "skipped": 0,
+    "bad_gaps": 0
+   },
+   "no_data": "records no scans in a run (v0.1.0 gate G2: 0 scans recorded)",
+   "frame_2d": {
+    "verified": false,
+    "placement": "corner"
+   },
+   "output_class": null,
+   "chunks_per_scan_native": null,
+   "chunks_per_scan": 1.0,
+   "points_median": 140,
+   "firings_per_scan": 276,
+   "g2": "R5-G2 (any-rate timing, chunks collected)",
+   "placement": null
+  },
+  "generic_pinhole": {
+   "type": "camera",
+   "source": "custom",
+   "verified": false,
+   "reasons": [
+    "not verified: removed from the product (user decision 2026-12-17: 'Generic camera: removed product-wide') - not an NVIDIA camera profile; shipped rigs use the closest verified NVIDIA profile instead"
+   ],
+   "g2": "M4 gate (reference rig front_cam: hfov 90 deg, 960x540, 10 Hz), every round; v0.1.1 candidate a3aa38e: 3 runs 14/14, AprilTag reprojection median 1.01 px, max 1.70 / 1.77 / 1.82 px (~910 observations per run); mixed-rate gate: timing contract of two pinholes at 25 / 30 Hz (frames = due, offset 0) (GATES_V010 V11-pinhole)",
+   "owner_rule": true
+  }
+ },
+ "timing": "any-rate (R5-G2: physics 600 Hz, render grid, RTX scan stamps)",
+ "chunks_collected": true
+}

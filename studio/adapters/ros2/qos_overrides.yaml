@@ -1,0 +1,65 @@
+# QoS overrides for playing a mybots-ros2 bag:
+#
+#   ros2 bag play <bag.mcap> --qos-profile-overrides-path qos_overrides.yaml
+#
+# This file covers the adapter's fixed topics and the sensor topics of the example rig
+# (rigs/examples/or68_first_drive.rig.json: /sensing/camera/front_cam, /sensing/lidar/roof).
+# Sensor topics follow the rig's output.topic, so for any other rig use the file the exporter writes
+# beside each bag (<out>.qos_overrides.yaml): it lists exactly that bag's topics.
+# ros2 bag play <bag.mcap> --qos-profile-overrides-path <this file>
+# Without it rosbag2 publishes with keep-last 10 and can drop a message in a burst (docs/ROS2_ADAPTER.md).
+/clock:
+  history: keep_all
+  reliability: reliable
+  durability: volatile
+/ground_truth/odom:
+  history: keep_all
+  reliability: reliable
+  durability: volatile
+/mybots/recording_info:
+  history: keep_last
+  depth: 1
+  reliability: reliable
+  durability: transient_local
+/sensing/camera/front_cam/camera_info:
+  history: keep_all
+  reliability: reliable
+  durability: volatile
+/sensing/camera/front_cam/image_raw:
+  history: keep_all
+  reliability: reliable
+  durability: volatile
+/sensing/camera/front_cam/image_raw/compressed:
+  history: keep_all
+  reliability: reliable
+  durability: volatile
+/sensing/camera/front_cam/lens_model:
+  history: keep_last
+  depth: 1
+  reliability: reliable
+  durability: transient_local
+/sensing/lidar/roof/points:
+  history: keep_all
+  reliability: reliable
+  durability: volatile
+/sensing/lidar/roof/points_deskewed:
+  history: keep_all
+  reliability: reliable
+  durability: volatile
+/sensing/lidar/roof/points_deskewed_map:
+  history: keep_all
+  reliability: reliable
+  durability: volatile
+/sensing/lidar/roof/scan_info:
+  history: keep_all
+  reliability: reliable
+  durability: volatile
+/tf:
+  history: keep_all
+  reliability: reliable
+  durability: volatile
+/tf_static:
+  history: keep_last
+  depth: 1
+  reliability: reliable
+  durability: transient_local

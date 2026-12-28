@@ -1,0 +1,1118 @@
+{
+ "schema": "mybots.camera_lenses/1",
+ "isaac_version": "6.1.0",
+ "generated_by": "tools/survey_camera_lenses.py (+ classification, docs/CAMERA_LENS_PLAN.md)",
+ "_doc": "Lens / projection model of each Isaac 6.1 camera profile's optical camera (parameters only). simulated_as: 'profile' = the runtime's pinhole camera reproduces it exactly; 'pinhole_substitute' = the lens model is not applied yet (warned in the Studio, the rig validation and the run manifest). [v0.2.0] 'nvidia_opencv_fisheye_k0' = rendered with NVIDIA's OmniLensDistortionOpenCvFisheyeAPI, zero distortion (user decision 2026-12-16, mybots_runtime.sensors.sensing_fisheye); `removed` = not in the product (config/supported_cameras.json).",
+ "profiles": {
+  "Camera_SG2_OX03CC_5200_GMSL2_H60YA": {
+   "vendor": "Sensing",
+   "optical_prim": "/H60YA/Camera_SG2_OX03CC_5200_GMSL2_H60YA",
+   "projection": "fisheyeOrthographic",
+   "model": "fisheyeOrthographic + tangential p0/p1",
+   "simulated_as": "pinhole_substitute",
+   "hfov_deg": 53.21,
+   "ftheta_max_fov_deg": 60.0,
+   "coefficients": {
+    "fthetaCx": 959.595947265625,
+    "fthetaCy": 647.6140747070312,
+    "fthetaHeight": 1080.0,
+    "fthetaMaxFov": 60.0,
+    "fthetaPolyA": 0.7182272672653198,
+    "fthetaPolyB": 60.113136291503906,
+    "fthetaPolyC": 2.598527431488037,
+    "fthetaPolyD": 1.1977670192718506,
+    "fthetaPolyE": 60.394771575927734,
+    "fthetaPolyF": 31.610383987426758,
+    "fthetaWidth": 1920.0,
+    "p0": 0.0004008802934549749,
+    "p1": -0.0013344850158318877,
+    "s0": 0.0,
+    "s1": 0.0,
+    "s2": 0.0,
+    "s3": 0.0
+   },
+   "note": "lens model not applied: Isaac 6.1 RTX renders this profile's fisheyeOrthographic camera as a centred pinhole (AprilTag check 2026-11-23: pinhole from its focal length matches, median 1.208 px; every fisheyeOrthographic reading fails); simulated as a pinhole with the profile's FOV",
+   "lens_check_attempts": [
+    {
+     "date": "2026-11-23",
+     "render_wh": [
+      1920,
+      1080
+     ],
+     "evidence": "docs/m5_app_screens_step6/lens_check/",
+     "candidates": {
+      "fisheyeOrthographic, f = W/2 at maxFov/2": {
+       "median_px": 109.127,
+       "p95_px": 133.341,
+       "max_px": 154.23,
+       "observations": 516,
+       "frames": 26,
+       "pass_": false
+      },
+      "fisheyeOrthographic, f = H/2 at maxFov/2": {
+       "median_px": 262.087,
+       "p95_px": 403.301,
+       "max_px": 462.356,
+       "observations": 516,
+       "frames": 26,
+       "pass_": false
+      },
+      "fisheyeOrthographic, f = focalLength/horizontalAperture x W": {
+       "median_px": 109.378,
+       "p95_px": 134.208,
+       "max_px": 155.295,
+       "observations": 516,
+       "frames": 26,
+       "pass_": false
+      },
+      "authored coefficients as fisheyeKannalaBrandtK3": {
+       "median_px": 181.435,
+       "p95_px": 363.169,
+       "max_px": 599.315,
+       "observations": 516,
+       "frames": 26,
+       "pass_": false
+      },
+      "authored coefficients as fisheyeRadTanThinPrism": {
+       "median_px": 181.947,
+       "p95_px": 369.942,
+       "max_px": 614.631,
+       "observations": 516,
+       "frames": 26,
+       "pass_": false
+      },
+      "diagnostic: RTX pinhole (authored focalLength/apertures, image centre) - projection type not applied": {
+       "median_px": 1.208,
+       "p95_px": 1.556,
+       "max_px": 1.847,
+       "observations": 516,
+       "frames": 26,
+       "pass_": false
+      }
+     },
+     "result": "failed"
+    }
+   ],
+   "rtx_6_1_renders": "pinhole (focalLength/apertures, image centre)",
+   "removed": {
+    "decision": "user decision 2026-12-16",
+    "reason": "removed from the product (user decision 2026-12-16): the NVIDIA USD authors only the removed cameraProjectionType fisheyeOrthographic (omni.replicator.core CHANGELOG.md:683, 1.11.21) and no OmniLensDistortion schema; no NVIDIA lens schema in Isaac 6.1 matches an orthographic projection (omni.usd.schema.omni_lens_distortion generatedSchema.usda: Ftheta, KannalaBrandtK3, RadTanThinPrism, Lut, OmniDirectionalStereo, OpenCvFisheye, OpenCvPinhole)"
+   }
+  },
+  "Inspector83x": {
+   "vendor": "SICK",
+   "optical_prim": "/SICK_Inspector83x/RgbCamera",
+   "projection": "pinhole",
+   "model": "pinhole",
+   "simulated_as": "profile",
+   "hfov_deg": 45.76,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {},
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "InspectorP61x": {
+   "vendor": "SICK",
+   "optical_prim": "/SICK_InspectorP61x/RgbCamera",
+   "projection": "pinhole",
+   "model": "pinhole",
+   "simulated_as": "profile",
+   "hfov_deg": 43.6,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {},
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "SG2-AR0233C-5200-G2A-H100F1A": {
+   "vendor": "Sensing",
+   "optical_prim": "/H100F1A/SG2_AR0233C_5200_G2A_H100F1A_01",
+   "projection": "fisheyeOrthographic",
+   "model": "fisheyeOrthographic + tangential p0/p1",
+   "simulated_as": "pinhole_substitute",
+   "hfov_deg": 78.1,
+   "ftheta_max_fov_deg": 100.0,
+   "coefficients": {
+    "fthetaCx": 998.0842895507812,
+    "fthetaCy": 520.5062866210938,
+    "fthetaHeight": 1080.0,
+    "fthetaMaxFov": 100.0,
+    "fthetaPolyA": 0.9293811321258545,
+    "fthetaPolyB": 0.15743136405944824,
+    "fthetaPolyC": 0.008131147362291813,
+    "fthetaPolyD": 1.358112096786499,
+    "fthetaPolyE": 0.4388065040111542,
+    "fthetaPolyF": 0.035474397242069244,
+    "fthetaWidth": 1920.0,
+    "p0": -1.8616799934534356e-05,
+    "p1": -0.000114203299744986,
+    "s0": 0.0,
+    "s1": 0.0,
+    "s2": 0.0,
+    "s3": 0.0
+   },
+   "note": "lens model not applied: Isaac 6.1 RTX renders this profile's fisheyeOrthographic camera as a centred pinhole (AprilTag check 2026-11-23: pinhole from its focal length matches, median 1.16 px; every fisheyeOrthographic reading fails); simulated as a pinhole with the profile's FOV",
+   "lens_check_attempts": [
+    {
+     "date": "2026-11-23",
+     "render_wh": [
+      1920,
+      1080
+     ],
+     "evidence": "docs/m5_app_screens_step6/lens_check/",
+     "candidates": {
+      "fisheyeOrthographic, f = W/2 at maxFov/2": {
+       "median_px": 44.538,
+       "p95_px": 158.041,
+       "max_px": 211.528,
+       "observations": 1186,
+       "frames": 26,
+       "pass_": false
+      },
+      "fisheyeOrthographic, f = H/2 at maxFov/2": {
+       "median_px": 205.912,
+       "p95_px": 480.465,
+       "max_px": 559.306,
+       "observations": 1186,
+       "frames": 26,
+       "pass_": false
+      },
+      "fisheyeOrthographic, f = focalLength/horizontalAperture x W": {
+       "median_px": 49.547,
+       "p95_px": 198.629,
+       "max_px": 255.573,
+       "observations": 1186,
+       "frames": 26,
+       "pass_": false
+      },
+      "authored coefficients as fisheyeKannalaBrandtK3": {
+       "median_px": 51.796,
+       "p95_px": 94.274,
+       "max_px": 108.077,
+       "observations": 1186,
+       "frames": 26,
+       "pass_": false
+      },
+      "authored coefficients as fisheyeRadTanThinPrism": {
+       "median_px": 51.983,
+       "p95_px": 94.478,
+       "max_px": 117.331,
+       "observations": 1186,
+       "frames": 26,
+       "pass_": false
+      },
+      "diagnostic: RTX pinhole (authored focalLength/apertures, image centre) - projection type not applied": {
+       "median_px": 1.16,
+       "p95_px": 1.482,
+       "max_px": 1.746,
+       "observations": 1186,
+       "frames": 26,
+       "pass_": false
+      }
+     },
+     "result": "failed"
+    }
+   ],
+   "rtx_6_1_renders": "pinhole (focalLength/apertures, image centre)",
+   "removed": {
+    "decision": "user decision 2026-12-16",
+    "reason": "removed from the product (user decision 2026-12-16): the NVIDIA USD authors only the removed cameraProjectionType fisheyeOrthographic (omni.replicator.core CHANGELOG.md:683, 1.11.21) and no OmniLensDistortion schema; no NVIDIA lens schema in Isaac 6.1 matches an orthographic projection (omni.usd.schema.omni_lens_distortion generatedSchema.usda: Ftheta, KannalaBrandtK3, RadTanThinPrism, Lut, OmniDirectionalStereo, OpenCvFisheye, OpenCvPinhole)"
+   }
+  },
+  "SG3S-ISX031C-GMSL2F-H190XA": {
+   "vendor": "Sensing",
+   "optical_prim": "/H190XA/SG3S_ISX031C_GMSL2F_H190XA_01",
+   "projection": "fisheyeEquidistant",
+   "model": "opencvFisheye, k1..k4 = 0 (NVIDIA OmniLensDistortionOpenCvFisheyeAPI)",
+   "simulated_as": "nvidia_opencv_fisheye_k0",
+   "hfov_deg": 124.66,
+   "ftheta_max_fov_deg": 190.0,
+   "coefficients": {
+    "fthetaCx": 960.6082153320312,
+    "fthetaCy": 768.0,
+    "fthetaHeight": 1536.0,
+    "fthetaMaxFov": 190.0,
+    "fthetaPolyA": 0.13215887546539307,
+    "fthetaPolyB": -0.031036589294672012,
+    "fthetaPolyC": -0.004391151946038008,
+    "fthetaPolyD": 0.0018116832943633199,
+    "fthetaPolyE": 0.0,
+    "fthetaPolyF": 0.0,
+    "fthetaWidth": 1920.0,
+    "p0": 0.0,
+    "p1": 0.0,
+    "s0": 0.0,
+    "s1": 0.0,
+    "s2": 0.0,
+    "s3": 0.0
+   },
+   "note": "rendered with NVIDIA's OmniLensDistortionOpenCvFisheyeAPI, zero distortion coefficients (equidistant r = f * theta), fx/fy = fthetaWidth/Height * focalLength / aperture (NVIDIA isaacsim.sensors.camera camera.py:1991-1992), cx/cy = fthetaCx/Cy (user decision 2026-12-16); the profile's own fisheyeEquidistant type is removed in Isaac 6.1; rendering not yet validated on the GPU",
+   "lens_check_attempts": [
+    {
+     "date": "2026-11-23",
+     "render_wh": [
+      1920,
+      1536
+     ],
+     "evidence": "docs/m5_app_screens_step6/lens_check/",
+     "candidates": {
+      "fisheyeEquidistant, f = W/2 at maxFov/2": {
+       "median_px": 44.005,
+       "p95_px": 284.266,
+       "max_px": 450.905,
+       "observations": 4447,
+       "frames": 26,
+       "pass_": false
+      },
+      "fisheyeEquidistant, f = H/2 at maxFov/2": {
+       "median_px": 133.571,
+       "p95_px": 406.972,
+       "max_px": 583.635,
+       "observations": 4447,
+       "frames": 26,
+       "pass_": false
+      },
+      "fisheyeEquidistant, f = focalLength/horizontalAperture x W": {
+       "median_px": 102.465,
+       "p95_px": 364.435,
+       "max_px": 537.623,
+       "observations": 4447,
+       "frames": 26,
+       "pass_": false
+      },
+      "authored coefficients as fisheyeKannalaBrandtK3": {
+       "median_px": 272.293,
+       "p95_px": 305.112,
+       "max_px": 307.613,
+       "observations": 4447,
+       "frames": 26,
+       "pass_": false
+      },
+      "authored coefficients as fisheyeRadTanThinPrism": {
+       "median_px": 272.293,
+       "p95_px": 305.112,
+       "max_px": 307.613,
+       "observations": 4447,
+       "frames": 26,
+       "pass_": false
+      },
+      "diagnostic: RTX pinhole (authored focalLength/apertures, image centre) - projection type not applied": {
+       "median_px": 1.106,
+       "p95_px": 1.418,
+       "max_px": 2.199,
+       "observations": 4447,
+       "frames": 26,
+       "pass_": false
+      }
+     },
+     "result": "failed"
+    }
+   ],
+   "rtx_6_1_renders": "pinhole (focalLength/apertures, image centre)",
+   "decision": "user decision 2026-12-16",
+   "opencv_fisheye_k0": {
+    "usd_inputs": {
+     "usd": "Isaac/Sensors/Sensing/SG3/H190XA/SG3S-ISX031C-GMSL2F-H190XA.usd",
+     "sha256": "980bbc84d02e0c5ee4a8d1caa1f309262542b13ad1c1a2357b26978e643f1089",
+     "focalLength": 1.5099999904632568,
+     "horizontalAperture": 5.760000228881836,
+     "verticalAperture": 4.607999801635742
+    },
+    "fx_px": 503.333,
+    "fy_px": 503.333,
+    "rendered_hfov_deg": 218.56,
+    "rendered_vfov_deg": 174.85,
+    "derivation": "fx = fthetaWidth * focalLength / horizontalAperture (camera.py:1991-1992); hfov = W / fx rad, vfov = H / fy rad (OpenCV fisheye, k = 0: theta = r / f); NOT CONFIRMED on the GPU"
+   }
+  },
+  "SG5-IMX490C-5300-GMSL2-H110SA": {
+   "vendor": "Sensing",
+   "optical_prim": "/H100SA/Camera_SG5_IMX490C_5300_GMSL2_H110SA",
+   "projection": "fisheyeOrthographic",
+   "model": "fisheyeOrthographic + tangential p0/p1",
+   "simulated_as": "pinhole_substitute",
+   "hfov_deg": 90.8,
+   "ftheta_max_fov_deg": 110.0,
+   "coefficients": {
+    "fthetaCx": 1442.3316650390625,
+    "fthetaCy": 926.6644287109375,
+    "fthetaHeight": 1860.0,
+    "fthetaMaxFov": 110.0,
+    "fthetaPolyA": 0.6106576919555664,
+    "fthetaPolyB": -0.11334560066461563,
+    "fthetaPolyC": -0.014692608267068863,
+    "fthetaPolyD": 0.9237731099128723,
+    "fthetaPolyE": -0.011052233166992664,
+    "fthetaPolyF": -0.051484767347574234,
+    "fthetaWidth": 2880.0,
+    "p0": 2.2259799152379856e-05,
+    "p1": -7.929380080895498e-05,
+    "s0": 0.0,
+    "s1": 0.0,
+    "s2": 0.0,
+    "s3": 0.0
+   },
+   "note": "lens model not applied: Isaac 6.1 RTX renders this profile's fisheyeOrthographic camera as a centred pinhole (AprilTag check 2026-11-23: pinhole from its focal length matches, median 1.089 px; every fisheyeOrthographic reading fails); simulated as a pinhole with the profile's FOV",
+   "lens_check_attempts": [
+    {
+     "date": "2026-11-23",
+     "render_wh": [
+      1920,
+      1240
+     ],
+     "evidence": "docs/m5_app_screens_step6/lens_check/",
+     "candidates": {
+      "fisheyeOrthographic, f = W/2 at maxFov/2": {
+       "median_px": 46.443,
+       "p95_px": 85.315,
+       "max_px": 170.116,
+       "observations": 1894,
+       "frames": 26,
+       "pass_": false
+      },
+      "fisheyeOrthographic, f = H/2 at maxFov/2": {
+       "median_px": 157.243,
+       "p95_px": 368.209,
+       "max_px": 475.704,
+       "observations": 1894,
+       "frames": 26,
+       "pass_": false
+      },
+      "fisheyeOrthographic, f = focalLength/horizontalAperture x W": {
+       "median_px": 65.523,
+       "p95_px": 238.874,
+       "max_px": 335.971,
+       "observations": 1894,
+       "frames": 26,
+       "pass_": false
+      },
+      "authored coefficients as fisheyeKannalaBrandtK3": {
+       "median_px": 37.183,
+       "p95_px": 130.027,
+       "max_px": 217.795,
+       "observations": 1894,
+       "frames": 26,
+       "pass_": false
+      },
+      "authored coefficients as fisheyeRadTanThinPrism": {
+       "median_px": 37.112,
+       "p95_px": 128.199,
+       "max_px": 211.901,
+       "observations": 1894,
+       "frames": 26,
+       "pass_": false
+      },
+      "diagnostic: RTX pinhole (authored focalLength/apertures, image centre) - projection type not applied": {
+       "median_px": 1.089,
+       "p95_px": 1.414,
+       "max_px": 1.969,
+       "observations": 1894,
+       "frames": 26,
+       "pass_": false
+      }
+     },
+     "result": "failed"
+    }
+   ],
+   "rtx_6_1_renders": "pinhole (focalLength/apertures, image centre)",
+   "removed": {
+    "decision": "user decision 2026-12-16",
+    "reason": "removed from the product (user decision 2026-12-16): the NVIDIA USD authors only the removed cameraProjectionType fisheyeOrthographic (omni.replicator.core CHANGELOG.md:683, 1.11.21) and no OmniLensDistortion schema; no NVIDIA lens schema in Isaac 6.1 matches an orthographic projection (omni.usd.schema.omni_lens_distortion generatedSchema.usda: Ftheta, KannalaBrandtK3, RadTanThinPrism, Lut, OmniDirectionalStereo, OpenCvFisheye, OpenCvPinhole)"
+   }
+  },
+  "SG8S-AR0820C-5300-G2A-H120YA": {
+   "vendor": "Sensing",
+   "optical_prim": "/H120YA/SG8S_AR0820C_5300_G2A_H120YA_01",
+   "projection": "fisheyeEquidistant",
+   "model": "opencvFisheye, k1..k4 = 0 (NVIDIA OmniLensDistortionOpenCvFisheyeAPI)",
+   "simulated_as": "nvidia_opencv_fisheye_k0",
+   "hfov_deg": 90.31,
+   "ftheta_max_fov_deg": 120.0,
+   "coefficients": {
+    "fthetaCx": 1919.1090087890625,
+    "fthetaCy": 1087.7274169921875,
+    "fthetaHeight": 2160.0,
+    "fthetaMaxFov": 120.0,
+    "fthetaPolyA": 0.8600332140922546,
+    "fthetaPolyB": -0.30780455470085144,
+    "fthetaPolyC": -0.05103735625743866,
+    "fthetaPolyD": 1.5231009721755981,
+    "fthetaPolyE": 0.0005489090108312666,
+    "fthetaPolyF": -0.25151902437210083,
+    "fthetaWidth": 3840.0,
+    "p0": 6.143400241853669e-05,
+    "p1": -4.332419848651625e-05,
+    "s0": 0.0,
+    "s1": 0.0,
+    "s2": 0.0,
+    "s3": 0.0
+   },
+   "note": "rendered with NVIDIA's OmniLensDistortionOpenCvFisheyeAPI, zero distortion coefficients (equidistant r = f * theta), fx/fy = fthetaWidth/Height * focalLength / aperture (NVIDIA isaacsim.sensors.camera camera.py:1991-1992), cx/cy = fthetaCx/Cy (user decision 2026-12-16); the profile's own fisheyeEquidistant type is removed in Isaac 6.1; rendering validated on the GPU by g2_cameras_v020 + lens_check_or68 on 2026-12-16 (OR68; both PASS, lens check median 1.175 px, max 2.817 px)",
+   "lens_check_attempts": [
+    {
+     "date": "2026-11-23",
+     "render_wh": [
+      1920,
+      1080
+     ],
+     "evidence": "docs/m5_app_screens_step6/lens_check/",
+     "candidates": {
+      "fisheyeEquidistant, f = W/2 at maxFov/2": {
+       "median_px": 56.77,
+       "p95_px": 193.814,
+       "max_px": 259.837,
+       "observations": 1691,
+       "frames": 26,
+       "pass_": false
+      },
+      "fisheyeEquidistant, f = H/2 at maxFov/2": {
+       "median_px": 245.683,
+       "p95_px": 489.824,
+       "max_px": 583.347,
+       "observations": 1691,
+       "frames": 26,
+       "pass_": false
+      },
+      "fisheyeEquidistant, f = focalLength/horizontalAperture x W": {
+       "median_px": 38.965,
+       "p95_px": 165.752,
+       "max_px": 229.165,
+       "observations": 1691,
+       "frames": 26,
+       "pass_": false
+      },
+      "authored coefficients as fisheyeKannalaBrandtK3": {
+       "median_px": 45.698,
+       "p95_px": 200.451,
+       "max_px": 313.959,
+       "observations": 1691,
+       "frames": 26,
+       "pass_": false
+      },
+      "authored coefficients as fisheyeRadTanThinPrism": {
+       "median_px": 45.662,
+       "p95_px": 195.402,
+       "max_px": 298.552,
+       "observations": 1691,
+       "frames": 26,
+       "pass_": false
+      },
+      "diagnostic: RTX pinhole (authored focalLength/apertures, image centre) - projection type not applied": {
+       "median_px": 1.136,
+       "p95_px": 1.45,
+       "max_px": 1.787,
+       "observations": 1691,
+       "frames": 26,
+       "pass_": false
+      }
+     },
+     "result": "failed"
+    }
+   ],
+   "rtx_6_1_renders": "pinhole (focalLength/apertures, image centre)",
+   "decision": "user decision 2026-12-16",
+   "opencv_fisheye_k0": {
+    "usd_inputs": {
+     "usd": "Isaac/Sensors/Sensing/SG8/H120YA/SG8S-AR0820C-5300-G2A-H120YA.usd",
+     "sha256": "9ed7ee7c861ada8bb3fa9a4894e3b4868f1fb1f5203ebd7d0a98d029d4fa37c0",
+     "focalLength": 4.010000228881836,
+     "horizontalAperture": 8.064000129699707,
+     "verticalAperture": 4.535999774932861
+    },
+    "fx_px": 1909.524,
+    "fy_px": 1909.524,
+    "rendered_hfov_deg": 115.22,
+    "rendered_vfov_deg": 64.81,
+    "derivation": "fx = fthetaWidth * focalLength / horizontalAperture (camera.py:1991-1992); hfov = W / fx rad, vfov = H / fy rad (OpenCV fisheye, k = 0: theta = r / f); NOT CONFIRMED on the GPU"
+   }
+  },
+  "SG8S-AR0820C-5300-G2A-H30YA": {
+   "vendor": "Sensing",
+   "optical_prim": "/H30YA/SG8S_AR0820C_5300_G2A_H30YA_01",
+   "projection": "pinhole",
+   "model": "pinhole",
+   "simulated_as": "profile",
+   "hfov_deg": 29.53,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {
+    "fthetaCx": 1864.240478515625,
+    "fthetaCy": 986.3945922851562,
+    "fthetaHeight": 2160.0,
+    "fthetaMaxFov": 30.0,
+    "fthetaPolyA": -0.6564998626708984,
+    "fthetaPolyB": -4.156541347503662,
+    "fthetaPolyC": 245.6761932373047,
+    "fthetaPolyD": -0.43839189410209656,
+    "fthetaPolyE": -4.5701212882995605,
+    "fthetaPolyF": 251.74969482421875,
+    "fthetaWidth": 3840.0,
+    "p0": -0.000658363220281899,
+    "p1": 8.901000114747148e-07,
+    "s0": 0.0,
+    "s1": 0.0,
+    "s2": 0.0,
+    "s3": 0.0
+   },
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "SG8S-AR0820C-5300-G2A-H60SA": {
+   "vendor": "Sensing",
+   "optical_prim": "/Root/SG8S_AR0820C_5300_G2A_H60SA_01",
+   "projection": "fisheyeEquidistant",
+   "model": "opencvFisheye, k1..k4 = 0 (NVIDIA OmniLensDistortionOpenCvFisheyeAPI)",
+   "simulated_as": "nvidia_opencv_fisheye_k0",
+   "hfov_deg": 54.25,
+   "ftheta_max_fov_deg": 60.0,
+   "coefficients": {
+    "fthetaCx": 1919.1090087890625,
+    "fthetaCy": 1087.7274169921875,
+    "fthetaHeight": 2160.0,
+    "fthetaMaxFov": 60.0,
+    "fthetaPolyA": 0.8600332140922546,
+    "fthetaPolyB": -0.30780455470085144,
+    "fthetaPolyC": -0.05103735625743866,
+    "fthetaPolyD": 1.5231009721755981,
+    "fthetaPolyE": 0.0005489090108312666,
+    "fthetaPolyF": -0.25151902437210083,
+    "fthetaWidth": 3840.0,
+    "p0": 6.143400241853669e-05,
+    "p1": -4.332419848651625e-05,
+    "s0": 0.0,
+    "s1": 0.0,
+    "s2": 0.0,
+    "s3": 0.0
+   },
+   "note": "rendered with NVIDIA's OmniLensDistortionOpenCvFisheyeAPI, zero distortion coefficients (equidistant r = f * theta), fx/fy = fthetaWidth/Height * focalLength / aperture (NVIDIA isaacsim.sensors.camera camera.py:1991-1992), cx/cy = fthetaCx/Cy (user decision 2026-12-16); the profile's own fisheyeEquidistant type is removed in Isaac 6.1; rendering FAILED the lens check on the GPU: lens_check_or68 on 2026-12-16 (OR68, R2-b) FAIL, opencvFisheye (as recorded) max 4.524 px > 4.0 px (median 1.228 px, 499 obs, 26 frames); not in the product",
+   "lens_check_attempts": [
+    {
+     "date": "2026-11-23",
+     "render_wh": [
+      1920,
+      1080
+     ],
+     "evidence": "docs/m5_app_screens_step6/lens_check/",
+     "candidates": {
+      "fisheyeEquidistant, f = W/2 at maxFov/2": {
+       "median_px": 25.506,
+       "p95_px": 62.588,
+       "max_px": Infinity,
+       "observations": 564,
+       "frames": 26,
+       "pass_": false
+      },
+      "fisheyeEquidistant, f = H/2 at maxFov/2": {
+       "median_px": 237.276,
+       "p95_px": 390.548,
+       "max_px": Infinity,
+       "observations": 564,
+       "frames": 26,
+       "pass_": false
+      },
+      "fisheyeEquidistant, f = focalLength/horizontalAperture x W": {
+       "median_px": 14.91,
+       "p95_px": 46.345,
+       "max_px": Infinity,
+       "observations": 564,
+       "frames": 26,
+       "pass_": false
+      },
+      "authored coefficients as fisheyeKannalaBrandtK3": {
+       "median_px": 240.28,
+       "p95_px": 365.131,
+       "max_px": Infinity,
+       "observations": 564,
+       "frames": 26,
+       "pass_": false
+      },
+      "authored coefficients as fisheyeRadTanThinPrism": {
+       "median_px": 240.292,
+       "p95_px": 365.149,
+       "max_px": Infinity,
+       "observations": 564,
+       "frames": 26,
+       "pass_": false
+      },
+      "diagnostic: RTX pinhole (authored focalLength/apertures, image centre) - projection type not applied": {
+       "median_px": 1.204,
+       "p95_px": 1.524,
+       "max_px": 1.985,
+       "observations": 564,
+       "frames": 26,
+       "pass_": false
+      }
+     },
+     "result": "failed"
+    }
+   ],
+   "rtx_6_1_renders": "pinhole (focalLength/apertures, image centre)",
+   "decision": "user decision 2026-12-16",
+   "opencv_fisheye_k0": {
+    "usd_inputs": {
+     "usd": "Isaac/Sensors/Sensing/SG8/H60SA/SG8S-AR0820C-5300-G2A-H60SA.usd",
+     "sha256": "c7d69f9e36115b6b2c11c6354fad26518bf92ec3ab69c2a35e775998a367adfb",
+     "focalLength": 7.869999885559082,
+     "horizontalAperture": 8.064000129699707,
+     "verticalAperture": 4.535999774932861
+    },
+    "fx_px": 3747.619,
+    "fy_px": 3747.619,
+    "rendered_hfov_deg": 58.71,
+    "rendered_vfov_deg": 33.02,
+    "derivation": "fx = fthetaWidth * focalLength / horizontalAperture (camera.py:1991-1992); hfov = W / fx rad, vfov = H / fy rad (OpenCV fisheye, k = 0: theta = r / f); NOT CONFIRMED on the GPU"
+   }
+  },
+  "Visionary-T_Mini": {
+   "vendor": "SICK",
+   "optical_prim": "/SICK_safeVisionary2/DepthCamera",
+   "projection": "pinhole",
+   "model": "opencvPinhole with radial/tangential distortion (k1..k6, p1, p2)",
+   "simulated_as": "profile",
+   "hfov_deg": 70.16,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {
+    "omni:lensdistortion:model": "opencvPinhole",
+    "omni:lensdistortion:opencvPinhole:cx": 252.0,
+    "omni:lensdistortion:opencvPinhole:cy": 206.0,
+    "omni:lensdistortion:opencvPinhole:fx": 364.5,
+    "omni:lensdistortion:opencvPinhole:fy": 364.5,
+    "omni:lensdistortion:opencvPinhole:imageSize": [
+     512.0,
+     424.0
+    ],
+    "omni:lensdistortion:opencvPinhole:k1": 0.0617000013589859,
+    "omni:lensdistortion:opencvPinhole:k2": -0.16439999639987946,
+    "omni:lensdistortion:opencvPinhole:k3": 0.0
+   },
+   "note": "rendered with the profile's own lens model (opencvPinhole (as recorded)); AprilTag check passed (median 1.031 px, max 1.685 px)",
+   "lens_validation": {
+    "date": "2026-11-23",
+    "render_wh": [
+     512,
+     424
+    ],
+    "evidence": "docs/m5_app_screens_step6/lens_check/",
+    "candidates": {
+     "opencvPinhole (as recorded)": {
+      "median_px": 1.031,
+      "p95_px": 1.323,
+      "max_px": 1.685,
+      "observations": 1266,
+      "frames": 26,
+      "pass_": true
+     }
+    },
+    "model": "opencvPinhole (as recorded)",
+    "focal_px": null,
+    "median_px": 1.031,
+    "p95_px": 1.323,
+    "max_px": 1.685,
+    "observations": 1266,
+    "frames": 26
+   }
+  },
+  "ZED_X": {
+   "vendor": "Stereolabs",
+   "optical_prim": "/Root/base_link/ZED_X/CameraLeft",
+   "projection": "pinhole",
+   "model": "pinhole",
+   "simulated_as": "profile",
+   "hfov_deg": 105.05,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {},
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "hawk_v1.1_nominal": {
+   "vendor": "Leopard Imaging",
+   "optical_prim": "/hawk/left/camera_left",
+   "projection": "fisheyePolynomial",
+   "model": "fisheyePolynomial + rational_polynomial physical distortion",
+   "simulated_as": "profile",
+   "hfov_deg": 90.13,
+   "ftheta_max_fov_deg": 150.0,
+   "coefficients": {
+    "fthetaCx": 957.85107421875,
+    "fthetaCy": 589.5376586914062,
+    "fthetaHeight": 1200.0,
+    "fthetaMaxFov": 150.0,
+    "fthetaPolyA": 5.0055230531143025e-05,
+    "fthetaPolyB": 0.0010426010703667998,
+    "fthetaPolyC": 9.85131620723223e-09,
+    "fthetaPolyD": 1.6426542417957712e-11,
+    "fthetaPolyE": 2.9886398802796144e-14,
+    "fthetaWidth": 1920.0,
+    "physicalDistortionCoefficients": [
+     0.14781099557876587,
+     -0.03231300041079521,
+     -0.0001939999929163605,
+     -3.5000000934815034e-05,
+     0.008822999894618988,
+     0.5179129838943481,
+     -0.06707999855279922,
+     0.016950000077486038
+    ],
+    "physicalDistortionModel": "rational_polynomial"
+   },
+   "note": "rendered with the profile's own lens model (fisheyePolynomial (as recorded)); AprilTag check passed (median 1.11 px, max 2.976 px)",
+   "lens_validation": {
+    "date": "2026-11-23",
+    "render_wh": [
+     1920,
+     1200
+    ],
+    "evidence": "docs/m5_app_screens_step6/lens_check/",
+    "candidates": {
+     "fisheyePolynomial (as recorded)": {
+      "median_px": 1.11,
+      "p95_px": 1.418,
+      "max_px": 2.976,
+      "observations": 3135,
+      "frames": 26,
+      "pass_": true
+     }
+    },
+    "model": "fisheyePolynomial (as recorded)",
+    "focal_px": null,
+    "median_px": 1.11,
+    "p95_px": 1.418,
+    "max_px": 2.976,
+    "observations": 3135,
+    "frames": 26
+   }
+  },
+  "oak4_d": {
+   "vendor": "Luxonis",
+   "optical_prim": "/Root/OAK4_D/Camera_pseudo_depth",
+   "projection": "pinhole",
+   "model": "opencvPinhole (zero distortion, centred)",
+   "simulated_as": "profile",
+   "hfov_deg": 77.0,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {
+    "omni:lensdistortion:model": "opencvPinhole",
+    "omni:lensdistortion:opencvPinhole:cx": 640.0,
+    "omni:lensdistortion:opencvPinhole:cy": 400.0,
+    "omni:lensdistortion:opencvPinhole:fx": 804.5900268554688,
+    "omni:lensdistortion:opencvPinhole:fy": 804.5900268554688,
+    "omni:lensdistortion:opencvPinhole:imageSize": [
+     1280.0,
+     800.0
+    ],
+    "omni:lensdistortion:opencvPinhole:k1": 0.0,
+    "omni:lensdistortion:opencvPinhole:k2": 0.0,
+    "omni:lensdistortion:opencvPinhole:k3": 0.0,
+    "omni:lensdistortion:opencvPinhole:k4": 0.0,
+    "omni:lensdistortion:opencvPinhole:k5": 0.0,
+    "omni:lensdistortion:opencvPinhole:k6": 0.0,
+    "omni:lensdistortion:opencvPinhole:p1": 0.0,
+    "omni:lensdistortion:opencvPinhole:p2": 0.0
+   },
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "oak4_d_wide": {
+   "vendor": "Luxonis",
+   "optical_prim": "/Root/OAK4_D_Wide/Camera_pseudo_depth",
+   "projection": "pinhole",
+   "model": "opencvPinhole (zero distortion, centred)",
+   "simulated_as": "profile",
+   "hfov_deg": 97.0,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {
+    "omni:lensdistortion:model": "opencvPinhole",
+    "omni:lensdistortion:opencvPinhole:cx": 640.0,
+    "omni:lensdistortion:opencvPinhole:cy": 400.0,
+    "omni:lensdistortion:opencvPinhole:fx": 566.219970703125,
+    "omni:lensdistortion:opencvPinhole:fy": 566.219970703125,
+    "omni:lensdistortion:opencvPinhole:imageSize": [
+     1280.0,
+     800.0
+    ],
+    "omni:lensdistortion:opencvPinhole:k1": 0.0,
+    "omni:lensdistortion:opencvPinhole:k2": 0.0,
+    "omni:lensdistortion:opencvPinhole:k3": 0.0,
+    "omni:lensdistortion:opencvPinhole:k4": 0.0,
+    "omni:lensdistortion:opencvPinhole:k5": 0.0,
+    "omni:lensdistortion:opencvPinhole:k6": 0.0,
+    "omni:lensdistortion:opencvPinhole:p1": 0.0,
+    "omni:lensdistortion:opencvPinhole:p2": 0.0
+   },
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "oak_d_pro_poe": {
+   "vendor": "Luxonis",
+   "optical_prim": "/Root/OAK_D_Pro_PoE/Camera_pseudo_depth",
+   "projection": "pinhole",
+   "model": "opencvPinhole (zero distortion, centred)",
+   "simulated_as": "profile",
+   "hfov_deg": 77.0,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {
+    "omni:lensdistortion:model": "opencvPinhole",
+    "omni:lensdistortion:opencvPinhole:cx": 640.0,
+    "omni:lensdistortion:opencvPinhole:cy": 400.0,
+    "omni:lensdistortion:opencvPinhole:fx": 804.5900268554688,
+    "omni:lensdistortion:opencvPinhole:fy": 804.5900268554688,
+    "omni:lensdistortion:opencvPinhole:imageSize": [
+     1280.0,
+     800.0
+    ],
+    "omni:lensdistortion:opencvPinhole:k1": 0.0,
+    "omni:lensdistortion:opencvPinhole:k2": 0.0,
+    "omni:lensdistortion:opencvPinhole:k3": 0.0,
+    "omni:lensdistortion:opencvPinhole:k4": 0.0,
+    "omni:lensdistortion:opencvPinhole:k5": 0.0,
+    "omni:lensdistortion:opencvPinhole:k6": 0.0,
+    "omni:lensdistortion:opencvPinhole:p1": 0.0,
+    "omni:lensdistortion:opencvPinhole:p2": 0.0
+   },
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "oak_d_pro_w_poe": {
+   "vendor": "Luxonis",
+   "optical_prim": "/Root/OAK_D_Pro_W_PoE/Camera_pseudo_depth",
+   "projection": "pinhole",
+   "model": "opencvPinhole (zero distortion, centred)",
+   "simulated_as": "profile",
+   "hfov_deg": 97.0,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {
+    "omni:lensdistortion:model": "opencvPinhole",
+    "omni:lensdistortion:opencvPinhole:cx": 640.0,
+    "omni:lensdistortion:opencvPinhole:cy": 400.0,
+    "omni:lensdistortion:opencvPinhole:fx": 566.219970703125,
+    "omni:lensdistortion:opencvPinhole:fy": 566.219970703125,
+    "omni:lensdistortion:opencvPinhole:imageSize": [
+     1280.0,
+     800.0
+    ],
+    "omni:lensdistortion:opencvPinhole:k1": 0.0,
+    "omni:lensdistortion:opencvPinhole:k2": 0.0,
+    "omni:lensdistortion:opencvPinhole:k3": 0.0,
+    "omni:lensdistortion:opencvPinhole:k4": 0.0,
+    "omni:lensdistortion:opencvPinhole:k5": 0.0,
+    "omni:lensdistortion:opencvPinhole:k6": 0.0,
+    "omni:lensdistortion:opencvPinhole:p1": 0.0,
+    "omni:lensdistortion:opencvPinhole:p2": 0.0
+   },
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "oak_d_tof": {
+   "vendor": "Luxonis",
+   "optical_prim": "/Root/OAK_D_ToF/Camera_pseudo_depth",
+   "projection": "pinhole",
+   "model": "opencvPinhole (zero distortion, centred)",
+   "simulated_as": "profile",
+   "hfov_deg": 80.0,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {
+    "omni:lensdistortion:model": "opencvPinhole",
+    "omni:lensdistortion:opencvPinhole:cx": 640.0,
+    "omni:lensdistortion:opencvPinhole:cy": 400.0,
+    "omni:lensdistortion:opencvPinhole:fx": 762.719970703125,
+    "omni:lensdistortion:opencvPinhole:fy": 762.719970703125,
+    "omni:lensdistortion:opencvPinhole:imageSize": [
+     1280.0,
+     800.0
+    ],
+    "omni:lensdistortion:opencvPinhole:k1": 0.0,
+    "omni:lensdistortion:opencvPinhole:k2": 0.0,
+    "omni:lensdistortion:opencvPinhole:k3": 0.0,
+    "omni:lensdistortion:opencvPinhole:k4": 0.0,
+    "omni:lensdistortion:opencvPinhole:k5": 0.0,
+    "omni:lensdistortion:opencvPinhole:k6": 0.0,
+    "omni:lensdistortion:opencvPinhole:p1": 0.0,
+    "omni:lensdistortion:opencvPinhole:p2": 0.0
+   },
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "orbbec_femtomega_v1.0": {
+   "vendor": "Orbbec",
+   "optical_prim": "/World/FemtoMega/MegaBody/RgbSensor/at_rgb2114_module/lens_hold/lens_mc03/solid/solid/camera_rgb",
+   "projection": "pinhole",
+   "model": "pinhole",
+   "simulated_as": "profile",
+   "hfov_deg": 79.96,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {},
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "orbbec_gemini2_v1.0": {
+   "vendor": "Orbbec",
+   "optical_prim": "/World/Orbbec_Gemini2/camera_rgb/camera_rgb/Stream_rgb",
+   "projection": "pinhole",
+   "model": "pinhole",
+   "simulated_as": "profile",
+   "hfov_deg": 86.0,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {},
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "orbbec_gemini_335": {
+   "vendor": "Orbbec",
+   "optical_prim": "/Gemini_335/Gemini_335/camera_rgb/camera_rgb/Stream_rgb",
+   "projection": "pinhole",
+   "model": "pinhole",
+   "simulated_as": "profile",
+   "hfov_deg": 86.0,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {},
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "orbbec_gemini_335L": {
+   "vendor": "Orbbec",
+   "optical_prim": "/orbbec_gemini_335L/camera_ir_left/Camera_ir_left",
+   "projection": "pinhole",
+   "model": "pinhole",
+   "simulated_as": "profile",
+   "hfov_deg": 93.38,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {},
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "owl": {
+   "vendor": "Leopard Imaging",
+   "optical_prim": "/owl/camera",
+   "projection": "fisheyePolynomial",
+   "model": "fisheyePolynomial + kannalaBrandt physical distortion",
+   "simulated_as": "profile",
+   "hfov_deg": 129.29,
+   "ftheta_max_fov_deg": 235.0,
+   "coefficients": {
+    "fthetaCx": 943.99462890625,
+    "fthetaCy": 602.3110961914062,
+    "fthetaHeight": 1200.0,
+    "fthetaMaxFov": 235.0,
+    "fthetaPolyA": 0.0002725422091316432,
+    "fthetaPolyB": 0.0021866457536816597,
+    "fthetaPolyC": 1.2340817079348199e-07,
+    "fthetaPolyD": -1.079574096785052e-09,
+    "fthetaPolyE": 5.997452426180494e-13,
+    "fthetaWidth": 1920.0,
+    "physicalDistortionCoefficients": [
+     0.057225000113248825,
+     0.012671000324189663,
+     -0.0029780000913888216,
+     -0.0004720000142697245
+    ],
+    "physicalDistortionModel": "kannalaBrandt"
+   },
+   "note": "rendered with the profile's own lens model (fisheyePolynomial (as recorded)); AprilTag check passed (median 1.049 px, max 1.785 px)",
+   "lens_validation": {
+    "date": "2026-11-23",
+    "render_wh": [
+     1920,
+     1200
+    ],
+    "evidence": "docs/m5_app_screens_step6/lens_check/",
+    "candidates": {
+     "fisheyePolynomial (as recorded)": {
+      "median_px": 1.049,
+      "p95_px": 1.327,
+      "max_px": 1.785,
+      "observations": 8223,
+      "frames": 26,
+      "pass_": true
+     }
+    },
+    "model": "fisheyePolynomial (as recorded)",
+    "focal_px": null,
+    "median_px": 1.049,
+    "p95_px": 1.327,
+    "max_px": 1.785,
+    "observations": 8223,
+    "frames": 26
+   }
+  },
+  "rsd455": {
+   "vendor": "RealSense",
+   "optical_prim": "/Root/RSD455/Camera_Pseudo_Depth",
+   "projection": "pinhole",
+   "model": "pinhole",
+   "simulated_as": "profile",
+   "hfov_deg": 90.53,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {
+    "fthetaMaxFov": 100.5999984741211
+   },
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "rsd457": {
+   "vendor": "RealSense",
+   "optical_prim": "/RSD457/Camera_OmniVision_OV9782_Left",
+   "projection": "pinhole",
+   "model": "pinhole",
+   "simulated_as": "profile",
+   "hfov_deg": 90.53,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {
+    "fthetaMaxFov": 98.0
+   },
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "rsd555": {
+   "vendor": "RealSense",
+   "optical_prim": "/RSD555/Depth",
+   "projection": "pinhole",
+   "model": "opencvPinhole (zero distortion, centred)",
+   "simulated_as": "profile",
+   "hfov_deg": 75.0,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {
+    "omni:lensdistortion:opencvPinhole:cx": 320.0,
+    "omni:lensdistortion:opencvPinhole:cy": 240.0,
+    "omni:lensdistortion:opencvPinhole:fx": 389.8121643066406,
+    "omni:lensdistortion:opencvPinhole:fy": 389.8121643066406,
+    "omni:lensdistortion:opencvPinhole:imageSize": [
+     640.0,
+     480.0
+    ]
+   },
+   "note": "exactly a pinhole: simulated as the profile (focal length / FOV of the profile)"
+  },
+  "safeVisionary2": {
+   "vendor": "SICK",
+   "optical_prim": "/SICK_safeVisionary2/DepthCamera",
+   "projection": "pinhole",
+   "model": "opencvPinhole with radial/tangential distortion (k1..k6, p1, p2)",
+   "simulated_as": "profile",
+   "hfov_deg": 70.16,
+   "ftheta_max_fov_deg": null,
+   "coefficients": {
+    "omni:lensdistortion:model": "opencvPinhole",
+    "omni:lensdistortion:opencvPinhole:cx": 252.0,
+    "omni:lensdistortion:opencvPinhole:cy": 206.0,
+    "omni:lensdistortion:opencvPinhole:fx": 364.5,
+    "omni:lensdistortion:opencvPinhole:fy": 364.5,
+    "omni:lensdistortion:opencvPinhole:imageSize": [
+     512.0,
+     424.0
+    ],
+    "omni:lensdistortion:opencvPinhole:k1": 0.0617000013589859,
+    "omni:lensdistortion:opencvPinhole:k2": -0.16439999639987946,
+    "omni:lensdistortion:opencvPinhole:k3": 0.0
+   },
+   "note": "rendered with the profile's own lens model (opencvPinhole (as recorded)); AprilTag check passed (median 1.032 px, max 1.685 px)",
+   "lens_validation": {
+    "date": "2026-11-23",
+    "render_wh": [
+     512,
+     424
+    ],
+    "evidence": "docs/m5_app_screens_step6/lens_check/",
+    "candidates": {
+     "opencvPinhole (as recorded)": {
+      "median_px": 1.032,
+      "p95_px": 1.322,
+      "max_px": 1.685,
+      "observations": 1263,
+      "frames": 26,
+      "pass_": true
+     }
+    },
+    "model": "opencvPinhole (as recorded)",
+    "focal_px": null,
+    "median_px": 1.032,
+    "p95_px": 1.322,
+    "max_px": 1.685,
+    "observations": 1263,
+    "frames": 26
+   }
+  }
+ }
+}

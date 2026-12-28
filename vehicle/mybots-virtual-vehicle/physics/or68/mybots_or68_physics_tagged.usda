@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "MyBots"
+    metersPerUnit = 1
+    subLayers = [
+        @./mybots_or68_physics.usda@,
+        @./mybots_or68_simulation_exceptions.usda@,
+        @../../sensor_tags/or68/mybots_or68_tagged.usda@
+    ]
+    upAxis = "Z"
+)
+

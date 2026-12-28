@@ -1,0 +1,27 @@
+{
+  "schema": "mybots.compatibility/1",
+  "_doc": "Pinned inputs of MyBots Studio. Every input is a detached, read-only release checkout <releases_dir>/<name>@<tag> (relative to this repo). mybots_runtime.pins resolves and checks them; every run fails if a loaded folder is not exactly the pinned tag/commit, has local changes, or a resolved layer lies outside the pinned checkouts. A rig names its vehicle (vehicle.tag); 'vehicle' is the only one in the product. A rig that names another vehicle is refused, never opened with this one ('other_vehicles' may list more for testing). 'candidate': an exact untagged commit in a read-only worktree, for testing before the release only.",
+  "releases_dir": "../releases",
+  "isaac_sim": "6.1.0",
+  "environment": {
+    "repo": "MyBots garageoutdoor",
+    "name": "MyBots-Campus",
+    "tag": "v0.6.6",
+    "commit": "1d3be90d508e561f7d643baf8b63f2685d208b6e",
+    "entry": "usd/MyBots_Outdoor_Research_Facility.usda",
+    "studio_entry": "usd/MyBots_Garage_Hall.usda",
+    "spawn_points": "data/spawn_points.json",
+    "routes": "data/routes.json"
+  },
+  "vehicle": {
+    "repo": "MyBots-Isaac",
+    "name": "MyBots-Isaac",
+    "tag": "v0.2.0",
+    "display_name": "OpenRobotaxi OR68",
+    "commit": "2e86d74fe80cb607c62bba54b695268ddac5a1a5",
+    "entry": "mybots-virtual-vehicle/sensor_tags/or68/mybots_or68_tagged.usda",
+    "physics_entry": "mybots-virtual-vehicle/physics/or68/mybots_or68_physics_tagged.usda",
+    "dynamics": "mybots-virtual-vehicle/src/mybots_vehicle/data/or68/dynamics.json",
+    "start_rig": "rigs/examples/or68_first_drive.rig.json"
+  }
+}

@@ -1,0 +1,140 @@
+{
+ "schema": "mybots.routes/1",
+ "_doc": "Named routes as Lanelet2 lanelet id sequences. Frame: campus world = Lanelet2 local = map. Generated and validated by the campus build.",
+ "map": "maps/mybots_campus.osm",
+ "routes": {
+  "garage_j1_loop": {
+   "description": "Garage exit, North Drive east, Main St south, right at the J1 signal, Center Ave west, North Drive west, back into the garage. First-goal route.",
+   "waypoints": [
+    "GAR_J1:fwd:0",
+    "MS_1:fwd:0",
+    "CA_3:bwd:0",
+    "GAR_J1:bwd:0"
+   ],
+   "lanelet_ids": [
+    11480,
+    11555,
+    507,
+    5945,
+    3601,
+    7776,
+    3400,
+    7143,
+    3326,
+    6843,
+    3246,
+    6608,
+    398,
+    5544,
+    439,
+    11635,
+    11562
+   ],
+   "lanelets": [
+    "GAR_J1:fwd:0",
+    "JN0:left",
+    "ND_B:fwd:0",
+    "J14:right",
+    "MS_1:fwd:0",
+    "J1:right",
+    "CA_3:bwd:0",
+    "J9:straight",
+    "CA_2:bwd:0",
+    "J4:straight",
+    "CA_1:bwd:0",
+    "J7:right",
+    "ND_W:bwd:0",
+    "J15:straight",
+    "ND_A:fwd:0",
+    "JN0:left",
+    "GAR_J1:bwd:0"
+   ],
+   "length_m": 405.3,
+   "junctions": [
+    "JN0 left",
+    "J14 right",
+    "J1 right",
+    "J9 straight",
+    "J4 straight",
+    "J7 right",
+    "J15 straight",
+    "JN0 left"
+   ],
+   "start_xy": [
+    -1.2,
+    5.6
+   ]
+  },
+  "garage_hall_loop": {
+   "description": "Garage exit, through the calibration hall (one-way southbound), Center Ave east, left at J1, Main St north, back into the garage.",
+   "waypoints": [
+    "GAR:fwd:0",
+    "HALL:fwd:0",
+    "GAR:bwd:0"
+   ],
+   "lanelet_ids": [
+    4924,
+    5511,
+    5012,
+    7275,
+    3375,
+    7415,
+    3634,
+    6178,
+    531,
+    5271,
+    4933
+   ],
+   "lanelets": [
+    "GAR:fwd:0",
+    "JN0:straight",
+    "HALL:fwd:0",
+    "J9:left",
+    "CA_3:fwd:0",
+    "J1:left",
+    "MS_1:bwd:0",
+    "J14:left",
+    "ND_B:bwd:0",
+    "JN0:right",
+    "GAR:bwd:0"
+   ],
+   "length_m": 200.4,
+   "junctions": [
+    "JN0 straight",
+    "J9 left",
+    "J1 left",
+    "J14 left",
+    "JN0 right"
+   ],
+   "start_xy": [
+    -1.2,
+    5.6
+   ]
+  },
+  "garage_exit_short": {
+   "description": "Out of the garage and left onto North Drive (smoke test).",
+   "waypoints": [
+    "GAR:fwd:0",
+    "ND_B:fwd:0"
+   ],
+   "lanelet_ids": [
+    4924,
+    5478,
+    507
+   ],
+   "lanelets": [
+    "GAR:fwd:0",
+    "JN0:left",
+    "ND_B:fwd:0"
+   ],
+   "length_m": 40.5,
+   "junctions": [
+    "JN0 left"
+   ],
+   "start_xy": [
+    -1.2,
+    5.6
+   ]
+  }
+ }
+}

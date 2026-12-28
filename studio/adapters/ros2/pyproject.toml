@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61,<77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mybots-ros2"
+version = "0.1.0"
+description = "ROS 2 adapter for MyBots Studio: offline export of a recording to a ROS 2 bag (MCAP). No ROS install needed."
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{ name = "mybots, Inc." }]
+dependencies = ["numpy", "mcap", "mcap-ros2-support", "mybots-runtime"]
+
+[project.optional-dependencies]
+jpeg = ["pillow"]                       # only to decode JPEG recordings to raw images
+test = ["pytest", "opencv-python-headless", "pillow"]
+
+[project.scripts]
+mybots-ros2 = "mybots_ros2.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mybots_ros2*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

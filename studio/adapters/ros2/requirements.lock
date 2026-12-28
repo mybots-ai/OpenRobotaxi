@@ -1,0 +1,17 @@
+# mybots-ros2 adapter: every package in adapters/ros2/.venv, exact versions (Python 3.12.3, pip install into the
+# local venv only; no system-wide install). Recreate: see adapters/ros2/README.md.
+# Not listed: mybots-runtime and mybots-ros2 themselves (editable installs from this repository).
+# runtime: mcap, mcap-ros2-support (+ lz4, zstandard), numpy.  tests only: pytest (+ iniconfig, packaging, pluggy,
+# Pygments), opencv-python-headless (AprilTag check; pinned to the system OpenCV version 4.14), pillow.
+iniconfig==2.3.1
+lz4==4.4.5
+mcap==1.6.0
+mcap-ros2-support==0.6.0
+numpy==2.5.5
+opencv-python-headless==4.14.0.94
+packaging==26.4
+pillow==13.0.0
+pluggy==1.7.0
+Pygments==2.21.0
+pytest==9.2.0
+zstandard==0.25.0

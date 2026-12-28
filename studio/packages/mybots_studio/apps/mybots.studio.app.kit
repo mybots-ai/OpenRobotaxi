@@ -1,0 +1,67 @@
+# OpenRobotaxi app (formerly "MyBots Studio", M5). Built on the Isaac base app (DESIGN §5.3; spikes/m6_preview: the RTX sensor pipeline needs the
+# simulation manager's time that isaacsim.exp.base provides). Launched by ./run_studio.sh (no system-wide install).
+[package]
+title = "OpenRobotaxi"
+version = "0.2.0"
+keywords = ["app"]
+
+[dependencies]
+"isaacsim.exp.base" = {}
+"omni.kit.uiapp" = {}
+"omni.kit.viewport.window" = {}
+"omni.kit.manipulator.camera" = {}
+"omni.kit.viewport.utility" = {}
+"omni.kit.window.filepicker" = {}
+"omni.kit.renderer.capture" = {}
+"omni.ui.scene" = {}
+"mybots.studio" = {}
+
+[settings]
+app.window.title = "OpenRobotaxi"    # the visible name; Kit's omni.kit.window.title appends the [package] version
+                                     # ("OpenRobotaxi 0.2.0", user 2026-12-24; with the version here it read 0.2.0 twice)
+app.window.width = 1464
+app.window.height = 784
+app.content.emptyStageOnStart = true
+app.viewport.defaults.fillViewport = true
+renderer.enabled = "rtx"
+renderer.active = "rtx"
+# no temporal AA: a sensor frame never blends previous frames (as the runtime)
+rtx.post.aa.op = 0
+rtx.materialDb.nonVisualMaterialCSV.enabled = false
+persistent.app.viewport.displayOptions = 0
+# Look only (UI pass 2026-12-25, step A, the user's PART3 3.3): Kit's own frame colour. The main window's background
+# (Kit's 0xFF1F2124, the #24211F strip above the header) is the app's background #141413 (0xAABBGGRR); read once
+# when the main window is made (omni.kit.mainwindow).
+ext."omni.kit.mainwindow".backgroundColor = 0xFF131414
+# Look only (UI pass 2026-12-25, step A, 3.4): the 3D view's window has no inner padding (the #454545 frame around
+# the 3D view), so the panels sit flush against the window edge; read once when the window is made
+# (omni.kit.viewport.window window.py), so nothing is resized later.
+persistent.app.viewport.noPadding = true
+# Isaac's SimulationManager is not used by the Studio. Its default timeline-play callback (warm start ->
+# initialize_physics -> force_load_physics_from_usd) hangs the Studio's main thread on the garage stage (found by the
+# v0.1.0 candidate test set 2026-11-24: the RTX-output lidar capture, which plays the timeline, hung 3/3; with this
+# setting it captures in 5.5 s). Root cause of the hang not identified (it started after 2026-11-23 02:14).
+exts."isaacsim.core.simulation_manager".enable_default_callbacks = false
+
+# No scene selection in the 3D view: a click picks a mount. Otherwise it also selected the car and put a move tool over the mounts.
+exts."omni.kit.viewport.window".startup.selectionManipulator.enabled = false
+# Fix round 2026-12-25 (D3): the app asks its own question at closing for unsaved rig changes (extension._on_quit).
+# Kit's stage question never appears here (isaacsim.exp.base.kit: fastShutdown, file.ignoreUnsavedStage), but
+# omni.kit.window.file's quit handler (file_window.py:141-154, IGNORE_UNSAVED_ON_EXIT_PATH) still held the first quit,
+# stopped the timeline, cleared the stage's pending edit and posted a second quit. Off, so only the app's question
+# holds the close and a Cancel leaves the app as it was. No scene file is saved either way.
+app.file.ignoreUnsavedOnExit = true
+
+[settings.app.exts.folders]
+'++' = [
+    "/opt/IsaacSim/apps",
+    "/opt/IsaacSim/extscache",
+    "/opt/IsaacSim/exts",
+    "/opt/IsaacSim/extsUser",
+    "/opt/IsaacSim/extsDeprecated",
+]
+
+[settings.app]
+name = "MyBots-Studio"
+version = "0.2.0"
+settings.persistent = false

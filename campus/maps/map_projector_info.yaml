@@ -1,0 +1,2 @@
+# Map projector hint: use the local_x / local_y node tags (metres, = Isaac world X/Y)
+projector_type: Local

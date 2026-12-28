@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61,<77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mybots-runtime"
+version = "0.2.0"
+description = "MyBots Studio runtime core: rig schema, sensor profiles, pinned inputs, coverage, vehicle control (pure) + headless Isaac runtime"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{ name = "mybots, Inc." }]
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+test = ["pytest", "pyyaml", "usd-core", "jsonschema"]
+
+[tool.setuptools.packages.find]
+include = ["mybots_runtime*"]
+
+[tool.setuptools.package-data]
+mybots_runtime = ["rig/schema/*.json"]

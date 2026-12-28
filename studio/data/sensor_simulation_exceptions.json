@@ -1,0 +1,22 @@
+{
+ "schema": "mybots.sensor_simulation_exceptions/1",
+ "_doc": "Parts of NVIDIA's own sensor assets that simulation runs leave out of rendering, per Isaac Sim version, profile and asset (the vehicle's own parts: the vehicle release's simulation_exceptions.json). The runtime hides the listed child of the sensor prim, never the sensor prim or its OmniLidar prim (packages/mybots_runtime/mybots_runtime/sensors/lidar_prim.py, hide_own_body), and refuses if the child is missing, is not a Mesh or the asset's sha256 differs. Runs copy what they hide into their manifest (sensor_simulation_exceptions) and the lidar's meta.json (rtx_prim.own_body_hidden). A profile without an entry: nothing is hidden.",
+ "hidden_prims": [
+  {
+   "isaac_sim": "6.1.0",
+   "profile": {
+    "source": "isaac_rtx",
+    "name": "XT32_SD10"
+   },
+   "asset": {
+    "path": "/Isaac/Sensors/HESAI/XT32_SD10/HESAI_XT32_SD10.usd",
+    "sha256": "dedf9abb699052b0775d6b01b01751c0966570cbfc15be87133d6c7229675ab2"
+   },
+   "prim": "XT_32_mesh",
+   "part": "HESAI XT32 own body mesh, 103 mm wide; its window shell (2 mm wall) crosses each beam with its inner face at 46.7 to 49.6 mm and its outer face at 48.7 to 51.7 mm from the beam origin",
+   "reason": "Isaac Sim 6.1 lets a lidar beam pass through a surface closer than 5 cm and loses it (no point) at a surface a little farther (docs/or68/LIDAR_MOUNTS.md). The outer face of the XT32's own window shell is 48.7 to 51.7 mm along its beams, so a beam that leaves the shell at 5.0 cm or more gives no point: 7 of its 32 channels (+15, +14 and -12 to -16 degrees) at every azimuth, and others at some azimuths.",
+   "approved": "user 2026-12-25 1:35 PM PT, section 5",
+   "evidence": "XT32 channel tests in Isaac Sim 6.1.0, 2026-12-25"
+  }
+ ]
+}

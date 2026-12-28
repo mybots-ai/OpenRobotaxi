@@ -1,0 +1,18 @@
+{
+ "schema": "mybots.camera_notes/1",
+ "basis": "measured in a rendered picture",
+ "what": "Notes the Studio shows in the sensor picker and in Sensor settings for a camera profile, on every camera mount, for the Isaac Sim version named. Information only: a note never blocks choosing, saving, driving or recording, and nothing in the simulated sensor depends on it. No entry = no note.",
+ "decision": "user, 2026-12-25: keep the Sensing 120 deg camera in v0.2.0 and show this note where the camera is chosen and in its details, like the note for the Ouster OS0.",
+ "notes": [
+  {
+   "isaac_sim": "6.1.0",
+   "profile": {
+    "source": "isaac_rtx",
+    "name": "SG8S-AR0820C-5300-G2A-H120YA"
+   },
+   "empty_percent": 5.56,
+   "text": "The four corners of this camera's picture are empty (known Isaac Sim 6.1 fault).",
+   "source": "NVIDIA isaac-sim/IsaacSim issue 838: with OmniLensDistortionOpenCvFisheyeAPI, Isaac Sim 6.1 renders only a disc of radius imageSize.width / 2 about the principal point; the rest is one flat colour. Measured on 2026-12-25 in a rendered picture of this camera at 1920 x 1080: flat from 961 px out along all four diagonals, 115275 of 2073600 pixels (5.56 %) outside the disc."
+  }
+ ]
+}

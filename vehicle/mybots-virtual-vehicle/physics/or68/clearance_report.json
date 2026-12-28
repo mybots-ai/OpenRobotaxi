@@ -1,0 +1,5901 @@
+{
+ "_doc": "Measured from the OR68 mesh by the vehicle build (ASSET-derived ESTIMATE: no real-vehicle data).",
+ "clearance": {
+  "floor_clearance_m": 0.1717,
+  "floor_x_m": [
+   -0.918,
+   0.97
+  ],
+  "nose_min_z_m": 0.174,
+  "tail_min_z_m": 0.174,
+  "approach_angle_deg": 17.9,
+  "departure_angle_deg": 23.7,
+  "breakover_angle_deg": 11.6,
+  "below_floor_points_inside_wheel_envelopes": 0,
+  "below_floor_note": "hub/brake geometry inside the wheel envelopes (x = +-wheelbase/2); covered by the wheel colliders",
+  "profile_min_z_by_x": [
+   [
+    -2.825,
+    null
+   ],
+   [
+    -2.775,
+    null
+   ],
+   [
+    -2.725,
+    null
+   ],
+   [
+    -2.675,
+    null
+   ],
+   [
+    -2.625,
+    0.426
+   ],
+   [
+    -2.575,
+    0.402
+   ],
+   [
+    -2.525,
+    0.354
+   ],
+   [
+    -2.475,
+    0.336
+   ],
+   [
+    -2.425,
+    0.325
+   ],
+   [
+    -2.375,
+    0.313
+   ],
+   [
+    -2.325,
+    0.295
+   ],
+   [
+    -2.275,
+    0.282
+   ],
+   [
+    -2.225,
+    0.273
+   ],
+   [
+    -2.175,
+    0.263
+   ],
+   [
+    -2.125,
+    0.253
+   ],
+   [
+    -2.075,
+    0.243
+   ],
+   [
+    -2.025,
+    0.237
+   ],
+   [
+    -1.975,
+    0.228
+   ],
+   [
+    -1.925,
+    0.22
+   ],
+   [
+    -1.875,
+    0.212
+   ],
+   [
+    -1.825,
+    0.207
+   ],
+   [
+    -1.775,
+    0.201
+   ],
+   [
+    -1.725,
+    0.196
+   ],
+   [
+    -1.675,
+    0.191
+   ],
+   [
+    -1.625,
+    0.188
+   ],
+   [
+    -1.575,
+    0.186
+   ],
+   [
+    -1.525,
+    0.183
+   ],
+   [
+    -1.475,
+    0.181
+   ],
+   [
+    -1.425,
+    0.18
+   ],
+   [
+    -1.375,
+    0.179
+   ],
+   [
+    -1.325,
+    0.178
+   ],
+   [
+    -1.275,
+    0.177
+   ],
+   [
+    -1.225,
+    0.176
+   ],
+   [
+    -1.175,
+    0.176
+   ],
+   [
+    -1.125,
+    0.175
+   ],
+   [
+    -1.075,
+    0.175
+   ],
+   [
+    -1.025,
+    0.174
+   ],
+   [
+    -0.975,
+    0.174
+   ],
+   [
+    -0.925,
+    0.174
+   ],
+   [
+    -0.875,
+    0.173
+   ],
+   [
+    -0.825,
+    0.173
+   ],
+   [
+    -0.775,
+    0.173
+   ],
+   [
+    -0.725,
+    0.173
+   ],
+   [
+    -0.675,
+    0.173
+   ],
+   [
+    -0.625,
+    0.172
+   ],
+   [
+    -0.575,
+    0.172
+   ],
+   [
+    -0.525,
+    0.172
+   ],
+   [
+    -0.475,
+    0.172
+   ],
+   [
+    -0.425,
+    0.172
+   ],
+   [
+    -0.375,
+    0.172
+   ],
+   [
+    -0.325,
+    0.172
+   ],
+   [
+    -0.275,
+    0.172
+   ],
+   [
+    -0.225,
+    0.172
+   ],
+   [
+    -0.175,
+    0.172
+   ],
+   [
+    -0.125,
+    0.172
+   ],
+   [
+    -0.075,
+    0.172
+   ],
+   [
+    -0.025,
+    0.172
+   ],
+   [
+    0.025,
+    0.172
+   ],
+   [
+    0.075,
+    0.172
+   ],
+   [
+    0.125,
+    0.172
+   ],
+   [
+    0.175,
+    0.172
+   ],
+   [
+    0.225,
+    0.172
+   ],
+   [
+    0.275,
+    0.172
+   ],
+   [
+    0.325,
+    0.172
+   ],
+   [
+    0.375,
+    0.172
+   ],
+   [
+    0.425,
+    0.172
+   ],
+   [
+    0.475,
+    0.172
+   ],
+   [
+    0.525,
+    0.172
+   ],
+   [
+    0.575,
+    0.172
+   ],
+   [
+    0.625,
+    0.172
+   ],
+   [
+    0.675,
+    0.172
+   ],
+   [
+    0.725,
+    0.173
+   ],
+   [
+    0.775,
+    0.173
+   ],
+   [
+    0.825,
+    0.173
+   ],
+   [
+    0.875,
+    0.173
+   ],
+   [
+    0.925,
+    0.173
+   ],
+   [
+    0.975,
+    0.174
+   ],
+   [
+    1.025,
+    0.174
+   ],
+   [
+    1.075,
+    0.174
+   ],
+   [
+    1.125,
+    0.175
+   ],
+   [
+    1.175,
+    0.175
+   ],
+   [
+    1.225,
+    0.175
+   ],
+   [
+    1.275,
+    0.176
+   ],
+   [
+    1.325,
+    0.177
+   ],
+   [
+    1.375,
+    0.177
+   ],
+   [
+    1.425,
+    0.178
+   ],
+   [
+    1.475,
+    0.179
+   ],
+   [
+    1.525,
+    0.18
+   ],
+   [
+    1.575,
+    0.182
+   ],
+   [
+    1.625,
+    0.183
+   ],
+   [
+    1.675,
+    0.185
+   ],
+   [
+    1.725,
+    0.186
+   ],
+   [
+    1.775,
+    0.189
+   ],
+   [
+    1.825,
+    0.191
+   ],
+   [
+    1.875,
+    0.193
+   ],
+   [
+    1.925,
+    0.195
+   ],
+   [
+    1.975,
+    0.198
+   ],
+   [
+    2.025,
+    0.201
+   ],
+   [
+    2.075,
+    0.203
+   ],
+   [
+    2.125,
+    0.206
+   ],
+   [
+    2.175,
+    0.209
+   ],
+   [
+    2.225,
+    0.213
+   ],
+   [
+    2.275,
+    0.216
+   ],
+   [
+    2.325,
+    0.219
+   ],
+   [
+    2.375,
+    0.223
+   ],
+   [
+    2.425,
+    0.229
+   ],
+   [
+    2.475,
+    0.249
+   ],
+   [
+    2.525,
+    null
+   ],
+   [
+    2.575,
+    null
+   ],
+   [
+    2.625,
+    null
+   ],
+   [
+    2.675,
+    null
+   ],
+   [
+    2.725,
+    null
+   ],
+   [
+    2.775,
+    null
+   ]
+  ],
+  "campus": {
+   "speed_bump": {
+    "height_m": 0.075,
+    "margin_under_floor_m": 0.097,
+    "ok": true
+   },
+   "curb": {
+    "height_m": 0.15,
+    "margin_under_floor_m": 0.022,
+    "nose_lower_edge_m": 0.174,
+    "result": "tyre meets the curb face; body and overhangs clear it"
+   },
+   "pothole": {
+    "depth_m": 0.07,
+    "note": "wheel drops into it; body clearance unaffected"
+   },
+   "hill": {
+    "max_grade_pct": 8.2,
+    "breakover_needed_deg": 9.4,
+    "breakover_deg": 11.6,
+    "ok": true
+   },
+   "status": "ESTIMATE (asset geometry, no suspension travel)"
+  }
+ },
+ "colliders": [
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_00",
+   "lo": [
+    -2.32,
+    -0.2992,
+    0.2945
+   ],
+   "hi": [
+    -2.3,
+    0.2922,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_01",
+   "lo": [
+    -2.3,
+    -0.4682,
+    0.2883
+   ],
+   "hi": [
+    -2.28,
+    0.4608,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_02",
+   "lo": [
+    -2.28,
+    -0.5697,
+    0.2829
+   ],
+   "hi": [
+    -2.26,
+    0.5893,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_03",
+   "lo": [
+    -2.26,
+    -0.6655,
+    0.2784
+   ],
+   "hi": [
+    -2.24,
+    0.6655,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_04",
+   "lo": [
+    -2.24,
+    -0.7417,
+    0.2747
+   ],
+   "hi": [
+    -2.22,
+    0.7305,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_05",
+   "lo": [
+    -2.22,
+    -0.8009,
+    0.2705
+   ],
+   "hi": [
+    -2.2,
+    0.8009,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_06",
+   "lo": [
+    -2.2,
+    -0.8612,
+    0.2668
+   ],
+   "hi": [
+    -2.18,
+    0.8612,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_07",
+   "lo": [
+    -2.18,
+    -0.9259,
+    0.2635
+   ],
+   "hi": [
+    -2.16,
+    0.9259,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_08",
+   "lo": [
+    -2.16,
+    -0.9543,
+    0.2559
+   ],
+   "hi": [
+    -2.12,
+    0.9543,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_09",
+   "lo": [
+    -2.12,
+    -0.68,
+    0.2522
+   ],
+   "hi": [
+    -2.1,
+    0.68,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_10",
+   "lo": [
+    -2.1,
+    -0.5911,
+    0.2487
+   ],
+   "hi": [
+    -2.08,
+    0.5911,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_11",
+   "lo": [
+    -2.08,
+    -0.548,
+    0.1784
+   ],
+   "hi": [
+    -1.34,
+    0.548,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_12",
+   "lo": [
+    -1.34,
+    -0.68,
+    0.1772
+   ],
+   "hi": [
+    -1.28,
+    0.68,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_13",
+   "lo": [
+    -1.28,
+    -0.9653,
+    0.1756
+   ],
+   "hi": [
+    -1.16,
+    0.9653,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_14",
+   "lo": [
+    -1.16,
+    -0.9367,
+    0.1738
+   ],
+   "hi": [
+    -0.94,
+    0.9367,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_15",
+   "lo": [
+    -0.94,
+    -0.9183,
+    0.172
+   ],
+   "hi": [
+    1.06,
+    0.9183,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_16",
+   "lo": [
+    1.06,
+    -0.9474,
+    0.1742
+   ],
+   "hi": [
+    1.2,
+    0.9474,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_17",
+   "lo": [
+    1.2,
+    -0.975,
+    0.1753
+   ],
+   "hi": [
+    1.26,
+    0.975,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_18",
+   "lo": [
+    1.26,
+    -0.48,
+    0.1759
+   ],
+   "hi": [
+    2.12,
+    0.48,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_19",
+   "lo": [
+    2.12,
+    -0.9606,
+    0.2073
+   ],
+   "hi": [
+    2.18,
+    0.9606,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_20",
+   "lo": [
+    2.18,
+    -0.9311,
+    0.2113
+   ],
+   "hi": [
+    2.22,
+    0.9311,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_21",
+   "lo": [
+    2.22,
+    -0.8932,
+    0.2141
+   ],
+   "hi": [
+    2.26,
+    0.8932,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_22",
+   "lo": [
+    2.26,
+    -0.8461,
+    0.2168
+   ],
+   "hi": [
+    2.3,
+    0.8461,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_23",
+   "lo": [
+    2.3,
+    -0.8198,
+    0.2192
+   ],
+   "hi": [
+    2.32,
+    0.8198,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_24",
+   "lo": [
+    2.32,
+    -0.787,
+    0.2204
+   ],
+   "hi": [
+    2.34,
+    0.787,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_25",
+   "lo": [
+    2.34,
+    -0.7434,
+    0.2216
+   ],
+   "hi": [
+    2.36,
+    0.7434,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_26",
+   "lo": [
+    2.36,
+    -0.6929,
+    0.2231
+   ],
+   "hi": [
+    2.38,
+    0.6929,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_27",
+   "lo": [
+    2.38,
+    -0.6342,
+    0.2257
+   ],
+   "hi": [
+    2.4,
+    0.6342,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_28",
+   "lo": [
+    2.4,
+    -0.5642,
+    0.2295
+   ],
+   "hi": [
+    2.42,
+    0.5642,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_29",
+   "lo": [
+    2.42,
+    -0.4879,
+    0.2351
+   ],
+   "hi": [
+    2.44,
+    0.4879,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_30",
+   "lo": [
+    2.44,
+    -0.388,
+    0.2428
+   ],
+   "hi": [
+    2.46,
+    0.388,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b00_31",
+   "lo": [
+    2.46,
+    -0.2578,
+    0.2568
+   ],
+   "hi": [
+    2.48,
+    0.2578,
+    0.3
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_00",
+   "lo": [
+    -2.6,
+    -0.1709,
+    0.3
+   ],
+   "hi": [
+    -2.58,
+    0.1709,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_01",
+   "lo": [
+    -2.58,
+    -0.2015,
+    0.3
+   ],
+   "hi": [
+    -2.54,
+    0.2015,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_02",
+   "lo": [
+    -2.54,
+    -0.656,
+    0.3
+   ],
+   "hi": [
+    -2.46,
+    0.656,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_03",
+   "lo": [
+    -2.46,
+    -0.7223,
+    0.3
+   ],
+   "hi": [
+    -2.44,
+    0.7223,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_04",
+   "lo": [
+    -2.44,
+    -0.7724,
+    0.3
+   ],
+   "hi": [
+    -2.42,
+    0.7724,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_05",
+   "lo": [
+    -2.42,
+    -0.8051,
+    0.3
+   ],
+   "hi": [
+    -2.38,
+    0.8051,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_06",
+   "lo": [
+    -2.38,
+    -0.8436,
+    0.3
+   ],
+   "hi": [
+    -2.32,
+    0.8436,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_07",
+   "lo": [
+    -2.32,
+    -0.8787,
+    0.3
+   ],
+   "hi": [
+    -2.28,
+    0.8787,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_08",
+   "lo": [
+    -2.28,
+    -0.9041,
+    0.3
+   ],
+   "hi": [
+    -2.22,
+    0.9041,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_09",
+   "lo": [
+    -2.22,
+    -0.9411,
+    0.3
+   ],
+   "hi": [
+    -2.18,
+    0.9411,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_10",
+   "lo": [
+    -2.18,
+    -0.9694,
+    0.3
+   ],
+   "hi": [
+    -2.12,
+    0.9694,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_11",
+   "lo": [
+    -2.12,
+    -0.68,
+    0.3
+   ],
+   "hi": [
+    -1.28,
+    0.68,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_12",
+   "lo": [
+    -1.28,
+    -0.9639,
+    0.3
+   ],
+   "hi": [
+    -1.14,
+    0.9639,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_13",
+   "lo": [
+    -1.14,
+    -0.9347,
+    0.3
+   ],
+   "hi": [
+    -0.8,
+    0.9347,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_14",
+   "lo": [
+    -0.8,
+    -0.9235,
+    0.3
+   ],
+   "hi": [
+    1.06,
+    0.9235,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_15",
+   "lo": [
+    1.06,
+    -0.95,
+    0.3
+   ],
+   "hi": [
+    1.18,
+    0.95,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_16",
+   "lo": [
+    1.18,
+    -0.9758,
+    0.3
+   ],
+   "hi": [
+    1.26,
+    0.9758,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_20",
+   "lo": [
+    2.22,
+    -0.9163,
+    0.3
+   ],
+   "hi": [
+    2.24,
+    0.9163,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_21",
+   "lo": [
+    2.24,
+    -0.8908,
+    0.3
+   ],
+   "hi": [
+    2.26,
+    0.8908,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_22",
+   "lo": [
+    2.26,
+    -0.8657,
+    0.3
+   ],
+   "hi": [
+    2.28,
+    0.8657,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_23",
+   "lo": [
+    2.28,
+    -0.8365,
+    0.3
+   ],
+   "hi": [
+    2.3,
+    0.8365,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_24",
+   "lo": [
+    2.3,
+    -0.802,
+    0.3
+   ],
+   "hi": [
+    2.32,
+    0.802,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_25",
+   "lo": [
+    2.32,
+    -0.7577,
+    0.3
+   ],
+   "hi": [
+    2.34,
+    0.7577,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_26",
+   "lo": [
+    2.34,
+    -0.7101,
+    0.3
+   ],
+   "hi": [
+    2.36,
+    0.7096,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_27",
+   "lo": [
+    2.36,
+    -0.6498,
+    0.3
+   ],
+   "hi": [
+    2.38,
+    0.6498,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_28",
+   "lo": [
+    2.38,
+    -0.5789,
+    0.3
+   ],
+   "hi": [
+    2.4,
+    0.5789,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_29",
+   "lo": [
+    2.4,
+    -0.5081,
+    0.3
+   ],
+   "hi": [
+    2.42,
+    0.5081,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_30",
+   "lo": [
+    2.42,
+    -0.4253,
+    0.3
+   ],
+   "hi": [
+    2.44,
+    0.4253,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b01_31",
+   "lo": [
+    2.44,
+    -0.3072,
+    0.3
+   ],
+   "hi": [
+    2.46,
+    0.3072,
+    0.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_00",
+   "lo": [
+    -2.64,
+    -0.1791,
+    0.42
+   ],
+   "hi": [
+    -2.62,
+    0.1791,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_01",
+   "lo": [
+    -2.58,
+    -0.532,
+    0.42
+   ],
+   "hi": [
+    -2.56,
+    0.532,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_02",
+   "lo": [
+    -2.56,
+    -0.591,
+    0.42
+   ],
+   "hi": [
+    -2.54,
+    0.591,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_03",
+   "lo": [
+    -2.54,
+    -0.6644,
+    0.42
+   ],
+   "hi": [
+    -2.52,
+    0.6644,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_04",
+   "lo": [
+    -2.52,
+    -0.7475,
+    0.42
+   ],
+   "hi": [
+    -2.5,
+    0.7475,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_05",
+   "lo": [
+    -2.5,
+    -0.7991,
+    0.42
+   ],
+   "hi": [
+    -2.46,
+    0.7991,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_06",
+   "lo": [
+    -2.46,
+    -0.8437,
+    0.42
+   ],
+   "hi": [
+    -2.42,
+    0.8437,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_07",
+   "lo": [
+    -2.42,
+    -0.8721,
+    0.42
+   ],
+   "hi": [
+    -2.36,
+    0.8721,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_08",
+   "lo": [
+    -2.36,
+    -0.8986,
+    0.42
+   ],
+   "hi": [
+    -2.28,
+    0.8986,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_09",
+   "lo": [
+    -2.28,
+    -0.9256,
+    0.42
+   ],
+   "hi": [
+    -2.22,
+    0.927,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_10",
+   "lo": [
+    -2.22,
+    -0.9534,
+    0.42
+   ],
+   "hi": [
+    -2.16,
+    0.9534,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_11",
+   "lo": [
+    -2.16,
+    -0.9809,
+    0.42
+   ],
+   "hi": [
+    -2.12,
+    0.9817,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_14",
+   "lo": [
+    -1.14,
+    -0.9376,
+    0.42
+   ],
+   "hi": [
+    -0.6,
+    0.9376,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_15",
+   "lo": [
+    -0.6,
+    -0.9316,
+    0.42
+   ],
+   "hi": [
+    1.08,
+    0.9316,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_16",
+   "lo": [
+    1.08,
+    -0.9575,
+    0.42
+   ],
+   "hi": [
+    1.22,
+    0.9575,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_17",
+   "lo": [
+    1.22,
+    -0.9844,
+    0.42
+   ],
+   "hi": [
+    1.26,
+    0.9844,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_19",
+   "lo": [
+    2.12,
+    -0.9624,
+    0.42
+   ],
+   "hi": [
+    2.18,
+    0.9624,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_20",
+   "lo": [
+    2.18,
+    -0.9434,
+    0.42
+   ],
+   "hi": [
+    2.22,
+    0.9434,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_21",
+   "lo": [
+    2.22,
+    -0.9093,
+    0.42
+   ],
+   "hi": [
+    2.26,
+    0.9093,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_22",
+   "lo": [
+    2.26,
+    -0.8877,
+    0.42
+   ],
+   "hi": [
+    2.28,
+    0.8877,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_23",
+   "lo": [
+    2.28,
+    -0.8607,
+    0.42
+   ],
+   "hi": [
+    2.3,
+    0.8607,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_24",
+   "lo": [
+    2.3,
+    -0.8349,
+    0.42
+   ],
+   "hi": [
+    2.32,
+    0.8349,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_25",
+   "lo": [
+    2.32,
+    -0.7999,
+    0.42
+   ],
+   "hi": [
+    2.34,
+    0.7999,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_26",
+   "lo": [
+    2.34,
+    -0.7539,
+    0.42
+   ],
+   "hi": [
+    2.36,
+    0.7539,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_27",
+   "lo": [
+    2.36,
+    -0.6931,
+    0.42
+   ],
+   "hi": [
+    2.38,
+    0.6931,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_28",
+   "lo": [
+    2.38,
+    -0.6323,
+    0.42
+   ],
+   "hi": [
+    2.4,
+    0.6323,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_29",
+   "lo": [
+    2.4,
+    -0.5714,
+    0.42
+   ],
+   "hi": [
+    2.42,
+    0.5714,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_30",
+   "lo": [
+    2.42,
+    -0.4985,
+    0.42
+   ],
+   "hi": [
+    2.44,
+    0.4985,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_31",
+   "lo": [
+    2.44,
+    -0.4012,
+    0.42
+   ],
+   "hi": [
+    2.46,
+    0.4012,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02_32",
+   "lo": [
+    2.46,
+    -0.2796,
+    0.42
+   ],
+   "hi": [
+    2.48,
+    0.2796,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02l_00",
+   "lo": [
+    -2.62,
+    0.01,
+    0.42
+   ],
+   "hi": [
+    -2.6,
+    0.2383,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02l_01",
+   "lo": [
+    -2.6,
+    0.01,
+    0.42
+   ],
+   "hi": [
+    -2.58,
+    0.4023,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02r_00",
+   "lo": [
+    -2.62,
+    -0.2383,
+    0.42
+   ],
+   "hi": [
+    -2.6,
+    -0.01,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b02r_01",
+   "lo": [
+    -2.6,
+    -0.4023,
+    0.42
+   ],
+   "hi": [
+    -2.58,
+    -0.01,
+    0.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_00",
+   "lo": [
+    -2.58,
+    -0.5865,
+    0.54
+   ],
+   "hi": [
+    -2.56,
+    0.5865,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_01",
+   "lo": [
+    -2.56,
+    -0.6732,
+    0.54
+   ],
+   "hi": [
+    -2.54,
+    0.6732,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_02",
+   "lo": [
+    -2.54,
+    -0.7573,
+    0.54
+   ],
+   "hi": [
+    -2.52,
+    0.7573,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_03",
+   "lo": [
+    -2.52,
+    -0.8149,
+    0.54
+   ],
+   "hi": [
+    -2.48,
+    0.8149,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_04",
+   "lo": [
+    -2.48,
+    -0.8595,
+    0.54
+   ],
+   "hi": [
+    -2.42,
+    0.8595,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_05",
+   "lo": [
+    -2.42,
+    -0.8939,
+    0.54
+   ],
+   "hi": [
+    -2.34,
+    0.8939,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_06",
+   "lo": [
+    -2.34,
+    -0.9208,
+    0.54
+   ],
+   "hi": [
+    -2.24,
+    0.9208,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_07",
+   "lo": [
+    -2.24,
+    -0.9468,
+    0.54
+   ],
+   "hi": [
+    -2.18,
+    0.9468,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_08",
+   "lo": [
+    -2.18,
+    -0.9731,
+    0.54
+   ],
+   "hi": [
+    -2.12,
+    0.9731,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_09",
+   "lo": [
+    -2.12,
+    -0.68,
+    0.54
+   ],
+   "hi": [
+    -2.02,
+    0.68,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_10",
+   "lo": [
+    -2.02,
+    -0.61,
+    0.54
+   ],
+   "hi": [
+    -1.36,
+    0.61,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_11",
+   "lo": [
+    -1.36,
+    -0.68,
+    0.54
+   ],
+   "hi": [
+    -1.28,
+    0.68,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_12",
+   "lo": [
+    -1.28,
+    -0.9646,
+    0.54
+   ],
+   "hi": [
+    -1.12,
+    0.9646,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_13",
+   "lo": [
+    -1.12,
+    -0.9394,
+    0.54
+   ],
+   "hi": [
+    1.12,
+    0.9394,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_14",
+   "lo": [
+    1.12,
+    -0.9651,
+    0.54
+   ],
+   "hi": [
+    1.26,
+    0.9651,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_19",
+   "lo": [
+    2.26,
+    -0.8773,
+    0.54
+   ],
+   "hi": [
+    2.3,
+    0.8773,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_20",
+   "lo": [
+    2.3,
+    -0.8525,
+    0.54
+   ],
+   "hi": [
+    2.32,
+    0.8525,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_21",
+   "lo": [
+    2.32,
+    -0.8258,
+    0.54
+   ],
+   "hi": [
+    2.34,
+    0.8258,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_22",
+   "lo": [
+    2.34,
+    -0.7875,
+    0.54
+   ],
+   "hi": [
+    2.36,
+    0.7875,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_23",
+   "lo": [
+    2.36,
+    -0.7383,
+    0.54
+   ],
+   "hi": [
+    2.38,
+    0.7383,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_24",
+   "lo": [
+    2.38,
+    -0.6767,
+    0.54
+   ],
+   "hi": [
+    2.4,
+    0.6767,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_25",
+   "lo": [
+    2.4,
+    -0.6152,
+    0.54
+   ],
+   "hi": [
+    2.42,
+    0.6152,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_26",
+   "lo": [
+    2.42,
+    -0.5537,
+    0.54
+   ],
+   "hi": [
+    2.44,
+    0.5537,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_27",
+   "lo": [
+    2.44,
+    -0.4676,
+    0.54
+   ],
+   "hi": [
+    2.46,
+    0.4676,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_28",
+   "lo": [
+    2.46,
+    -0.3691,
+    0.54
+   ],
+   "hi": [
+    2.48,
+    0.3691,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03_29",
+   "lo": [
+    2.48,
+    -0.2379,
+    0.54
+   ],
+   "hi": [
+    2.5,
+    0.2379,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03l_00",
+   "lo": [
+    -2.64,
+    -0.081,
+    0.54
+   ],
+   "hi": [
+    -2.62,
+    0.2022,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03l_01",
+   "lo": [
+    -2.62,
+    0.01,
+    0.54
+   ],
+   "hi": [
+    -2.6,
+    0.3787,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03l_02",
+   "lo": [
+    -2.6,
+    0.01,
+    0.54
+   ],
+   "hi": [
+    -2.58,
+    0.5202,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03r_00",
+   "lo": [
+    -2.64,
+    -0.2022,
+    0.54
+   ],
+   "hi": [
+    -2.62,
+    -0.101,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03r_01",
+   "lo": [
+    -2.62,
+    -0.3787,
+    0.54
+   ],
+   "hi": [
+    -2.6,
+    -0.101,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b03r_02",
+   "lo": [
+    -2.6,
+    -0.5202,
+    0.54
+   ],
+   "hi": [
+    -2.58,
+    -0.01,
+    0.64
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_00",
+   "lo": [
+    -2.62,
+    -0.3131,
+    0.64
+   ],
+   "hi": [
+    -2.6,
+    0.3131,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_01",
+   "lo": [
+    -2.6,
+    -0.47,
+    0.64
+   ],
+   "hi": [
+    -2.58,
+    0.47,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_05",
+   "lo": [
+    -2.52,
+    -0.8119,
+    0.64
+   ],
+   "hi": [
+    -2.5,
+    0.8119,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_06",
+   "lo": [
+    -2.5,
+    -0.8408,
+    0.64
+   ],
+   "hi": [
+    -2.46,
+    0.8408,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_07",
+   "lo": [
+    -2.46,
+    -0.8751,
+    0.64
+   ],
+   "hi": [
+    -2.4,
+    0.8751,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_08",
+   "lo": [
+    -2.4,
+    -0.905,
+    0.64
+   ],
+   "hi": [
+    -2.32,
+    0.905,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_09",
+   "lo": [
+    -2.32,
+    -0.9312,
+    0.64
+   ],
+   "hi": [
+    -2.2,
+    0.9312,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_10",
+   "lo": [
+    -2.2,
+    -0.9602,
+    0.64
+   ],
+   "hi": [
+    -2.12,
+    0.9604,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_11",
+   "lo": [
+    -2.12,
+    -0.68,
+    0.64
+   ],
+   "hi": [
+    -1.92,
+    0.68,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_12",
+   "lo": [
+    -1.92,
+    -0.61,
+    0.64
+   ],
+   "hi": [
+    -1.9,
+    0.52,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_13",
+   "lo": [
+    -1.9,
+    -0.505,
+    0.64
+   ],
+   "hi": [
+    -1.54,
+    0.505,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_14",
+   "lo": [
+    -1.54,
+    -0.52,
+    0.64
+   ],
+   "hi": [
+    -1.48,
+    0.61,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_15",
+   "lo": [
+    -1.48,
+    -0.68,
+    0.64
+   ],
+   "hi": [
+    -1.28,
+    0.68,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_16",
+   "lo": [
+    -1.28,
+    -0.9603,
+    0.64
+   ],
+   "hi": [
+    -0.94,
+    0.9603,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_17",
+   "lo": [
+    -0.94,
+    -0.9455,
+    0.64
+   ],
+   "hi": [
+    1.16,
+    0.9455,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_18",
+   "lo": [
+    1.16,
+    -0.9709,
+    0.64
+   ],
+   "hi": [
+    1.26,
+    0.9709,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_21",
+   "lo": [
+    2.18,
+    -0.9297,
+    0.64
+   ],
+   "hi": [
+    2.24,
+    0.9298,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_22",
+   "lo": [
+    2.24,
+    -0.9021,
+    0.64
+   ],
+   "hi": [
+    2.28,
+    0.9021,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_23",
+   "lo": [
+    2.28,
+    -0.861,
+    0.64
+   ],
+   "hi": [
+    2.32,
+    0.861,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_27",
+   "lo": [
+    2.38,
+    -0.6907,
+    0.64
+   ],
+   "hi": [
+    2.4,
+    0.6907,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_28",
+   "lo": [
+    2.4,
+    -0.6295,
+    0.64
+   ],
+   "hi": [
+    2.42,
+    0.6295,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_29",
+   "lo": [
+    2.42,
+    -0.5677,
+    0.64
+   ],
+   "hi": [
+    2.44,
+    0.5677,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04_30",
+   "lo": [
+    2.44,
+    -0.4815,
+    0.64
+   ],
+   "hi": [
+    2.46,
+    0.4815,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04l_00",
+   "lo": [
+    2.46,
+    0.01,
+    0.64
+   ],
+   "hi": [
+    2.48,
+    0.3949,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04l_01",
+   "lo": [
+    2.48,
+    0.01,
+    0.64
+   ],
+   "hi": [
+    2.5,
+    0.2551,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04r_00",
+   "lo": [
+    2.46,
+    -0.3949,
+    0.64
+   ],
+   "hi": [
+    2.48,
+    -0.01,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b04r_01",
+   "lo": [
+    2.48,
+    -0.2551,
+    0.64
+   ],
+   "hi": [
+    2.5,
+    -0.01,
+    0.75
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_00",
+   "lo": [
+    -2.62,
+    -0.2073,
+    0.75
+   ],
+   "hi": [
+    -2.6,
+    0.2073,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_01",
+   "lo": [
+    -2.6,
+    -0.4146,
+    0.75
+   ],
+   "hi": [
+    -2.58,
+    0.4146,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_02",
+   "lo": [
+    -2.58,
+    -0.5366,
+    0.75
+   ],
+   "hi": [
+    -2.56,
+    0.5471,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_03",
+   "lo": [
+    -2.56,
+    -0.7957,
+    0.75
+   ],
+   "hi": [
+    -2.54,
+    0.7957,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_04",
+   "lo": [
+    -2.54,
+    -0.8249,
+    0.75
+   ],
+   "hi": [
+    -2.5,
+    0.8249,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_05",
+   "lo": [
+    -2.5,
+    -0.854,
+    0.75
+   ],
+   "hi": [
+    -2.46,
+    0.854,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_06",
+   "lo": [
+    -2.46,
+    -0.8813,
+    0.75
+   ],
+   "hi": [
+    -2.42,
+    0.8813,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_07",
+   "lo": [
+    -2.42,
+    -0.9102,
+    0.75
+   ],
+   "hi": [
+    -2.38,
+    0.9102,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_08",
+   "lo": [
+    -2.38,
+    -0.9377,
+    0.75
+   ],
+   "hi": [
+    -2.18,
+    0.9377,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_09",
+   "lo": [
+    -2.18,
+    -0.9633,
+    0.75
+   ],
+   "hi": [
+    -2.12,
+    0.9633,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_10",
+   "lo": [
+    -2.12,
+    -0.68,
+    0.75
+   ],
+   "hi": [
+    -1.28,
+    0.68,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_11",
+   "lo": [
+    -1.28,
+    -0.9522,
+    0.75
+   ],
+   "hi": [
+    -0.62,
+    0.9522,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_12",
+   "lo": [
+    -0.62,
+    -0.9458,
+    0.75
+   ],
+   "hi": [
+    1.0,
+    0.9458,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_13",
+   "lo": [
+    1.0,
+    -0.971,
+    0.75
+   ],
+   "hi": [
+    1.26,
+    0.971,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_15",
+   "lo": [
+    2.12,
+    -0.9434,
+    0.75
+   ],
+   "hi": [
+    2.2,
+    0.9434,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_16",
+   "lo": [
+    2.2,
+    -0.909,
+    0.75
+   ],
+   "hi": [
+    2.26,
+    0.909,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_17",
+   "lo": [
+    2.26,
+    -0.8787,
+    0.75
+   ],
+   "hi": [
+    2.3,
+    0.8787,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_18",
+   "lo": [
+    2.3,
+    -0.8569,
+    0.75
+   ],
+   "hi": [
+    2.32,
+    0.8581,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_21",
+   "lo": [
+    2.36,
+    -0.744,
+    0.75
+   ],
+   "hi": [
+    2.38,
+    0.744,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05_25",
+   "lo": [
+    2.44,
+    -0.4902,
+    0.75
+   ],
+   "hi": [
+    2.46,
+    0.4902,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05l_01",
+   "lo": [
+    2.48,
+    0.101,
+    0.75
+   ],
+   "hi": [
+    2.5,
+    0.2691,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b05r_01",
+   "lo": [
+    2.48,
+    -0.2693,
+    0.75
+   ],
+   "hi": [
+    2.5,
+    -0.01,
+    0.86
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_00",
+   "lo": [
+    -2.62,
+    -0.2194,
+    0.86
+   ],
+   "hi": [
+    -2.6,
+    0.2194,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_01",
+   "lo": [
+    -2.6,
+    -0.4267,
+    0.86
+   ],
+   "hi": [
+    -2.58,
+    0.4267,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_02",
+   "lo": [
+    -2.58,
+    -0.7145,
+    0.86
+   ],
+   "hi": [
+    -2.56,
+    0.7145,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_06",
+   "lo": [
+    -2.46,
+    -0.8692,
+    0.86
+   ],
+   "hi": [
+    -2.4,
+    0.8692,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_07",
+   "lo": [
+    -2.4,
+    -0.9243,
+    0.86
+   ],
+   "hi": [
+    -2.36,
+    0.9243,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_08",
+   "lo": [
+    -2.36,
+    -0.9508,
+    0.86
+   ],
+   "hi": [
+    -2.08,
+    0.9508,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_09",
+   "lo": [
+    -2.08,
+    -0.9687,
+    0.86
+   ],
+   "hi": [
+    -1.16,
+    0.9687,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_10",
+   "lo": [
+    -1.16,
+    -0.9457,
+    0.86
+   ],
+   "hi": [
+    -0.28,
+    0.9458,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_11",
+   "lo": [
+    -0.28,
+    -0.94,
+    0.86
+   ],
+   "hi": [
+    -0.24,
+    0.94,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_12",
+   "lo": [
+    -0.24,
+    -0.9656,
+    0.86
+   ],
+   "hi": [
+    -0.12,
+    0.9657,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_13",
+   "lo": [
+    -0.12,
+    -0.9656,
+    0.86
+   ],
+   "hi": [
+    -0.08,
+    0.9363,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_14",
+   "lo": [
+    -0.08,
+    -0.9427,
+    0.86
+   ],
+   "hi": [
+    0.96,
+    0.9427,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_15",
+   "lo": [
+    0.96,
+    -0.9492,
+    0.86
+   ],
+   "hi": [
+    1.32,
+    0.9492,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_16",
+   "lo": [
+    1.32,
+    -0.9654,
+    0.86
+   ],
+   "hi": [
+    2.04,
+    0.9654,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_17",
+   "lo": [
+    2.04,
+    -0.9381,
+    0.86
+   ],
+   "hi": [
+    2.2,
+    0.9381,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_28",
+   "lo": [
+    2.46,
+    -0.3946,
+    0.86
+   ],
+   "hi": [
+    2.48,
+    0.3942,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b06_29",
+   "lo": [
+    2.48,
+    -0.2592,
+    0.86
+   ],
+   "hi": [
+    2.5,
+    0.2589,
+    0.98
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_00",
+   "lo": [
+    -2.62,
+    -0.1525,
+    0.98
+   ],
+   "hi": [
+    -2.6,
+    0.1525,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_01",
+   "lo": [
+    -2.6,
+    -0.3864,
+    0.98
+   ],
+   "hi": [
+    -2.58,
+    0.3864,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_05",
+   "lo": [
+    -2.5,
+    -0.8542,
+    0.98
+   ],
+   "hi": [
+    -2.48,
+    0.8279,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_06",
+   "lo": [
+    -2.48,
+    -0.8679,
+    0.98
+   ],
+   "hi": [
+    -2.4,
+    0.8679,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_08",
+   "lo": [
+    -2.36,
+    -0.9323,
+    0.98
+   ],
+   "hi": [
+    -2.32,
+    0.9507,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_09",
+   "lo": [
+    -2.32,
+    -0.9506,
+    0.98
+   ],
+   "hi": [
+    -2.04,
+    0.9506,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_10",
+   "lo": [
+    -2.04,
+    -0.9602,
+    0.98
+   ],
+   "hi": [
+    -1.1,
+    0.9602,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_11",
+   "lo": [
+    -1.1,
+    -0.9393,
+    0.98
+   ],
+   "hi": [
+    -0.36,
+    0.9372,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_12",
+   "lo": [
+    -0.36,
+    -0.9383,
+    0.98
+   ],
+   "hi": [
+    -0.22,
+    0.9317,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_13",
+   "lo": [
+    -0.22,
+    -0.9575,
+    0.98
+   ],
+   "hi": [
+    -0.12,
+    0.9685,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_15",
+   "lo": [
+    -0.08,
+    -0.9355,
+    0.98
+   ],
+   "hi": [
+    0.94,
+    0.9355,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_16",
+   "lo": [
+    0.94,
+    -0.9442,
+    0.98
+   ],
+   "hi": [
+    1.8,
+    0.9442,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_17",
+   "lo": [
+    1.8,
+    -0.9196,
+    0.98
+   ],
+   "hi": [
+    1.94,
+    0.9196,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_18",
+   "lo": [
+    1.94,
+    -0.891,
+    0.98
+   ],
+   "hi": [
+    2.02,
+    0.891,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_19",
+   "lo": [
+    2.02,
+    -0.8658,
+    0.98
+   ],
+   "hi": [
+    2.08,
+    0.8658,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_20",
+   "lo": [
+    2.08,
+    -0.8431,
+    0.98
+   ],
+   "hi": [
+    2.12,
+    0.8401,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_21",
+   "lo": [
+    2.12,
+    -0.82,
+    0.98
+   ],
+   "hi": [
+    2.16,
+    0.82,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_22",
+   "lo": [
+    2.16,
+    -0.7823,
+    0.98
+   ],
+   "hi": [
+    2.2,
+    0.7823,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_23",
+   "lo": [
+    2.2,
+    -0.743,
+    0.98
+   ],
+   "hi": [
+    2.24,
+    0.743,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_24",
+   "lo": [
+    2.24,
+    -0.7173,
+    0.98
+   ],
+   "hi": [
+    2.26,
+    0.7172,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_25",
+   "lo": [
+    2.26,
+    -0.6561,
+    0.98
+   ],
+   "hi": [
+    2.28,
+    0.6561,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_26",
+   "lo": [
+    2.28,
+    -0.6002,
+    0.98
+   ],
+   "hi": [
+    2.3,
+    0.6002,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_27",
+   "lo": [
+    2.3,
+    -0.5497,
+    0.98
+   ],
+   "hi": [
+    2.32,
+    0.5497,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_28",
+   "lo": [
+    2.32,
+    -0.4656,
+    0.98
+   ],
+   "hi": [
+    2.34,
+    0.4656,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_29",
+   "lo": [
+    2.34,
+    -0.3688,
+    0.98
+   ],
+   "hi": [
+    2.36,
+    0.3688,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b07_30",
+   "lo": [
+    2.36,
+    -0.2495,
+    0.98
+   ],
+   "hi": [
+    2.38,
+    0.2341,
+    1.08
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_00",
+   "lo": [
+    -2.62,
+    -0.3138,
+    1.08
+   ],
+   "hi": [
+    -2.6,
+    0.3138,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_01",
+   "lo": [
+    -2.6,
+    -0.4707,
+    1.08
+   ],
+   "hi": [
+    -2.58,
+    0.4707,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_02",
+   "lo": [
+    -2.58,
+    -0.5793,
+    1.08
+   ],
+   "hi": [
+    -2.56,
+    0.5793,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_03",
+   "lo": [
+    -2.56,
+    -0.6762,
+    1.08
+   ],
+   "hi": [
+    -2.54,
+    0.6762,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_04",
+   "lo": [
+    -2.54,
+    -0.7567,
+    1.08
+   ],
+   "hi": [
+    -2.52,
+    0.7567,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_05",
+   "lo": [
+    -2.52,
+    -0.8169,
+    1.08
+   ],
+   "hi": [
+    -2.5,
+    0.8169,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_06",
+   "lo": [
+    -2.5,
+    -0.8436,
+    1.08
+   ],
+   "hi": [
+    -2.46,
+    0.8436,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_07",
+   "lo": [
+    -2.46,
+    -0.8762,
+    1.08
+   ],
+   "hi": [
+    -2.4,
+    0.8762,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_08",
+   "lo": [
+    -2.4,
+    -0.9049,
+    1.08
+   ],
+   "hi": [
+    -2.3,
+    0.9049,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_09",
+   "lo": [
+    -2.3,
+    -0.9305,
+    1.08
+   ],
+   "hi": [
+    -2.16,
+    0.9305,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_10",
+   "lo": [
+    -2.16,
+    -0.954,
+    1.08
+   ],
+   "hi": [
+    -1.3,
+    0.954,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_11",
+   "lo": [
+    -1.3,
+    -0.9301,
+    1.08
+   ],
+   "hi": [
+    -0.98,
+    0.9301,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_12",
+   "lo": [
+    -0.98,
+    -0.9164,
+    1.08
+   ],
+   "hi": [
+    -0.32,
+    0.9164,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_13",
+   "lo": [
+    -0.32,
+    -0.944,
+    1.08
+   ],
+   "hi": [
+    -0.1,
+    0.9358,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_14",
+   "lo": [
+    -0.1,
+    -0.9669,
+    1.08
+   ],
+   "hi": [
+    -0.08,
+    0.915,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_15",
+   "lo": [
+    -0.08,
+    -0.941,
+    1.08
+   ],
+   "hi": [
+    -0.06,
+    0.9146,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_16",
+   "lo": [
+    -0.06,
+    -0.9079,
+    1.08
+   ],
+   "hi": [
+    0.86,
+    0.9079,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_17",
+   "lo": [
+    0.86,
+    -1.029,
+    1.08
+   ],
+   "hi": [
+    1.04,
+    1.029,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_18",
+   "lo": [
+    1.04,
+    -0.8806,
+    1.08
+   ],
+   "hi": [
+    1.52,
+    0.8806,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_19",
+   "lo": [
+    1.52,
+    -0.8533,
+    1.08
+   ],
+   "hi": [
+    1.78,
+    0.8533,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_20",
+   "lo": [
+    1.78,
+    -0.8243,
+    1.08
+   ],
+   "hi": [
+    1.9,
+    0.8243,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_21",
+   "lo": [
+    1.9,
+    -0.805,
+    1.08
+   ],
+   "hi": [
+    1.96,
+    0.805,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_22",
+   "lo": [
+    1.96,
+    -0.7691,
+    1.08
+   ],
+   "hi": [
+    2.02,
+    0.7691,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_23",
+   "lo": [
+    2.02,
+    -0.7608,
+    1.08
+   ],
+   "hi": [
+    2.04,
+    0.7608,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_24",
+   "lo": [
+    2.04,
+    -0.7274,
+    1.08
+   ],
+   "hi": [
+    2.06,
+    0.7274,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_25",
+   "lo": [
+    2.06,
+    -0.684,
+    1.08
+   ],
+   "hi": [
+    2.08,
+    0.684,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_26",
+   "lo": [
+    2.08,
+    -0.6373,
+    1.08
+   ],
+   "hi": [
+    2.1,
+    0.6373,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_27",
+   "lo": [
+    2.1,
+    -0.587,
+    1.08
+   ],
+   "hi": [
+    2.12,
+    0.587,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_28",
+   "lo": [
+    2.12,
+    -0.5057,
+    1.08
+   ],
+   "hi": [
+    2.14,
+    0.5057,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_29",
+   "lo": [
+    2.14,
+    -0.402,
+    1.08
+   ],
+   "hi": [
+    2.16,
+    0.4016,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_30",
+   "lo": [
+    2.16,
+    -0.3236,
+    1.08
+   ],
+   "hi": [
+    2.18,
+    0.3089,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b08_31",
+   "lo": [
+    2.18,
+    -0.1547,
+    1.08
+   ],
+   "hi": [
+    2.2,
+    0.189,
+    1.2
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_00",
+   "lo": [
+    -2.62,
+    -0.3504,
+    1.2
+   ],
+   "hi": [
+    -2.6,
+    0.3515,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_01",
+   "lo": [
+    -2.6,
+    -0.4818,
+    1.2
+   ],
+   "hi": [
+    -2.58,
+    0.4818,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_02",
+   "lo": [
+    -2.58,
+    -0.5686,
+    1.2
+   ],
+   "hi": [
+    -2.56,
+    0.5686,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_03",
+   "lo": [
+    -2.56,
+    -0.6385,
+    1.2
+   ],
+   "hi": [
+    -2.54,
+    0.6385,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_04",
+   "lo": [
+    -2.54,
+    -0.6713,
+    1.2
+   ],
+   "hi": [
+    -2.52,
+    0.6713,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_05",
+   "lo": [
+    -2.52,
+    -0.6983,
+    1.2
+   ],
+   "hi": [
+    -2.5,
+    0.6983,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_06",
+   "lo": [
+    -2.5,
+    -0.7595,
+    1.2
+   ],
+   "hi": [
+    -2.48,
+    0.7595,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_07",
+   "lo": [
+    -2.48,
+    -0.7862,
+    1.2
+   ],
+   "hi": [
+    -2.44,
+    0.7862,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_08",
+   "lo": [
+    -2.44,
+    -0.8162,
+    1.2
+   ],
+   "hi": [
+    -2.36,
+    0.8162,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_09",
+   "lo": [
+    -2.36,
+    -0.8454,
+    1.2
+   ],
+   "hi": [
+    -2.14,
+    0.8454,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_10",
+   "lo": [
+    -2.14,
+    -0.8575,
+    1.2
+   ],
+   "hi": [
+    0.7,
+    0.8575,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_11",
+   "lo": [
+    0.7,
+    -0.8347,
+    1.2
+   ],
+   "hi": [
+    0.9,
+    0.8347,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_12",
+   "lo": [
+    0.9,
+    -0.8099,
+    1.2
+   ],
+   "hi": [
+    1.02,
+    0.8099,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_13",
+   "lo": [
+    1.02,
+    -0.7825,
+    1.2
+   ],
+   "hi": [
+    1.12,
+    0.7833,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_14",
+   "lo": [
+    1.12,
+    -0.7542,
+    1.2
+   ],
+   "hi": [
+    1.18,
+    0.7542,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_15",
+   "lo": [
+    1.18,
+    -0.7171,
+    1.2
+   ],
+   "hi": [
+    1.24,
+    0.7171,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_16",
+   "lo": [
+    1.24,
+    -0.6822,
+    1.2
+   ],
+   "hi": [
+    1.28,
+    0.6822,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_17",
+   "lo": [
+    1.28,
+    -0.6272,
+    1.2
+   ],
+   "hi": [
+    1.32,
+    0.6272,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_18",
+   "lo": [
+    1.32,
+    -0.6037,
+    1.2
+   ],
+   "hi": [
+    1.34,
+    0.6038,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_19",
+   "lo": [
+    1.34,
+    -0.5458,
+    1.2
+   ],
+   "hi": [
+    1.36,
+    0.5389,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_20",
+   "lo": [
+    1.36,
+    -0.455,
+    1.2
+   ],
+   "hi": [
+    1.38,
+    0.484,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_21",
+   "lo": [
+    1.38,
+    -0.3122,
+    1.2
+   ],
+   "hi": [
+    1.4,
+    0.3095,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_22",
+   "lo": [
+    1.4,
+    -0.2588,
+    1.2
+   ],
+   "hi": [
+    1.42,
+    0.212,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_23",
+   "lo": [
+    1.42,
+    -0.2055,
+    1.2
+   ],
+   "hi": [
+    1.44,
+    -0.1084,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b09_24",
+   "lo": [
+    1.44,
+    -0.1521,
+    1.2
+   ],
+   "hi": [
+    1.46,
+    -0.0905,
+    1.31
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_00",
+   "lo": [
+    -2.62,
+    -0.3144,
+    1.31
+   ],
+   "hi": [
+    -2.6,
+    0.3144,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_01",
+   "lo": [
+    -2.6,
+    -0.4397,
+    1.31
+   ],
+   "hi": [
+    -2.58,
+    0.4397,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_02",
+   "lo": [
+    -2.58,
+    -0.5073,
+    1.31
+   ],
+   "hi": [
+    -2.56,
+    0.5073,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_03",
+   "lo": [
+    -2.56,
+    -0.5353,
+    1.31
+   ],
+   "hi": [
+    -2.54,
+    0.5424,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_04",
+   "lo": [
+    -2.54,
+    -0.5717,
+    1.31
+   ],
+   "hi": [
+    -2.5,
+    0.5717,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_05",
+   "lo": [
+    -2.5,
+    -0.6183,
+    1.31
+   ],
+   "hi": [
+    -2.46,
+    0.6183,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_06",
+   "lo": [
+    -2.46,
+    -0.6653,
+    1.31
+   ],
+   "hi": [
+    -2.4,
+    0.6653,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_07",
+   "lo": [
+    -2.4,
+    -0.6961,
+    1.31
+   ],
+   "hi": [
+    -2.3,
+    0.6961,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_08",
+   "lo": [
+    -2.3,
+    -0.7273,
+    1.31
+   ],
+   "hi": [
+    -2.18,
+    0.7273,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_09",
+   "lo": [
+    -2.18,
+    -0.7579,
+    1.31
+   ],
+   "hi": [
+    -2.0,
+    0.7579,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_10",
+   "lo": [
+    -2.0,
+    -0.7872,
+    1.31
+   ],
+   "hi": [
+    -1.46,
+    0.7872,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_11",
+   "lo": [
+    -1.46,
+    -0.8154,
+    1.31
+   ],
+   "hi": [
+    -0.28,
+    0.8154,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_12",
+   "lo": [
+    -0.28,
+    -0.8243,
+    1.31
+   ],
+   "hi": [
+    0.54,
+    0.8243,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_13",
+   "lo": [
+    0.54,
+    -0.7957,
+    1.31
+   ],
+   "hi": [
+    0.72,
+    0.7957,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_14",
+   "lo": [
+    0.72,
+    -0.7674,
+    1.31
+   ],
+   "hi": [
+    0.84,
+    0.7674,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_15",
+   "lo": [
+    0.84,
+    -0.7447,
+    1.31
+   ],
+   "hi": [
+    0.9,
+    0.7447,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_16",
+   "lo": [
+    0.9,
+    -0.7022,
+    1.31
+   ],
+   "hi": [
+    0.94,
+    0.7095,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_17",
+   "lo": [
+    0.94,
+    -0.6782,
+    1.31
+   ],
+   "hi": [
+    0.98,
+    0.6782,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_18",
+   "lo": [
+    0.98,
+    -0.64,
+    1.31
+   ],
+   "hi": [
+    1.02,
+    0.64,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_19",
+   "lo": [
+    1.02,
+    -0.6018,
+    1.31
+   ],
+   "hi": [
+    1.06,
+    0.6018,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_20",
+   "lo": [
+    1.06,
+    -0.5905,
+    1.31
+   ],
+   "hi": [
+    1.08,
+    0.5905,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_21",
+   "lo": [
+    1.08,
+    -0.536,
+    1.31
+   ],
+   "hi": [
+    1.1,
+    0.5591,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_22",
+   "lo": [
+    1.1,
+    -0.4958,
+    1.31
+   ],
+   "hi": [
+    1.12,
+    0.5242,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_23",
+   "lo": [
+    1.12,
+    -0.4639,
+    1.31
+   ],
+   "hi": [
+    1.14,
+    0.48,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_24",
+   "lo": [
+    1.14,
+    -0.3668,
+    1.31
+   ],
+   "hi": [
+    1.16,
+    0.3669,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b10_25",
+   "lo": [
+    1.16,
+    -0.1662,
+    1.31
+   ],
+   "hi": [
+    1.18,
+    0.2027,
+    1.42
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_00",
+   "lo": [
+    -2.18,
+    -0.2413,
+    1.42
+   ],
+   "hi": [
+    -2.16,
+    0.2573,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_01",
+   "lo": [
+    -2.16,
+    -0.3723,
+    1.42
+   ],
+   "hi": [
+    -2.14,
+    0.39,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_02",
+   "lo": [
+    -2.14,
+    -0.4672,
+    1.42
+   ],
+   "hi": [
+    -2.12,
+    0.4672,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_03",
+   "lo": [
+    -2.12,
+    -0.4976,
+    1.42
+   ],
+   "hi": [
+    -2.1,
+    0.4976,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_04",
+   "lo": [
+    -2.1,
+    -0.533,
+    1.42
+   ],
+   "hi": [
+    -2.08,
+    0.533,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_05",
+   "lo": [
+    -2.08,
+    -0.5845,
+    1.42
+   ],
+   "hi": [
+    -2.06,
+    0.5845,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_06",
+   "lo": [
+    -2.06,
+    -0.6239,
+    1.42
+   ],
+   "hi": [
+    -2.02,
+    0.6239,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_07",
+   "lo": [
+    -2.02,
+    -0.6703,
+    1.42
+   ],
+   "hi": [
+    -1.94,
+    0.6703,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_08",
+   "lo": [
+    -1.94,
+    -0.6985,
+    1.42
+   ],
+   "hi": [
+    -1.74,
+    0.6985,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_09",
+   "lo": [
+    -1.74,
+    -0.7237,
+    1.42
+   ],
+   "hi": [
+    -1.46,
+    0.7237,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_10",
+   "lo": [
+    -1.46,
+    -0.7501,
+    1.42
+   ],
+   "hi": [
+    -0.96,
+    0.7501,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_11",
+   "lo": [
+    -0.96,
+    -0.7752,
+    1.42
+   ],
+   "hi": [
+    -0.34,
+    0.7752,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_12",
+   "lo": [
+    -0.34,
+    -0.7811,
+    1.42
+   ],
+   "hi": [
+    0.48,
+    0.7811,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_13",
+   "lo": [
+    0.48,
+    -0.7537,
+    1.42
+   ],
+   "hi": [
+    0.62,
+    0.7556,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_14",
+   "lo": [
+    0.62,
+    -0.7341,
+    1.42
+   ],
+   "hi": [
+    0.68,
+    0.7341,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_15",
+   "lo": [
+    0.68,
+    -0.703,
+    1.42
+   ],
+   "hi": [
+    0.72,
+    0.703,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_16",
+   "lo": [
+    0.72,
+    -0.6636,
+    1.42
+   ],
+   "hi": [
+    0.76,
+    0.6636,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_17",
+   "lo": [
+    0.76,
+    -0.6254,
+    1.42
+   ],
+   "hi": [
+    0.8,
+    0.6254,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_18",
+   "lo": [
+    0.8,
+    -0.5886,
+    1.42
+   ],
+   "hi": [
+    0.84,
+    0.5886,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_19",
+   "lo": [
+    0.84,
+    -0.5653,
+    1.42
+   ],
+   "hi": [
+    0.86,
+    0.5653,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_20",
+   "lo": [
+    0.86,
+    -0.5364,
+    1.42
+   ],
+   "hi": [
+    0.88,
+    0.5364,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_21",
+   "lo": [
+    0.88,
+    -0.4998,
+    1.42
+   ],
+   "hi": [
+    0.9,
+    0.4998,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_22",
+   "lo": [
+    0.9,
+    -0.4388,
+    1.42
+   ],
+   "hi": [
+    0.92,
+    0.4243,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_23",
+   "lo": [
+    0.92,
+    -0.3769,
+    1.42
+   ],
+   "hi": [
+    0.94,
+    0.3589,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_24",
+   "lo": [
+    0.94,
+    -0.2872,
+    1.42
+   ],
+   "hi": [
+    0.96,
+    0.2695,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b11_25",
+   "lo": [
+    0.96,
+    -0.0726,
+    1.42
+   ],
+   "hi": [
+    0.98,
+    0.0546,
+    1.54
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_00",
+   "lo": [
+    -1.64,
+    -0.0379,
+    1.54
+   ],
+   "hi": [
+    -1.62,
+    0.0379,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_01",
+   "lo": [
+    -1.62,
+    -0.2494,
+    1.54
+   ],
+   "hi": [
+    -1.6,
+    0.2494,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_02",
+   "lo": [
+    -1.6,
+    -0.3549,
+    1.54
+   ],
+   "hi": [
+    -1.58,
+    0.3549,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_03",
+   "lo": [
+    -1.58,
+    -0.4367,
+    1.54
+   ],
+   "hi": [
+    -1.56,
+    0.4224,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_04",
+   "lo": [
+    -1.56,
+    -0.451,
+    1.54
+   ],
+   "hi": [
+    -1.54,
+    0.451,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_05",
+   "lo": [
+    -1.54,
+    -0.4987,
+    1.54
+   ],
+   "hi": [
+    -1.5,
+    0.4987,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_06",
+   "lo": [
+    -1.5,
+    -0.5441,
+    1.54
+   ],
+   "hi": [
+    -1.46,
+    0.5441,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_07",
+   "lo": [
+    -1.46,
+    -0.59,
+    1.54
+   ],
+   "hi": [
+    -1.42,
+    0.59,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_08",
+   "lo": [
+    -1.42,
+    -0.6155,
+    1.54
+   ],
+   "hi": [
+    -1.38,
+    0.6155,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_09",
+   "lo": [
+    -1.38,
+    -0.6484,
+    1.54
+   ],
+   "hi": [
+    -1.34,
+    0.6484,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_10",
+   "lo": [
+    -1.34,
+    -0.6757,
+    1.54
+   ],
+   "hi": [
+    -1.16,
+    0.6757,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_11",
+   "lo": [
+    -1.16,
+    -0.7036,
+    1.54
+   ],
+   "hi": [
+    -0.8,
+    0.7036,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_12",
+   "lo": [
+    -0.8,
+    -0.7301,
+    1.54
+   ],
+   "hi": [
+    -0.06,
+    0.7301,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_13",
+   "lo": [
+    -0.06,
+    -0.7354,
+    1.54
+   ],
+   "hi": [
+    0.42,
+    0.7357,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_14",
+   "lo": [
+    0.42,
+    -0.7143,
+    1.54
+   ],
+   "hi": [
+    0.46,
+    0.7143,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_15",
+   "lo": [
+    0.46,
+    -0.6708,
+    1.54
+   ],
+   "hi": [
+    0.5,
+    0.6708,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_16",
+   "lo": [
+    0.5,
+    -0.6451,
+    1.54
+   ],
+   "hi": [
+    0.54,
+    0.6451,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_17",
+   "lo": [
+    0.54,
+    -0.6221,
+    1.54
+   ],
+   "hi": [
+    0.56,
+    0.6047,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_18",
+   "lo": [
+    0.56,
+    -0.5861,
+    1.54
+   ],
+   "hi": [
+    0.6,
+    0.5861,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_19",
+   "lo": [
+    0.64,
+    -0.501,
+    1.54
+   ],
+   "hi": [
+    0.66,
+    0.489,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_20",
+   "lo": [
+    0.7,
+    -0.3153,
+    1.54
+   ],
+   "hi": [
+    0.72,
+    0.3153,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12_21",
+   "lo": [
+    0.72,
+    -0.1064,
+    1.54
+   ],
+   "hi": [
+    0.74,
+    0.1416,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12l_00",
+   "lo": [
+    0.6,
+    0.3157,
+    1.54
+   ],
+   "hi": [
+    0.62,
+    0.5651,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12l_01",
+   "lo": [
+    0.62,
+    0.3157,
+    1.54
+   ],
+   "hi": [
+    0.64,
+    0.525,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12l_02",
+   "lo": [
+    0.66,
+    0.095,
+    1.54
+   ],
+   "hi": [
+    0.68,
+    0.4588,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12l_03",
+   "lo": [
+    0.68,
+    0.095,
+    1.54
+   ],
+   "hi": [
+    0.7,
+    0.4054,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12r_00",
+   "lo": [
+    0.6,
+    -0.5651,
+    1.54
+   ],
+   "hi": [
+    0.62,
+    -0.3157,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12r_01",
+   "lo": [
+    0.62,
+    -0.525,
+    1.54
+   ],
+   "hi": [
+    0.64,
+    -0.3157,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12r_02",
+   "lo": [
+    0.66,
+    -0.4588,
+    1.54
+   ],
+   "hi": [
+    0.68,
+    -0.095,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b12r_03",
+   "lo": [
+    0.68,
+    -0.4054,
+    1.54
+   ],
+   "hi": [
+    0.7,
+    -0.095,
+    1.66
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_00",
+   "lo": [
+    -0.56,
+    -0.0985,
+    1.66
+   ],
+   "hi": [
+    -0.54,
+    0.0985,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_01",
+   "lo": [
+    -0.54,
+    -0.1782,
+    1.66
+   ],
+   "hi": [
+    -0.52,
+    0.1782,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_02",
+   "lo": [
+    -0.52,
+    -0.2348,
+    1.66
+   ],
+   "hi": [
+    -0.5,
+    0.2349,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_03",
+   "lo": [
+    -0.5,
+    -0.2849,
+    1.66
+   ],
+   "hi": [
+    -0.48,
+    0.2682,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_04",
+   "lo": [
+    -0.48,
+    -0.3017,
+    1.66
+   ],
+   "hi": [
+    -0.46,
+    0.3189,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_05",
+   "lo": [
+    -0.46,
+    -0.3362,
+    1.66
+   ],
+   "hi": [
+    -0.44,
+    0.3362,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_06",
+   "lo": [
+    -0.44,
+    -0.3706,
+    1.66
+   ],
+   "hi": [
+    -0.4,
+    0.3706,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_07",
+   "lo": [
+    -0.4,
+    -0.4082,
+    1.66
+   ],
+   "hi": [
+    -0.36,
+    0.4083,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_08",
+   "lo": [
+    -0.36,
+    -0.4424,
+    1.66
+   ],
+   "hi": [
+    -0.32,
+    0.4424,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_09",
+   "lo": [
+    -0.32,
+    -0.4728,
+    1.66
+   ],
+   "hi": [
+    -0.24,
+    0.4728,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_10",
+   "lo": [
+    -0.24,
+    -0.4919,
+    1.66
+   ],
+   "hi": [
+    -0.14,
+    0.4979,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_11",
+   "lo": [
+    -0.14,
+    -0.5141,
+    1.66
+   ],
+   "hi": [
+    0.18,
+    0.5141,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_12",
+   "lo": [
+    0.18,
+    -0.4795,
+    1.66
+   ],
+   "hi": [
+    0.24,
+    0.4795,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_13",
+   "lo": [
+    0.24,
+    -0.4497,
+    1.66
+   ],
+   "hi": [
+    0.28,
+    0.4497,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_14",
+   "lo": [
+    0.28,
+    -0.4348,
+    1.66
+   ],
+   "hi": [
+    0.3,
+    0.4348,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_15",
+   "lo": [
+    0.3,
+    -0.3945,
+    1.66
+   ],
+   "hi": [
+    0.6,
+    0.3945,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13_16",
+   "lo": [
+    0.64,
+    -0.3017,
+    1.66
+   ],
+   "hi": [
+    0.66,
+    0.3017,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13l_00",
+   "lo": [
+    0.6,
+    0.3157,
+    1.66
+   ],
+   "hi": [
+    0.62,
+    0.3743,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13l_01",
+   "lo": [
+    0.62,
+    0.3157,
+    1.66
+   ],
+   "hi": [
+    0.64,
+    0.3382,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13l_02",
+   "lo": [
+    0.66,
+    0.095,
+    1.66
+   ],
+   "hi": [
+    0.68,
+    0.2694,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13l_03",
+   "lo": [
+    0.68,
+    0.095,
+    1.66
+   ],
+   "hi": [
+    0.7,
+    0.2318,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13r_00",
+   "lo": [
+    0.6,
+    -0.3743,
+    1.66
+   ],
+   "hi": [
+    0.62,
+    -0.3157,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13r_01",
+   "lo": [
+    0.62,
+    -0.3382,
+    1.66
+   ],
+   "hi": [
+    0.64,
+    -0.3157,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13r_02",
+   "lo": [
+    0.66,
+    -0.2694,
+    1.66
+   ],
+   "hi": [
+    0.68,
+    -0.095,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b13r_03",
+   "lo": [
+    0.68,
+    -0.2318,
+    1.66
+   ],
+   "hi": [
+    0.7,
+    -0.095,
+    1.78
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b14_00",
+   "lo": [
+    -0.32,
+    -0.0621,
+    1.78
+   ],
+   "hi": [
+    -0.3,
+    0.0621,
+    1.9
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b14_01",
+   "lo": [
+    -0.3,
+    -0.0994,
+    1.78
+   ],
+   "hi": [
+    -0.28,
+    0.0982,
+    1.9
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b14_02",
+   "lo": [
+    -0.28,
+    -0.1247,
+    1.78
+   ],
+   "hi": [
+    -0.24,
+    0.1247,
+    1.9
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b14_03",
+   "lo": [
+    -0.24,
+    -0.1543,
+    1.78
+   ],
+   "hi": [
+    -0.16,
+    0.1543,
+    1.9
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b14_04",
+   "lo": [
+    -0.16,
+    -0.1834,
+    1.78
+   ],
+   "hi": [
+    0.02,
+    0.1834,
+    1.9
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b14_05",
+   "lo": [
+    0.02,
+    -0.1605,
+    1.78
+   ],
+   "hi": [
+    0.06,
+    0.1605,
+    1.9
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b14_06",
+   "lo": [
+    0.06,
+    -0.1419,
+    1.78
+   ],
+   "hi": [
+    0.08,
+    0.1419,
+    1.9
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b14_07",
+   "lo": [
+    0.08,
+    -0.1196,
+    1.78
+   ],
+   "hi": [
+    0.1,
+    0.1167,
+    1.9
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b14_08",
+   "lo": [
+    0.1,
+    -0.0783,
+    1.78
+   ],
+   "hi": [
+    0.12,
+    0.0783,
+    1.9
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b14_09",
+   "lo": [
+    0.12,
+    -0.0203,
+    1.78
+   ],
+   "hi": [
+    0.14,
+    0.0203,
+    1.9
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b15_00",
+   "lo": [
+    -0.26,
+    -0.0717,
+    1.9
+   ],
+   "hi": [
+    -0.22,
+    0.0707,
+    2.02
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b15_01",
+   "lo": [
+    -0.22,
+    -0.1124,
+    1.9
+   ],
+   "hi": [
+    -0.16,
+    0.1124,
+    2.02
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b15_02",
+   "lo": [
+    -0.16,
+    -0.1276,
+    1.9
+   ],
+   "hi": [
+    -0.02,
+    0.1276,
+    2.02
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b15_03",
+   "lo": [
+    -0.02,
+    -0.0956,
+    1.9
+   ],
+   "hi": [
+    0.02,
+    0.0956,
+    2.02
+   ]
+  },
+  {
+   "path": "/MyBots/base_link/physics_collision/b15_04",
+   "lo": [
+    0.02,
+    -0.0567,
+    1.9
+   ],
+   "hi": [
+    0.04,
+    0.0574,
+    2.02
+   ]
+  }
+ ],
+ "vehicle_model": "physx_vehicle",
+ "wheel_attachments": {
+  "fl": {
+   "path": "/MyBots/base_link/front_left_wheel_link",
+   "index": 0,
+   "rest_centre_m": [
+    1.6945,
+    0.85,
+    0.3855
+   ]
+  },
+  "fr": {
+   "path": "/MyBots/base_link/front_right_wheel_link",
+   "index": 1,
+   "rest_centre_m": [
+    1.6945,
+    -0.85,
+    0.3855
+   ]
+  },
+  "rl": {
+   "path": "/MyBots/base_link/rear_left_wheel_link",
+   "index": 2,
+   "rest_centre_m": [
+    -1.6945,
+    0.85,
+    0.3855
+   ]
+  },
+  "rr": {
+   "path": "/MyBots/base_link/rear_right_wheel_link",
+   "index": 3,
+   "rest_centre_m": [
+    -1.6945,
+    -0.85,
+    0.3855
+   ]
+  }
+ },
+ "max_steer_deg": 37.8,
+ "checks": {
+  "C1": {
+   "status": "PASS",
+   "tyre_overlap_at_rest": {},
+   "lowest_collider_m": 0.172,
+   "measured_underbody_m": 0.1717,
+   "tyre_overlap_at_full_travel_not_judged": {}
+  },
+  "C2": {
+   "status": "PASS",
+   "mounts_inside_colliders": [],
+   "purpose": "guide"
+  },
+  "C3": {
+   "status": "PASS",
+   "limit_m": 0.03,
+   "largest_m": {
+    "body_outside_colliders": 0.025,
+    "colliders_outside_body": 0.025
+   },
+   "near_mounts_m": {
+    "b03_rad_slot": 0.0,
+    "b03_cam_slot": 0.0,
+    "b03_us_slot": 0.0,
+    "f03_rad_slot": 0.0,
+    "f01_rad_slot": 0.024,
+    "f02_rad_slot": 0.025,
+    "f03_cam_slot": 0.0,
+    "f03_us_slot": 0.0,
+    "f01_cam_slot": 0.022,
+    "f01_us_slot": 0.025,
+    "f02_cam_slot": 0.022,
+    "f02_us_slot": 0.025,
+    "s01_lh_rad_slot": 0.022,
+    "s02_rh_rad_slot": 0.022,
+    "b01_rad_slot": 0.034,
+    "b01_cam_slot": 0.034,
+    "b02_rad_slot": 0.034,
+    "b02_cam_slot": 0.034,
+    "s01_lh_cam_slot": 0.033,
+    "s01_lh_us_slot": 0.033,
+    "s02_rh_cam_slot": 0.026,
+    "s02_rh_us_slot": 0.026,
+    "b01_us_slot": 0.034,
+    "b02_us_slot": 0.034,
+    "r01_cam1_slot": 0.0,
+    "r01_cam2_slot": 0.0,
+    "r01_cam3_slot": 0.0,
+    "r01_rad_lh_slot": 0.006,
+    "r01_rad_rh_slot": 0.006
+   },
+   "bands": [
+    {
+     "z": [
+      0.3,
+      0.42
+     ],
+     "judged": true,
+     "body_outside_colliders_m": 0.023,
+     "colliders_outside_body_m": 0.0246
+    },
+    {
+     "z": [
+      0.42,
+      0.54
+     ],
+     "judged": true,
+     "body_outside_colliders_m": 0.024,
+     "colliders_outside_body_m": 0.0245
+    },
+    {
+     "z": [
+      0.54,
+      0.64
+     ],
+     "judged": true,
+     "body_outside_colliders_m": 0.0233,
+     "colliders_outside_body_m": 0.0241
+    },
+    {
+     "z": [
+      0.64,
+      0.75
+     ],
+     "judged": true,
+     "body_outside_colliders_m": 0.0237,
+     "colliders_outside_body_m": 0.0243
+    },
+    {
+     "z": [
+      0.75,
+      0.86
+     ],
+     "judged": true,
+     "body_outside_colliders_m": 0.0237,
+     "colliders_outside_body_m": 0.0236
+    },
+    {
+     "z": [
+      0.86,
+      0.98
+     ],
+     "judged": true,
+     "body_outside_colliders_m": 0.0243,
+     "colliders_outside_body_m": 0.0247
+    },
+    {
+     "z": [
+      0.98,
+      1.08
+     ],
+     "judged": true,
+     "body_outside_colliders_m": 0.025,
+     "colliders_outside_body_m": 0.025
+    },
+    {
+     "z": [
+      1.08,
+      1.2
+     ],
+     "judged": true,
+     "body_outside_colliders_m": 0.0245,
+     "colliders_outside_body_m": 0.0247
+    },
+    {
+     "z": [
+      1.2,
+      1.31
+     ],
+     "judged": true,
+     "body_outside_colliders_m": 0.0239,
+     "colliders_outside_body_m": 0.0246
+    },
+    {
+     "z": [
+      1.31,
+      1.42
+     ],
+     "judged": true,
+     "body_outside_colliders_m": 0.0246,
+     "colliders_outside_body_m": 0.0247
+    },
+    {
+     "z": [
+      1.42,
+      1.54
+     ],
+     "judged": true,
+     "body_outside_colliders_m": 0.0248,
+     "colliders_outside_body_m": 0.0248
+    },
+    {
+     "z": [
+      1.54,
+      1.66
+     ],
+     "judged": true,
+     "body_outside_colliders_m": 0.0248,
+     "colliders_outside_body_m": 0.0249
+    },
+    {
+     "z": [
+      1.66,
+      1.78
+     ],
+     "judged": false,
+     "body_outside_colliders_m": 0.0189,
+     "colliders_outside_body_m": 0.0212
+    },
+    {
+     "z": [
+      1.78,
+      1.9
+     ],
+     "judged": false,
+     "body_outside_colliders_m": 0.0208,
+     "colliders_outside_body_m": 0.0208
+    },
+    {
+     "z": [
+      1.9,
+      2.02
+     ],
+     "judged": false,
+     "body_outside_colliders_m": 0.0209,
+     "colliders_outside_body_m": 0.0209
+    }
+   ]
+  }
+ }
+}

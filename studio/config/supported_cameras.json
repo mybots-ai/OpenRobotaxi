@@ -1,0 +1,104 @@
+{
+ "schema": "mybots.supported_cameras/1",
+ "isaac_sim": "6.1.0",
+ "generated_from": {
+  "file": "data/profile_verification_v010.json",
+  "sha256": "2c4a7b32954401326fc06e8f6ee724ddae7fec4c8424d5aae714a9f27adf7b0b"
+ },
+ "rule": "a camera profile is supported only when the verification table verifies it (docs/SUPPORTED_SENSORS.md)",
+ "count": 21,
+ "cameras": {
+  "Inspector83x": {
+   "source": "isaac_rtx",
+   "rate_hz": 15.0
+  },
+  "InspectorP61x": {
+   "source": "isaac_rtx",
+   "rate_hz": 40.0
+  },
+  "SG8S-AR0820C-5300-G2A-H120YA": {
+   "source": "isaac_rtx",
+   "rate_hz": 30.0
+  },
+  "SG8S-AR0820C-5300-G2A-H30YA": {
+   "source": "isaac_rtx",
+   "rate_hz": 30.0
+  },
+  "Visionary-T_Mini": {
+   "source": "isaac_rtx",
+   "rate_hz": 30.0
+  },
+  "ZED_X": {
+   "source": "isaac_rtx",
+   "rate_hz": 60.0
+  },
+  "hawk_v1.1_nominal": {
+   "source": "isaac_rtx",
+   "rate_hz": 60.0
+  },
+  "oak4_d": {
+   "source": "isaac_rtx",
+   "rate_hz": 30.0
+  },
+  "oak4_d_wide": {
+   "source": "isaac_rtx",
+   "rate_hz": 30.0
+  },
+  "oak_d_pro_poe": {
+   "source": "isaac_rtx",
+   "rate_hz": 30.0
+  },
+  "oak_d_pro_w_poe": {
+   "source": "isaac_rtx",
+   "rate_hz": 30.0
+  },
+  "oak_d_tof": {
+   "source": "isaac_rtx",
+   "rate_hz": 30.0
+  },
+  "orbbec_femtomega_v1.0": {
+   "source": "isaac_rtx",
+   "rate_hz": 15.0
+  },
+  "orbbec_gemini2_v1.0": {
+   "source": "isaac_rtx",
+   "rate_hz": 30.0
+  },
+  "orbbec_gemini_335": {
+   "source": "isaac_rtx",
+   "rate_hz": 30.0
+  },
+  "orbbec_gemini_335L": {
+   "source": "isaac_rtx",
+   "rate_hz": 30.0
+  },
+  "owl": {
+   "source": "isaac_rtx",
+   "rate_hz": 120.0
+  },
+  "rsd455": {
+   "source": "isaac_rtx",
+   "rate_hz": 90.0
+  },
+  "rsd457": {
+   "source": "isaac_rtx",
+   "rate_hz": 90.0
+  },
+  "rsd555": {
+   "source": "isaac_rtx",
+   "rate_hz": 60.0
+  },
+  "safeVisionary2": {
+   "source": "isaac_rtx",
+   "rate_hz": 30.0
+  }
+ },
+ "removed": {
+  "Camera_SG2_OX03CC_5200_GMSL2_H60YA": "not verified: removed from the product (user decision 2026-12-16) - orthographic fisheye: the NVIDIA USD authors only the removed cameraProjectionType fisheyeOrthographic (omni.replicator.core CHANGELOG.md:683) and no NVIDIA lens schema in Isaac 6.1 matches an orthographic projection (Isaac 6.1 RTX renders it as a pinhole)",
+  "SG2-AR0233C-5200-G2A-H100F1A": "not verified: removed from the product (user decision 2026-12-16) - orthographic fisheye: the NVIDIA USD authors only the removed cameraProjectionType fisheyeOrthographic (omni.replicator.core CHANGELOG.md:683) and no NVIDIA lens schema in Isaac 6.1 matches an orthographic projection (Isaac 6.1 RTX renders it as a pinhole)",
+  "SG3S-ISX031C-GMSL2F-H190XA": "not verified: converted to NVIDIA OmniLensDistortionOpenCvFisheyeAPI k1..k4 = 0 (user decision 2026-12-16); awaiting GPU re-check g2_cameras_v020 + lens_check_or68; the earlier G2 PASS judged the old pinhole rendering on an earlier test vehicle (lead decision 2026-12-16: out of the product until then)",
+  "SG5-IMX490C-5300-GMSL2-H110SA": "not verified: removed from the product (user decision 2026-12-16) - orthographic fisheye: the NVIDIA USD authors only the removed cameraProjectionType fisheyeOrthographic (omni.replicator.core CHANGELOG.md:683) and no NVIDIA lens schema in Isaac 6.1 matches an orthographic projection (Isaac 6.1 RTX renders it as a pinhole)",
+  "SG8S-AR0820C-5300-G2A-H60SA": "not verified: lens_check_or68 FAIL (R2-b) - opencvFisheye (as recorded) max 4.524 px > 4.0 px (median 1.228 px, 499 obs, 26 frames; 2026-12-16); stays out, recorded FAIL, in the release notes (user 2026-12-16)",
+  "generic_pinhole": "not verified: removed from the product (user decision 2026-12-17: 'Generic camera: removed product-wide') - not an NVIDIA camera profile; shipped rigs use the closest verified NVIDIA profile instead"
+ }
+}

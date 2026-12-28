@@ -1,0 +1,14 @@
+{
+ "schema": "mybots.simulation_exceptions/1",
+ "vehicle": "OR68",
+ "_doc": "Parts of the car that simulation runs leave out of rendering. Runs copy this into their manifest. Visual entry: nothing is hidden.",
+ "hidden_prims": [
+  {
+   "prim": "/MyBots/base_link/chassis_link/roof_lidar_window",
+   "part": "roof lidar window ring, radius 0.058 m",
+   "reason": "Isaac Sim 6.1 drops a lidar beam whose first hit is closer than about 0.4 to 0.5 m, whatever the material, so the ring would block every beam of the roof lidar.",
+   "approved": "owner, 2026-12-12",
+   "evidence": "OR68 build checks (lidar window tests)"
+  }
+ ]
+}

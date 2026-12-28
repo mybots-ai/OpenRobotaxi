@@ -1,0 +1,31 @@
+# Arguments for EVERY Kit / Isaac Sim launch this repository controls (owner rule 2026-11-23):
+#   1. no outward transmission: crash-report upload, telemetry (structured log + transmitter), extension registry;
+#   2. an isolated Kit user config / data / cache / logs folder inside this repository's workspace (--portable-root),
+#      so nothing from the global user config (e.g. the old Studio's autoloaded extensions) is ever loaded, and the
+#      global user config is never written.
+# One argument per line; ${KIT_ROOT} is filled in by kit_isolation.py. Checked by tests/unit/test_kit_isolation.py.
+# Isaac's asset root is the OFFLINE sensor-asset cache (workspace/cache/isaac-assets/<isaac>, filled only by
+# tools/cache_sensor_assets.py): launches read NVIDIA sensor assets from it and download nothing (owner rule 2026-11-23).
+--portable-root
+${KIT_ROOT}
+--/crashreporter/enabled=false
+--/crashreporter/skipOldDumpUpload=true
+--/crashreporter/preserveDump=true
+--/crashreporter/url=http://127.0.0.1:9/upload-disabled
+--/telemetry/enableAnonymousData=false
+--/telemetry/useOpenEndpoint=false
+--/telemetry/enableAnonymousAppName=false
+--/telemetry/openEndpointUrl=http://127.0.0.1:9/telemetry-disabled
+--/telemetry/openTestEndpointUrl=http://127.0.0.1:9/telemetry-disabled
+--/telemetry/enterpriseOpenEndpointUrl=http://127.0.0.1:9/telemetry-disabled
+--/telemetry/enterpriseOpenTestEndpointUrl=http://127.0.0.1:9/telemetry-disabled
+--/privacy/performance=false
+--/privacy/personalization=false
+--/privacy/usage=false
+--/structuredLog/enable=false
+--/structuredLog/privacySettingsFile=${KIT_ROOT}/privacy.toml
+--/app/extensions/registryEnabled=false
+--/persistent/isaac/asset_root/default=${ASSET_ROOT}
+# no update check against api.ngc.nvidia.com (explicit since 2026-11-24: isolation must not depend on the global
+# ~/Documents/Kit/shared/user.toml, which Kit applies even with --portable-root)
+--/exts/omni.kit.widget.cache_indicator/check_updates=false

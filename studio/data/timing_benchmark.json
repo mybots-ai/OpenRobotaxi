@@ -1,0 +1,101 @@
+{
+ "schema": "mybots.timing_benchmark/1",
+ "created_utc": "2026-11-26T22:15:42Z",
+ "method": "tools/timing_benchmark.py: 60 control ticks held at garage_exit_lane; wall s per grid step (render+record)",
+ "results": {
+  "sync@30": {
+   "grid_hz": 30,
+   "render_policy": "sync_every_grid_step",
+   "step_mode": "sync",
+   "grid_steps": 60,
+   "rtf": 0.131,
+   "wall_s_per_grid_step": 0.2539,
+   "launch_wall_s": 58.5
+  },
+  "sync@60": {
+   "grid_hz": 60,
+   "render_policy": "sync_every_grid_step",
+   "step_mode": "sync",
+   "grid_steps": 120,
+   "rtf": 0.09,
+   "wall_s_per_grid_step": 0.18595,
+   "launch_wall_s": 68.3
+  },
+  "sync@120": {
+   "grid_hz": 120,
+   "render_policy": "sync_every_grid_step",
+   "step_mode": "sync",
+   "grid_steps": 240,
+   "rtf": 0.058,
+   "wall_s_per_grid_step": 0.14464,
+   "launch_wall_s": 93.9
+  },
+  "sync@150": {
+   "grid_hz": 150,
+   "render_policy": "sync_every_grid_step",
+   "step_mode": "sync",
+   "grid_steps": 300,
+   "rtf": 0.054,
+   "wall_s_per_grid_step": 0.12387,
+   "launch_wall_s": 106.0
+  },
+  "sync@300": {
+   "grid_hz": 300,
+   "render_policy": "sync_every_grid_step",
+   "step_mode": "sync",
+   "grid_steps": 600,
+   "rtf": 0.055,
+   "wall_s_per_grid_step": 0.06104,
+   "launch_wall_s": 130.2
+  },
+  "event_driven@30": {
+   "grid_hz": 30,
+   "render_policy": "event_driven",
+   "step_mode": "event",
+   "grid_steps": 60,
+   "rtf": 0.128,
+   "wall_s_per_grid_step": 0.25977,
+   "launch_wall_s": 57.1
+  },
+  "event_driven@120": {
+   "grid_hz": 120,
+   "render_policy": "event_driven",
+   "step_mode": "event",
+   "grid_steps": 240,
+   "rtf": 0.089,
+   "wall_s_per_grid_step": 0.0937,
+   "launch_wall_s": 83.2
+  },
+  "event_driven@150": {
+   "grid_hz": 150,
+   "render_policy": "event_driven",
+   "step_mode": "event",
+   "grid_steps": 300,
+   "rtf": 0.134,
+   "wall_s_per_grid_step": 0.04972,
+   "launch_wall_s": 87.1
+  }
+ },
+ "event_driven_gain_25hz_camera": {
+  "event_driven": {
+   "grid_hz": 150,
+   "render_policy": "event_driven",
+   "step_mode": "event",
+   "grid_steps": 300,
+   "rtf": 0.134,
+   "wall_s_per_grid_step": 0.04972,
+   "launch_wall_s": 87.1
+  },
+  "forced_sync": {
+   "grid_hz": 150,
+   "render_policy": "event_driven",
+   "step_mode": "sync",
+   "grid_steps": 300,
+   "rtf": 0.054,
+   "wall_s_per_grid_step": 0.12236,
+   "launch_wall_s": 100.5
+  },
+  "speedup": 2.46
+ },
+ "errors": {}
+}

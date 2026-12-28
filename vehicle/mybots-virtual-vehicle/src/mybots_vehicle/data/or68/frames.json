@@ -1,0 +1,2476 @@
+{
+ "schema": "mybots.frames/1",
+ "vehicle": "OR68",
+ "frames": [
+  {
+   "name": "base_link",
+   "parent": null,
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "ground, mid-wheelbase; X forward, Y left, Z up",
+   "usd_path": "/MyBots/base_link"
+  },
+  {
+   "name": "chassis_link",
+   "parent": "base_link",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/chassis_link"
+  },
+  {
+   "name": "front_left_wheel_link",
+   "parent": "base_link",
+   "transform": {
+    "translation_m": [
+     1.6945,
+     0.85,
+     0.3855
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "tyre centre",
+   "usd_path": "/MyBots/base_link/front_left_wheel_link"
+  },
+  {
+   "name": "front_right_wheel_link",
+   "parent": "base_link",
+   "transform": {
+    "translation_m": [
+     1.6945,
+     -0.85,
+     0.3855
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "tyre centre",
+   "usd_path": "/MyBots/base_link/front_right_wheel_link"
+  },
+  {
+   "name": "rear_left_wheel_link",
+   "parent": "base_link",
+   "transform": {
+    "translation_m": [
+     -1.6945,
+     0.85,
+     0.3855
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "tyre centre",
+   "usd_path": "/MyBots/base_link/rear_left_wheel_link"
+  },
+  {
+   "name": "rear_right_wheel_link",
+   "parent": "base_link",
+   "transform": {
+    "translation_m": [
+     -1.6945,
+     -0.85,
+     0.3855
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "tyre centre",
+   "usd_path": "/MyBots/base_link/rear_right_wheel_link"
+  },
+  {
+   "name": "front_right_module_mount",
+   "parent": "base_link",
+   "transform": {
+    "translation_m": [
+     1.100000023841858,
+     -0.9412000179290771,
+     0.8999999761581421
+    ],
+    "quaternion_wxyz": [
+     0.7071067811865459,
+     4.7503025874639005e-08,
+     4.7503025874639005e-08,
+     -0.7071067811865459
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_right_module_mount"
+  },
+  {
+   "name": "f01_module",
+   "parent": "front_right_module_mount",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_right_module_mount/f01_module"
+  },
+  {
+   "name": "front_left_module_mount",
+   "parent": "base_link",
+   "transform": {
+    "translation_m": [
+     1.100000023841858,
+     0.9412000179290771,
+     0.8999999761581421
+    ],
+    "quaternion_wxyz": [
+     0.7071067811865459,
+     -4.7503025874639005e-08,
+     4.7503025874639005e-08,
+     0.7071067811865459
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_left_module_mount"
+  },
+  {
+   "name": "f02_module",
+   "parent": "front_left_module_mount",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_left_module_mount/f02_module"
+  },
+  {
+   "name": "front_centre_module_mount",
+   "parent": "base_link",
+   "transform": {
+    "translation_m": [
+     2.4649999141693115,
+     0.0,
+     0.7450000047683716
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     1.1102230246251565e-16,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_centre_module_mount"
+  },
+  {
+   "name": "f03_module",
+   "parent": "front_centre_module_mount",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_centre_module_mount/f03_module"
+  },
+  {
+   "name": "left_pillar_module_mount",
+   "parent": "base_link",
+   "transform": {
+    "translation_m": [
+     -0.24690000712871552,
+     0.9305999875068665,
+     0.9800000190734863
+    ],
+    "quaternion_wxyz": [
+     0.6427870777161347,
+     6.232415711437191e-09,
+     -5.229610350182869e-09,
+     0.7660448894948334
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/left_pillar_module_mount"
+  },
+  {
+   "name": "s01_lh_module",
+   "parent": "left_pillar_module_mount",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/left_pillar_module_mount/s01_lh_module"
+  },
+  {
+   "name": "right_pillar_module_mount",
+   "parent": "base_link",
+   "transform": {
+    "translation_m": [
+     -0.24690000712871552,
+     -0.9305999875068665,
+     0.9800000190734863
+    ],
+    "quaternion_wxyz": [
+     0.6427870777161347,
+     -6.232415711437191e-09,
+     -5.229610350182869e-09,
+     -0.7660448894948334
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/right_pillar_module_mount"
+  },
+  {
+   "name": "s02_rh_module",
+   "parent": "right_pillar_module_mount",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/right_pillar_module_mount/s02_rh_module"
+  },
+  {
+   "name": "rear_right_module_mount",
+   "parent": "base_link",
+   "transform": {
+    "translation_m": [
+     -2.4159998893737793,
+     -0.8644999861717224,
+     0.9399999976158142
+    ],
+    "quaternion_wxyz": [
+     0.46174679025150306,
+     7.720881848644168e-09,
+     4.019216142334963e-09,
+     -0.8870117821610006
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_right_module_mount"
+  },
+  {
+   "name": "b01_module",
+   "parent": "rear_right_module_mount",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_right_module_mount/b01_module"
+  },
+  {
+   "name": "rear_left_module_mount",
+   "parent": "base_link",
+   "transform": {
+    "translation_m": [
+     -2.4159998893737793,
+     0.8644999861717224,
+     0.9399999976158142
+    ],
+    "quaternion_wxyz": [
+     0.46174679025150306,
+     -7.720881848644168e-09,
+     4.019216142334963e-09,
+     0.8870117821610006
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_left_module_mount"
+  },
+  {
+   "name": "b02_module",
+   "parent": "rear_left_module_mount",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_left_module_mount/b02_module"
+  },
+  {
+   "name": "rear_centre_module_mount",
+   "parent": "base_link",
+   "transform": {
+    "translation_m": [
+     -2.5862998962402344,
+     0.0,
+     0.5450000166893005
+    ],
+    "quaternion_wxyz": [
+     0.0,
+     -1.1102230246251565e-16,
+     0.0,
+     1.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_centre_module_mount"
+  },
+  {
+   "name": "b03_module",
+   "parent": "rear_centre_module_mount",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_centre_module_mount/b03_module"
+  },
+  {
+   "name": "roof_module_mount",
+   "parent": "base_link",
+   "transform": {
+    "translation_m": [
+     -0.10000000149011612,
+     0.0,
+     1.6777000427246094
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount"
+  },
+  {
+   "name": "r01_module",
+   "parent": "roof_module_mount",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module"
+  },
+  {
+   "name": "f01_rad_slot",
+   "parent": "f01_module",
+   "transform": {
+    "translation_m": [
+     0.019800009205937386,
+     0.0,
+     -0.0269999410957098
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_right_module_mount/f01_module/f01_rad_slot"
+  },
+  {
+   "name": "f01_rad_link",
+   "parent": "f01_rad_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_right_module_mount/f01_module/f01_rad_slot/f01_rad_link"
+  },
+  {
+   "name": "f01_cam_slot",
+   "parent": "f01_module",
+   "transform": {
+    "translation_m": [
+     0.017999999225139618,
+     0.0,
+     0.04850001260638237
+    ],
+    "quaternion_wxyz": [
+     0.996194642254724,
+     -2.9802320945401117e-08,
+     0.0871563809653695,
+     2.9802320945401117e-08
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_right_module_mount/f01_module/f01_cam_slot"
+  },
+  {
+   "name": "f01_cam_link",
+   "parent": "f01_cam_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_right_module_mount/f01_module/f01_cam_slot/f01_cam_link"
+  },
+  {
+   "name": "f01_cam_optical_frame",
+   "parent": "f01_cam_link",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     0.5,
+     -0.5,
+     0.5,
+     -0.5
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_right_module_mount/f01_module/f01_cam_slot/f01_cam_link/f01_cam_optical_frame"
+  },
+  {
+   "name": "f01_us_slot",
+   "parent": "f01_module",
+   "transform": {
+    "translation_m": [
+     0.0283651240170002,
+     0.09105241298675537,
+     0.06523198634386063
+    ],
+    "quaternion_wxyz": [
+     0.9990958981371955,
+     0.0003899393705191956,
+     -0.04146005881088187,
+     0.009396690700253157
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_right_module_mount/f01_module/f01_us_slot"
+  },
+  {
+   "name": "f01_us_link",
+   "parent": "f01_us_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_right_module_mount/f01_module/f01_us_slot/f01_us_link"
+  },
+  {
+   "name": "f02_rad_slot",
+   "parent": "f02_module",
+   "transform": {
+    "translation_m": [
+     0.019800009205937386,
+     0.0,
+     -0.0269999410957098
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_left_module_mount/f02_module/f02_rad_slot"
+  },
+  {
+   "name": "f02_rad_link",
+   "parent": "f02_rad_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_left_module_mount/f02_module/f02_rad_slot/f02_rad_link"
+  },
+  {
+   "name": "f02_cam_slot",
+   "parent": "f02_module",
+   "transform": {
+    "translation_m": [
+     0.017999999225139618,
+     0.0,
+     0.04850001260638237
+    ],
+    "quaternion_wxyz": [
+     0.996194642254724,
+     -2.9802320945401117e-08,
+     0.0871563809653695,
+     2.9802320945401117e-08
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_left_module_mount/f02_module/f02_cam_slot"
+  },
+  {
+   "name": "f02_cam_link",
+   "parent": "f02_cam_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_left_module_mount/f02_module/f02_cam_slot/f02_cam_link"
+  },
+  {
+   "name": "f02_cam_optical_frame",
+   "parent": "f02_cam_link",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     0.5,
+     -0.5,
+     0.5,
+     -0.5
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_left_module_mount/f02_module/f02_cam_slot/f02_cam_link/f02_cam_optical_frame"
+  },
+  {
+   "name": "f02_us_slot",
+   "parent": "f02_module",
+   "transform": {
+    "translation_m": [
+     0.02670471742749214,
+     0.09112894535064697,
+     0.06525857001543045
+    ],
+    "quaternion_wxyz": [
+     0.9986638680359625,
+     0.0010691111307906593,
+     -0.04621177008228319,
+     0.023104285029013277
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_left_module_mount/f02_module/f02_us_slot"
+  },
+  {
+   "name": "f02_us_link",
+   "parent": "f02_us_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_left_module_mount/f02_module/f02_us_slot/f02_us_link"
+  },
+  {
+   "name": "f03_rad_slot",
+   "parent": "f03_module",
+   "transform": {
+    "translation_m": [
+     0.019800186157226562,
+     0.0,
+     -0.027000010013580322
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_centre_module_mount/f03_module/f03_rad_slot"
+  },
+  {
+   "name": "f03_rad_link",
+   "parent": "f03_rad_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_centre_module_mount/f03_module/f03_rad_slot/f03_rad_link"
+  },
+  {
+   "name": "f03_cam_slot",
+   "parent": "f03_module",
+   "transform": {
+    "translation_m": [
+     0.018000125885009766,
+     0.0,
+     0.048500001430511475
+    ],
+    "quaternion_wxyz": [
+     0.9961946427074921,
+     5.96046383516083e-08,
+     0.08715637579021325,
+     -5.96046383516083e-08
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_centre_module_mount/f03_module/f03_cam_slot"
+  },
+  {
+   "name": "f03_cam_link",
+   "parent": "f03_cam_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_centre_module_mount/f03_module/f03_cam_slot/f03_cam_link"
+  },
+  {
+   "name": "f03_cam_optical_frame",
+   "parent": "f03_cam_link",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     0.5,
+     -0.5,
+     0.5,
+     -0.5
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_centre_module_mount/f03_module/f03_cam_slot/f03_cam_link/f03_cam_optical_frame"
+  },
+  {
+   "name": "f03_us_slot",
+   "parent": "f03_module",
+   "transform": {
+    "translation_m": [
+     0.031239986419677734,
+     0.09099999815225601,
+     0.06499999761581421
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     -1.1102230246251565e-16,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_centre_module_mount/f03_module/f03_us_slot"
+  },
+  {
+   "name": "f03_us_link",
+   "parent": "f03_us_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/front_centre_module_mount/f03_module/f03_us_slot/f03_us_link"
+  },
+  {
+   "name": "s01_lh_rad_slot",
+   "parent": "s01_lh_module",
+   "transform": {
+    "translation_m": [
+     0.01969565823674202,
+     -2.0481646060943604e-05,
+     -0.027000026777386665
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     5.551115123125783e-17,
+     1.3877787807814457e-17,
+     7.450580596923828e-09
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/left_pillar_module_mount/s01_lh_module/s01_lh_rad_slot"
+  },
+  {
+   "name": "s01_lh_rad_link",
+   "parent": "s01_lh_rad_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/left_pillar_module_mount/s01_lh_module/s01_lh_rad_slot/s01_lh_rad_link"
+  },
+  {
+   "name": "s01_lh_cam_slot",
+   "parent": "s01_lh_module",
+   "transform": {
+    "translation_m": [
+     0.01796944998204708,
+     -2.070516347885132e-05,
+     0.048499926924705505
+    ],
+    "quaternion_wxyz": [
+     0.9961947005870588,
+     4.619359947927752e-07,
+     0.08715571421288237,
+     -1.445412628867716e-06
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/left_pillar_module_mount/s01_lh_module/s01_lh_cam_slot"
+  },
+  {
+   "name": "s01_lh_cam_link",
+   "parent": "s01_lh_cam_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/left_pillar_module_mount/s01_lh_module/s01_lh_cam_slot/s01_lh_cam_link"
+  },
+  {
+   "name": "s01_lh_cam_optical_frame",
+   "parent": "s01_lh_cam_link",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     0.5,
+     -0.5,
+     0.5,
+     -0.5
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/left_pillar_module_mount/s01_lh_module/s01_lh_cam_slot/s01_lh_cam_link/s01_lh_cam_optical_frame"
+  },
+  {
+   "name": "s01_lh_us_slot",
+   "parent": "s01_lh_module",
+   "transform": {
+    "translation_m": [
+     0.027270687744021416,
+     0.09097326546907425,
+     0.06536923348903656
+    ],
+    "quaternion_wxyz": [
+     0.9978036629446063,
+     -0.00031832587337151844,
+     -0.06606538427548765,
+     -0.00480769003752503
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/left_pillar_module_mount/s01_lh_module/s01_lh_us_slot"
+  },
+  {
+   "name": "s01_lh_us_link",
+   "parent": "s01_lh_us_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/left_pillar_module_mount/s01_lh_module/s01_lh_us_slot/s01_lh_us_link"
+  },
+  {
+   "name": "s02_rh_rad_slot",
+   "parent": "s02_rh_module",
+   "transform": {
+    "translation_m": [
+     0.01969565823674202,
+     2.0481646060943604e-05,
+     -0.027000026777386665
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     -5.551115123125783e-17,
+     1.3877787807814457e-17,
+     -7.450580596923828e-09
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/right_pillar_module_mount/s02_rh_module/s02_rh_rad_slot"
+  },
+  {
+   "name": "s02_rh_rad_link",
+   "parent": "s02_rh_rad_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/right_pillar_module_mount/s02_rh_module/s02_rh_rad_slot/s02_rh_rad_link"
+  },
+  {
+   "name": "s02_rh_cam_slot",
+   "parent": "s02_rh_module",
+   "transform": {
+    "translation_m": [
+     0.01796944998204708,
+     2.070516347885132e-05,
+     0.048499926924705505
+    ],
+    "quaternion_wxyz": [
+     0.996194683654788,
+     -4.470348327589825e-07,
+     0.08715590775027755,
+     1.400709142644812e-06
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/right_pillar_module_mount/s02_rh_module/s02_rh_cam_slot"
+  },
+  {
+   "name": "s02_rh_cam_link",
+   "parent": "s02_rh_cam_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/right_pillar_module_mount/s02_rh_module/s02_rh_cam_slot/s02_rh_cam_link"
+  },
+  {
+   "name": "s02_rh_cam_optical_frame",
+   "parent": "s02_rh_cam_link",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     0.5,
+     -0.5,
+     0.5,
+     -0.5
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/right_pillar_module_mount/s02_rh_module/s02_rh_cam_slot/s02_rh_cam_link/s02_rh_cam_optical_frame"
+  },
+  {
+   "name": "s02_rh_us_slot",
+   "parent": "s02_rh_module",
+   "transform": {
+    "translation_m": [
+     0.02134544402360916,
+     0.09123418480157852,
+     0.06544981896877289
+    ],
+    "quaternion_wxyz": [
+     0.9958514219349317,
+     0.003417398194184223,
+     -0.08050646348475382,
+     0.04227264076131045
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/right_pillar_module_mount/s02_rh_module/s02_rh_us_slot"
+  },
+  {
+   "name": "s02_rh_us_link",
+   "parent": "s02_rh_us_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/right_pillar_module_mount/s02_rh_module/s02_rh_us_slot/s02_rh_us_link"
+  },
+  {
+   "name": "b01_rad_slot",
+   "parent": "b01_module",
+   "transform": {
+    "translation_m": [
+     0.01972709409892559,
+     -0.00010383129119873047,
+     -0.02700009196996689
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_right_module_mount/b01_module/b01_rad_slot"
+  },
+  {
+   "name": "b01_rad_link",
+   "parent": "b01_rad_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_right_module_mount/b01_module/b01_rad_slot/b01_rad_link"
+  },
+  {
+   "name": "b01_cam_slot",
+   "parent": "b01_module",
+   "transform": {
+    "translation_m": [
+     0.018006665632128716,
+     -8.749961853027344e-05,
+     0.04849991947412491
+    ],
+    "quaternion_wxyz": [
+     0.9961948143878289,
+     1.6987322824955881e-06,
+     0.0871544134277,
+     1.9967554899509545e-06
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_right_module_mount/b01_module/b01_cam_slot"
+  },
+  {
+   "name": "b01_cam_link",
+   "parent": "b01_cam_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_right_module_mount/b01_module/b01_cam_slot/b01_cam_link"
+  },
+  {
+   "name": "b01_cam_optical_frame",
+   "parent": "b01_cam_link",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     0.5,
+     -0.5,
+     0.5,
+     -0.5
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_right_module_mount/b01_module/b01_cam_slot/b01_cam_link/b01_cam_optical_frame"
+  },
+  {
+   "name": "b01_us_slot",
+   "parent": "b01_module",
+   "transform": {
+    "translation_m": [
+     0.031240029260516167,
+     0.0910000205039978,
+     0.06499991565942764
+    ],
+    "quaternion_wxyz": [
+     0.9999999999974416,
+     5.594009955762601e-13,
+     2.3286203543133975e-07,
+     -2.2500751128915642e-06
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_right_module_mount/b01_module/b01_us_slot"
+  },
+  {
+   "name": "b01_us_link",
+   "parent": "b01_us_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_right_module_mount/b01_module/b01_us_slot/b01_us_link"
+  },
+  {
+   "name": "b02_rad_slot",
+   "parent": "b02_module",
+   "transform": {
+    "translation_m": [
+     0.01972709409892559,
+     0.00010383129119873047,
+     -0.02700009196996689
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_left_module_mount/b02_module/b02_rad_slot"
+  },
+  {
+   "name": "b02_rad_link",
+   "parent": "b02_rad_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_left_module_mount/b02_module/b02_rad_slot/b02_rad_link"
+  },
+  {
+   "name": "b02_cam_slot",
+   "parent": "b02_module",
+   "transform": {
+    "translation_m": [
+     0.018006665632128716,
+     8.749961853027344e-05,
+     0.04849991947412491
+    ],
+    "quaternion_wxyz": [
+     0.99619481112119,
+     -1.728534752706411e-06,
+     0.08715445076620995,
+     -1.9669533392866057e-06
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_left_module_mount/b02_module/b02_cam_slot"
+  },
+  {
+   "name": "b02_cam_link",
+   "parent": "b02_cam_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_left_module_mount/b02_module/b02_cam_slot/b02_cam_link"
+  },
+  {
+   "name": "b02_cam_optical_frame",
+   "parent": "b02_cam_link",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     0.5,
+     -0.5,
+     0.5,
+     -0.5
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_left_module_mount/b02_module/b02_cam_slot/b02_cam_link/b02_cam_optical_frame"
+  },
+  {
+   "name": "b02_us_slot",
+   "parent": "b02_module",
+   "transform": {
+    "translation_m": [
+     0.031240029260516167,
+     0.09100008010864258,
+     0.06499991565942764
+    ],
+    "quaternion_wxyz": [
+     0.9999999998544189,
+     -1.0096638801333547e-10,
+     -6.41889710002264e-06,
+     -1.5810132024370707e-05
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_left_module_mount/b02_module/b02_us_slot"
+  },
+  {
+   "name": "b02_us_link",
+   "parent": "b02_us_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_left_module_mount/b02_module/b02_us_slot/b02_us_link"
+  },
+  {
+   "name": "b03_rad_slot",
+   "parent": "b03_module",
+   "transform": {
+    "translation_m": [
+     0.019800186157226562,
+     0.0,
+     -0.027000010013580322
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_centre_module_mount/b03_module/b03_rad_slot"
+  },
+  {
+   "name": "b03_rad_link",
+   "parent": "b03_rad_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_centre_module_mount/b03_module/b03_rad_slot/b03_rad_link"
+  },
+  {
+   "name": "b03_cam_slot",
+   "parent": "b03_module",
+   "transform": {
+    "translation_m": [
+     0.018000125885009766,
+     0.0,
+     0.048500001430511475
+    ],
+    "quaternion_wxyz": [
+     0.9961946427074921,
+     -5.96046383516083e-08,
+     0.08715637579021325,
+     5.96046383516083e-08
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_centre_module_mount/b03_module/b03_cam_slot"
+  },
+  {
+   "name": "b03_cam_link",
+   "parent": "b03_cam_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_centre_module_mount/b03_module/b03_cam_slot/b03_cam_link"
+  },
+  {
+   "name": "b03_cam_optical_frame",
+   "parent": "b03_cam_link",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     0.5,
+     -0.5,
+     0.5,
+     -0.5
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_centre_module_mount/b03_module/b03_cam_slot/b03_cam_link/b03_cam_optical_frame"
+  },
+  {
+   "name": "b03_us_slot",
+   "parent": "b03_module",
+   "transform": {
+    "translation_m": [
+     0.031239986419677734,
+     0.09099999815225601,
+     0.06499999761581421
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     -1.1102230246251565e-16,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_centre_module_mount/b03_module/b03_us_slot"
+  },
+  {
+   "name": "b03_us_link",
+   "parent": "b03_us_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/rear_centre_module_mount/b03_module/b03_us_slot/b03_us_link"
+  },
+  {
+   "name": "r01_lidar_slot",
+   "parent": "r01_module",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.38229990005493164
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module/r01_lidar_slot"
+  },
+  {
+   "name": "r01_lidar_link",
+   "parent": "r01_lidar_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module/r01_lidar_slot/r01_lidar_link"
+  },
+  {
+   "name": "r01_cam1_slot",
+   "parent": "r01_module",
+   "transform": {
+    "translation_m": [
+     0.7815000414848328,
+     -0.08500000089406967,
+     -0.022100090980529785
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module/r01_cam1_slot"
+  },
+  {
+   "name": "r01_cam1_link",
+   "parent": "r01_cam1_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module/r01_cam1_slot/r01_cam1_link"
+  },
+  {
+   "name": "r01_cam1_optical_frame",
+   "parent": "r01_cam1_link",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     0.5,
+     -0.5,
+     0.5,
+     -0.5
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module/r01_cam1_slot/r01_cam1_link/r01_cam1_optical_frame"
+  },
+  {
+   "name": "r01_cam2_slot",
+   "parent": "r01_module",
+   "transform": {
+    "translation_m": [
+     0.7815000414848328,
+     0.0,
+     -0.022100090980529785
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module/r01_cam2_slot"
+  },
+  {
+   "name": "r01_cam2_link",
+   "parent": "r01_cam2_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module/r01_cam2_slot/r01_cam2_link"
+  },
+  {
+   "name": "r01_cam2_optical_frame",
+   "parent": "r01_cam2_link",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     0.5,
+     -0.5,
+     0.5,
+     -0.5
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module/r01_cam2_slot/r01_cam2_link/r01_cam2_optical_frame"
+  },
+  {
+   "name": "r01_cam3_slot",
+   "parent": "r01_module",
+   "transform": {
+    "translation_m": [
+     0.7844000458717346,
+     0.08500000089406967,
+     -0.022100090980529785
+    ],
+    "quaternion_wxyz": [
+     0.9862856054666399,
+     -2.9802321740403633e-08,
+     -0.16504758237945108,
+     2.9802321740403633e-08
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module/r01_cam3_slot"
+  },
+  {
+   "name": "r01_cam3_link",
+   "parent": "r01_cam3_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module/r01_cam3_slot/r01_cam3_link"
+  },
+  {
+   "name": "r01_cam3_optical_frame",
+   "parent": "r01_cam3_link",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     0.5,
+     -0.5,
+     0.5,
+     -0.5
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module/r01_cam3_slot/r01_cam3_link/r01_cam3_optical_frame"
+  },
+  {
+   "name": "r01_rad_lh_slot",
+   "parent": "r01_module",
+   "transform": {
+    "translation_m": [
+     0.7284000515937805,
+     0.30570000410079956,
+     -0.016900062561035156
+    ],
+    "quaternion_wxyz": [
+     0.9659261253740944,
+     -4.6004158339035906e-09,
+     1.7169065369357767e-08,
+     0.2588179288994273
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module/r01_rad_lh_slot"
+  },
+  {
+   "name": "r01_rad_lh_link",
+   "parent": "r01_rad_lh_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module/r01_rad_lh_slot/r01_rad_lh_link"
+  },
+  {
+   "name": "r01_rad_rh_slot",
+   "parent": "r01_module",
+   "transform": {
+    "translation_m": [
+     0.7284000515937805,
+     -0.30570000410079956,
+     -0.016900062561035156
+    ],
+    "quaternion_wxyz": [
+     0.9659261253740944,
+     4.6004158339035906e-09,
+     1.7169065369357767e-08,
+     -0.2588179288994273
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module/r01_rad_rh_slot"
+  },
+  {
+   "name": "r01_rad_rh_link",
+   "parent": "r01_rad_rh_slot",
+   "transform": {
+    "translation_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quaternion_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "joint": "fixed",
+   "axis": [
+    0,
+    0,
+    0
+   ],
+   "limit": null,
+   "basis": "source_design",
+   "usd_path": "/MyBots/base_link/roof_module_mount/r01_module/r01_rad_rh_slot/r01_rad_rh_link"
+  }
+ ]
+}
