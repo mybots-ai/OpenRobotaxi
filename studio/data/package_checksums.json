@@ -2,7 +2,7 @@
  "schema": "mybots.package_checksums/1",
  "_doc": "Written by the package build. The app checks every vehicle and campus file against this list at start and before every run (mybots_runtime/pins.py); a missing, changed or extra file is refused. Do not edit.",
  "studio": {
-  "commit": "1b1d3fb8a876ccb81f5aab7f4d6d12d77f3bf37a",
+  "commit": "6c60b5b8e92bee85c3bd80b3863fd1ab43761c27",
   "version": "0.2.0",
   "recorded_sha256": {
    "docs/v020_sensors/CALIBRATION_PASS_RULES_DRAFT.md": "7fe1d257e44295473bc7bd11fbea5e9837a3b446c684f9f3d032071c2993cbc3"

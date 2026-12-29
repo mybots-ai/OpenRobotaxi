@@ -15,6 +15,7 @@ package's own files in a local environment made from that list (2026-12-24).
 | Package | Version (pinned) | Licence (from the package's own files, checked 2026-12-24) | Used by |
 |---|---|---|---|
 | numpy | 2.5.5 | BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 (License-Expression; licence files in numpy-2.5.5.dist-info/licenses) | runtime, app, ROS 2 adapter |
+| lanelet2 | 1.2.3 | BSD (package classifier; no licence file shipped). The package bundles Boost 1.81 libraries (filesystem, python, serialization), and its binary files contain code of GeographicLib, pugixml and Eigen; no licence file for these is shipped either (read from the installed package, 2026-12-28) | runtime (routes from the campus map) |
 | pillow | 13.0.0 | MIT-CMU (licence file) | ROS 2 adapter (images) |
 | opencv-python-headless | 4.14.0.94 | Apache 2.0 (cv2/LICENSE.txt; bundled third-party licences in cv2/LICENSE-3RD-PARTY.txt) | ROS 2 adapter (images) |
 | mcap | 1.6.0 | MIT (package classifier "OSI Approved :: MIT License"; the package ships no licence file) | ROS 2 adapter (MCAP files) |

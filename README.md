@@ -29,6 +29,19 @@
 
 Other systems, graphics cards and Isaac Sim versions have not been tested.
 
+**Python packages:** `numpy` 2.5.5 and `lanelet2` 1.2.3 for the system `python3`. The Drive screen and every drive need them. Install them once:
+
+```sh
+# Only if pip is missing:
+sudo apt update
+sudo apt install python3-pip
+
+# The two packages:
+python3 -m pip install --user --break-system-packages numpy==2.5.5 lanelet2==1.2.3
+```
+
+`--break-system-packages` is needed because Ubuntu 24.04 otherwise refuses the install, and `--user` puts the packages in your home folder only.
+
 ## Quick start
 
 1. Download `OpenRobotaxi-0.2.0.tar.gz` from [Releases](../../releases/latest).

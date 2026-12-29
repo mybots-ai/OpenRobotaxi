@@ -21,6 +21,19 @@ Start with the hands-on guide, [docs/TRY_IT_YOURSELF.md](docs/TRY_IT_YOURSELF.md
 - Disk space: about 824 MB for the offline sensor-asset cache, plus the recordings. The app shows the expected size of
   a recording before you start it.
 
+**Python packages:** `numpy` 2.5.5 and `lanelet2` 1.2.3 for the system `python3`. The Drive screen and every drive need them. Install them once:
+
+```sh
+# Only if pip is missing:
+sudo apt update
+sudo apt install python3-pip
+
+# The two packages:
+python3 -m pip install --user --break-system-packages numpy==2.5.5 lanelet2==1.2.3
+```
+
+`--break-system-packages` is needed because Ubuntu 24.04 otherwise refuses the install, and `--user` puts the packages in your home folder only.
+
 ## Set up and run
 
 **No outward transmission.** Every Isaac Sim launch of OpenRobotaxi runs isolated: no crash upload, no telemetry, its
